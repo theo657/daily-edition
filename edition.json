@@ -1,25 +1,30 @@
 {
   "title": "The Daily Edition",
-  "editionDate": "2026-12-08",
-  "builtAt": "2026-12-08T15:48:40.797Z",
+  "editionDate": "2026-12-09",
+  "builtAt": "2026-12-09T18:16:37.761Z",
   "timezone": "Europe/Rome",
   "longformShelfSize": 3,
   "stats": {
     "feedsConfigured": 32,
-    "feedsOk": 29,
-    "itemsFetched": 659,
-    "itemsInWindow": 407,
-    "blocked": 1,
-    "clusters": 392,
-    "merged": 7,
-    "sameOutletDuplicates": 8,
+    "feedsOk": 28,
+    "itemsFetched": 642,
+    "itemsInWindow": 427,
+    "blocked": 0,
+    "clusters": 412,
+    "merged": 12,
+    "sameOutletDuplicates": 3,
     "shown": 67
   },
   "failures": [
     {
-      "name": "Carbon Herald",
-      "id": "carbonherald",
-      "error": "no items in response"
+      "name": "Marginal Carbon",
+      "id": "marginal",
+      "error": "HTTP 403"
+    },
+    {
+      "name": "Rugby Unity",
+      "id": "rugbyunity",
+      "error": "HTTP 403"
     },
     {
       "name": "Quillette",
@@ -36,42 +41,731 @@
     {
       "id": "world",
       "name": "Wires and world",
-      "total": 61,
+      "total": 71,
       "items": [
         {
-          "title": "Germany: Far right to lead a state for the first time since the Nazis",
-          "link": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis",
-          "summary": "Alternative for Germany (AfD) candidate Ulrich Siegmund was elected premier of the eastern state of Saxony-Anhalt on Tuesday. It means a German state will be led by a far-right party for the first time since the Nazi era.",
-          "published": "2026-12-08T15:07:15.000Z",
+          "title": "Nearly 30 years after the Troubles, Belfast remains on edge",
+          "link": "https://www.france24.com/en/tv-shows/focus/20261209-nearly-30-years-after-the-troubles-belfast-remains-on-edge",
+          "summary": "Despite the signing of the Good Friday Agreement of 1998, which put an end to the violence in Northern Ireland known as the Troubles, tensions remain between nationalist Catholic and unionist Protestant communities in the capital Belfast. Recent months have seen standoffs and outbreaks of violence. Our France 2 colleagues report, with FRANCE 24's Florent Marchais.",
+          "published": "2026-12-09T14:35:13.000Z",
           "section": "world",
-          "score": 5.15,
+          "score": 5.17,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.67,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/tv-shows/focus/20261209-nearly-30-years-after-the-troubles-belfast-remains-on-edge",
+              "title": "Nearly 30 years after the Troubles, Belfast remains on edge"
+            }
+          ]
+        },
+        {
+          "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+          "link": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+          "summary": "New York has expanded its police and National Guard presence in the city’s subway system following the beating fatal beating of a Chinese chef, officials announced Tuesday as anger and sympathy over the killing reverberated across the globe.",
+          "published": "2026-12-09T14:49:52.000Z",
+          "section": "world",
+          "score": 4.91,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
             "source": 1,
-            "recency": 1.93,
+            "recency": 1.69,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis",
-              "title": "Germany: Far right to lead a state for the first time since the Nazis"
+              "link": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+              "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack"
             },
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-              "title": "Far right takes power in German state for first time since World War Two"
+              "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+              "title": "What we know about New York subway killing of chef Liang Jie Cai"
             }
           ]
         },
         {
-          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-          "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-          "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-          "published": "2026-12-08T15:28:08.000Z",
+          "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+          "link": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
+          "summary": "Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.",
+          "published": "2026-12-09T18:00:00.000Z",
           "section": "world",
+          "score": 4.27,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "DW",
+              "link": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
+              "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison"
+            }
+          ]
+        },
+        {
+          "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+          "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+          "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+          "published": "2026-12-09T16:55:04.000Z",
+          "section": "world",
+          "score": 4.27,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.87,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+              "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m"
+            }
+          ]
+        },
+        {
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+          "published": "2026-12-09T16:15:16.000Z",
+          "section": "world",
+          "score": 4.21,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.81,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+              "title": "Elephant grave offers rare glimpse into life of early humans"
+            }
+          ]
+        },
+        {
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+          "published": "2026-12-09T15:45:58.000Z",
+          "section": "world",
+          "score": 4.17,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.77,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+              "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state"
+            }
+          ]
+        },
+        {
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "published": "2026-12-09T15:39:22.000Z",
+          "section": "world",
+          "score": 4.16,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.76,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+              "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party"
+            }
+          ]
+        },
+        {
+          "title": "AfD takes power in Saxony-Anhalt",
+          "link": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+          "summary": "A first for Germany: Ulrich Siegmund has become the first #AfD premier of the eastern state of #SaxonyAnhalt. Marcus Böick tells #F24Spotlight how Germany’s political centre is losing ground while parties on the margins gain.",
+          "published": "2026-12-09T16:44:31.000Z",
+          "section": "world",
+          "score": 4.15,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.85,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+              "title": "AfD takes power in Saxony-Anhalt"
+            }
+          ]
+        },
+        {
+          "title": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'",
+          "link": "https://www.france24.com/en/dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make",
+          "summary": "Carys Garland is pleased to welcome Ali Vaez, Crisis Group's Iran Project Director and Senior Adviser to the President. “The Iranians would much prefer to shut down their economy rather than capitulating to US terms,” explains Vaez. As Iran faces mounting economic pressure and energy shortages, Vaez argues Washington's strategy is unlikely to bring Tehran \"to its knees.\" He describes the difficult",
+          "published": "2026-12-09T16:27:37.000Z",
+          "section": "world",
+          "score": 4.13,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.83,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make",
+              "title": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'"
+            }
+          ]
+        },
+        {
+          "title": "UN at stalemate in race to replace Guterres",
+          "link": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+          "summary": "The UN Security Council is holding an 11th informal poll this week in its effort to choose the next head of the world body after Emirati candidate Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan in a vote last week. Britain, one of the five countries which wields a veto, has opposed Nusseibeh amid concerns over the UAE's role in the Sudan war. The Security Council is working against the cloc",
+          "published": "2026-12-09T16:25:31.000Z",
+          "section": "world",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.82,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+              "title": "UN at stalemate in race to replace Guterres"
+            }
+          ]
+        },
+        {
+          "title": "UK police charge misogynist influencer Andrew Tate with four new counts of sexual activity",
+          "link": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+          "summary": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new charges, Tate faces 42 counts in the UK including for rape, prostitution and extreme pornography.",
+          "published": "2026-12-09T16:21:21.000Z",
+          "section": "world",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.82,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+              "title": "UK police charge misogynist influencer Andrew Tate with four new counts of sexual activity"
+            }
+          ]
+        },
+        {
+          "title": "Macron rekindles France’s 80-year love affair with nuclear power",
+          "link": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
+          "summary": "Fuelled by the oil shock in 1973, France's romance with nuclear power has survived mass protests and Chernobyl. With eight new reactors announced this week, two on the site of a deadly 1977 protest, President Emmanuel Macron is banking on France remaining enamoured with atomic energy.",
+          "published": "2026-12-09T16:10:54.000Z",
+          "section": "world",
+          "score": 4.1,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.8,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
+              "title": "Macron rekindles France’s 80-year love affair with nuclear power"
+            }
+          ]
+        },
+        {
+          "title": "A tiger on the run and elephants on its trail in India",
+          "link": "https://www.france24.com/en/video/20261209-a-tiger-on-the-run-and-elephants-on-its-trail-in-india",
+          "summary": "Armed commandos and rescuers are using drones, live animal bait and trained elephants to scour a vast city forest in the capital of southern Indian Tamil Nadu state. Their mission is to capture a 12-year-old male tiger with an injured leg on the run for five days.",
+          "published": "2026-12-09T15:55:02.000Z",
+          "section": "world",
+          "score": 4.08,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.78,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261209-a-tiger-on-the-run-and-elephants-on-its-trail-in-india",
+              "title": "A tiger on the run and elephants on its trail in India"
+            }
+          ]
+        },
+        {
+          "title": "Nigeria: Can technology deliver credible 2027 elections?",
+          "link": "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-world-4025-rdf",
+          "summary": "As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they help to rebuild public trust in an electoral process plagued by questions of credibility?",
+          "published": "2026-12-09T15:52:00.000Z",
+          "section": "world",
+          "score": 4.08,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.78,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "DW",
+              "link": "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-world-4025-rdf",
+              "title": "Nigeria: Can technology deliver credible 2027 elections?"
+            }
+          ]
+        },
+        {
+          "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+          "link": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+          "summary": "Businesses have shut down in Iran on Wednesday, after the government declared a public holiday to cope with energy shortages. While this is not an uncommon occurence in the country, the US has championed it as a sign their sanctions and blockade against Iran are working.",
+          "published": "2026-12-09T15:49:48.000Z",
+          "section": "world",
+          "score": 4.07,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.77,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+              "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages"
+            }
+          ]
+        },
+        {
+          "title": "'Amélie' director back with whimsical new film 'Violette' starring Leïla Bekhti",
+          "link": "https://www.france24.com/en/tv-shows/arts24/20261209-am%C3%A9lie-director-back-with-whimsical-new-film-violette-starring-le%C3%AFla-bekhti",
+          "summary": "In this week's arts24 French film show: Jean-Pierre Jeunet, the director of cult film \"Amélie\", is back with \"Violette\". Leïla Bekhti plays a cemetery keeper in the film, which offers a touching portrait of grief. We also review \"Orange-Flavoured Wedding\", a film set in the 1970s which takes place over the course of a single wedding day and stars Adèle Exarchopoulos, Vincent Lacoste and Paul Kirch",
+          "published": "2026-12-09T15:44:50.000Z",
+          "section": "world",
+          "score": 4.06,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.76,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/tv-shows/arts24/20261209-am%C3%A9lie-director-back-with-whimsical-new-film-violette-starring-le%C3%AFla-bekhti",
+              "title": "'Amélie' director back with whimsical new film 'Violette' starring Leïla Bekhti"
+            }
+          ]
+        }
+      ],
+      "dropped": 55
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "total": 108,
+      "items": [
+        {
+          "title": "Brian Meehan arrested in drugs and organised crime probe",
+          "link": "https://www.rte.ie/news/2026/1209/1602328-brian-meehan-arrest/",
+          "summary": "The man convicted of murdering journalist Veronica Guerin has been arrested in Dublin as part of a garda drugs and organised crime investigation.",
+          "published": "2026-12-09T14:55:38.000Z",
+          "section": "ireland",
+          "score": 7.31,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.69,
+            "promoted": [
+              "dublin",
+              "investigation"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1209/1602328-brian-meehan-arrest/",
+              "title": "Brian Meehan arrested in drugs and organised crime probe"
+            },
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/crime-law/2026/12/09/brian-meehan-only-man-convicted-of-veronica-guerins-murder-arrested/",
+              "title": "Brian Meehan, only man convicted of Veronica Guerin’s murder, arrested"
+            }
+          ]
+        },
+        {
+          "title": "Verdict of unlawful killing in Seán Rooney inquest",
+          "link": "https://www.rte.ie/news/2026/1209/1602345-private-sean-rooney-inquest/",
+          "summary": "A verdict of unlawful killing has been returned by the jury at Dublin District Coroner's Court in the inquest of Irish peacekeeper Seán Rooney, who was shot dead in Lebanon in December 2022.",
+          "published": "2026-12-09T15:59:19.000Z",
+          "section": "ireland",
+          "score": 6.3,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.79,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1209/1602345-private-sean-rooney-inquest/",
+              "title": "Verdict of unlawful killing in Seán Rooney inquest"
+            },
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/09/sean-rooney-inquest-jury-reaches-unanimous-verdict-of-unlawful-killing/",
+              "title": "Seán Rooney inquest: Jury reaches unanimous verdict of unlawful killing"
+            }
+          ]
+        },
+        {
+          "title": "Rats, cockroaches found as 14 premises order closed",
+          "link": "https://www.rte.ie/news/2026/1209/1602295-fsai-closure-orders/",
+          "summary": "Cockroaches, rodent droppings and a dead rat were among breaches of food safety laws discovered by the FSAI in November, leading to 14 closure orders.",
+          "published": "2026-12-09T12:57:24.000Z",
+          "section": "ireland",
+          "score": 6.06,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.54,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1209/1602295-fsai-closure-orders/",
+              "title": "Rats, cockroaches found as 14 premises order closed"
+            },
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/09/rodents-and-cockroaches-found-at-food-businesses-issued-with-closure-orders/",
+              "title": "Rodents and cockroaches found at food businesses issued with closure orders"
+            }
+          ]
+        },
+        {
+          "title": "Irish mother reunited with sons who were kept in Egypt by father for almost five years",
+          "link": "https://www.irishtimes.com/ireland/2026/12/09/irish-mother-reunited-with-sons-who-were-kept-in-egypt-by-father-for-almost-five-years/",
+          "summary": "Mandy Kelly said her estranged husband had refused to let the children return to Ireland from a family holiday in Egypt in 2022",
+          "published": "2026-12-09T12:29:57.000Z",
+          "section": "ireland",
+          "score": 6.02,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.5,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/09/irish-mother-reunited-with-sons-who-were-kept-in-egypt-by-father-for-almost-five-years/",
+              "title": "Irish mother reunited with sons who were kept in Egypt by father for almost five years"
+            },
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/irish-mother-reunited-with-two-sons-who-were-abducted-by-father-in-egypt-7252837-Dec2026/",
+              "title": "Irish mother reunited with two sons who were taken by father in Egypt in 2022"
+            }
+          ]
+        },
+        {
+          "title": "World Cup, Ireland v Czechia and Glen Hansard top Google searches in Ireland for 2026",
+          "link": "https://www.irishtimes.com/ireland/2026/12/09/world-cup-ireland-v-czechia-and-glen-hansard-top-google-searches-in-ireland-for-2026/",
+          "summary": "Katie Taylor and Jessie Buckley feature among the most searched people, while Census 1926 and the fuel protests also attract significant interest",
+          "published": "2026-12-09T10:31:23.000Z",
+          "section": "ireland",
+          "score": 5.88,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.36,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/09/world-cup-ireland-v-czechia-and-glen-hansard-top-google-searches-in-ireland-for-2026/",
+              "title": "World Cup, Ireland v Czechia and Glen Hansard top Google searches in Ireland for 2026"
+            },
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1209/1602227-top-google-searches/",
+              "title": "'World Cup' most searched term on Google in 2026"
+            }
+          ]
+        },
+        {
+          "title": "Call for people who use drugs to be involved in advocacy",
+          "link": "https://www.rte.ie/news/health/2026/1209/1602329-drugs-policy-research/",
+          "summary": "Organisations led by people who use drugs should be resourced to ensure their voice informs and influences drugs services, according to research from Maynooth University.",
+          "published": "2026-12-09T15:14:09.000Z",
+          "section": "ireland",
+          "score": 5.52,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.72,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/health/2026/1209/1602329-drugs-policy-research/",
+              "title": "Call for people who use drugs to be involved in advocacy"
+            }
+          ]
+        },
+        {
+          "title": "Two men jailed for 'vicious' assault on Brendan Courtney",
+          "link": "https://www.rte.ie/news/ireland/2026/1209/1602355-brendan-courtney/",
+          "summary": "Two men who subjected broadcaster Brendan Courtney to a \"vicious\" and \"barbaric\" attack on a Dublin street have been jailed.",
+          "published": "2026-12-09T17:12:33.000Z",
+          "section": "ireland",
+          "score": 5.5,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.9,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/ireland/2026/1209/1602355-brendan-courtney/",
+              "title": "Two men jailed for 'vicious' assault on Brendan Courtney"
+            }
+          ]
+        },
+        {
+          "title": "Irish-directed thriller and My Lovely Horse Rescue documentary selected for Sundance Film Festival",
+          "link": "https://www.thejournal.ie/my-lovely-horse-rescue-documentary-violence-violence-sundance-7253565-Dec2026/",
+          "summary": "Sanctuary follows a week at the Kildare rescue centre, which cares for more than 700 animals.",
+          "published": "2026-12-09T18:15:01.000Z",
+          "section": "ireland",
+          "score": 5.3,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.7,
+            "recency": 2,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/my-lovely-horse-rescue-documentary-violence-violence-sundance-7253565-Dec2026/",
+              "title": "Irish-directed thriller and My Lovely Horse Rescue documentary selected for Sundance Film Festival"
+            }
+          ]
+        },
+        {
+          "title": "Opposition accuses Govt of 'railroading' Triple Lock bill",
+          "link": "https://www.rte.ie/news/2026/1209/1602309-triple-lock/",
+          "summary": "Opposition parties have accused the Government of forcing through legislation that they say will undermine Ireland's neutrality by removing the Triple Lock for peace keeping missions.",
+          "published": "2026-12-09T14:06:23.000Z",
+          "section": "ireland",
+          "score": 5.23,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.63,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1209/1602309-triple-lock/",
+              "title": "Opposition accuses Govt of 'railroading' Triple Lock bill"
+            }
+          ]
+        },
+        {
+          "title": "Stalemate over Stormont’s budget continues despite updated UK government offer",
+          "link": "https://www.irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer/",
+          "summary": "Northern Ireland Office has proposed increasing university fees and public transport costs to raise revenue",
+          "published": "2026-12-09T12:42:25.000Z",
+          "section": "ireland",
+          "score": 5.22,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.52,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer/",
+              "title": "Stalemate over Stormont’s budget continues despite updated UK government offer"
+            }
+          ]
+        }
+      ],
+      "dropped": 98
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "total": 24,
+      "items": [
+        {
+          "title": "'I'm awake', says runner injured in Colombia crash",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss",
+          "summary": "MND runner Mike Humphreys, from East Yorkshire, wakes from a coma after being hit by a motorbike.",
+          "published": "2026-12-09T13:25:01.000Z",
+          "section": "uk",
+          "score": 5.57,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.57,
+            "promoted": [
+              "colombia"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss",
+              "title": "'I'm awake', says runner injured in Colombia crash"
+            }
+          ]
+        },
+        {
+          "title": "'It took over my brain': The hidden impact of neighbour noise",
+          "link": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
+          "summary": "More than 340 people are prosecuted for noise offences in last five years, an investigation finds.",
+          "published": "2026-12-09T02:08:18.000Z",
+          "section": "uk",
+          "score": 4.4,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.9,
+            "promoted": [
+              "investigation"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
+              "title": "'It took over my brain': The hidden impact of neighbour noise"
+            }
+          ]
+        },
+        {
+          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+          "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+          "published": "2026-12-09T17:56:54.000Z",
+          "section": "uk",
           "score": 4.37,
           "outlets": 1,
           "reasons": {
@@ -83,756 +777,83 @@
           },
           "sources": [
             {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-              "title": "Alexandria Ocasio-Cortez to run for Senate in 2028"
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+              "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack"
             }
           ]
         },
         {
-          "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-          "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-          "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-          "published": "2026-12-08T15:16:32.000Z",
-          "section": "world",
-          "score": 4.35,
+          "title": "Councils warn adding BBC levy to council tax could see non-payment rise",
+          "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+          "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
+          "published": "2026-12-09T17:30:17.000Z",
+          "section": "uk",
+          "score": 4.32,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.95,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-              "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners"
-            }
-          ]
-        },
-        {
-          "title": "Is the North Korea-Russia alliance on the rocks?",
-          "link": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-world-4025-rdf",
-          "summary": "Reports of a complete rift between Moscow and Pyongyang may be overblown, but changes on the battlefield in Ukriane mean the alliance may hold less appeal.",
-          "published": "2026-12-08T15:31:00.000Z",
-          "section": "world",
-          "score": 4.27,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.97,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/is-the-north-korea-russia-alliance-on-the-rocks/a-80170149?maca=en-rss-en-world-4025-rdf",
-              "title": "Is the North Korea-Russia alliance on the rocks?"
-            }
-          ]
-        },
-        {
-          "title": "Germany treads carefully in 'de-risking' China partnership",
-          "link": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-rdf",
-          "summary": "For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.",
-          "published": "2026-12-08T15:29:00.000Z",
-          "section": "world",
-          "score": 4.27,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.97,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-world-4025-rdf",
-              "title": "Germany treads carefully in 'de-risking' China partnership"
-            }
-          ]
-        },
-        {
-          "title": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
-          "link": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
-          "summary": "Tens of thousands of Syrians gathered in major cities on Tuesday to celebrate two years since the fall of longterm ruler Bashar al-Assad and the end of 13 years of civil war. Assad was ousted by Islamist-led forces led by new President Ahmed al-Sharaa.",
-          "published": "2026-12-08T15:17:23.000Z",
-          "section": "world",
-          "score": 4.25,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.95,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
-              "title": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad"
-            }
-          ]
-        },
-        {
-          "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
-          "link": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf",
-          "summary": "A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.",
-          "published": "2026-12-08T15:07:00.000Z",
-          "section": "world",
-          "score": 4.23,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.93,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf",
-              "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?"
-            }
-          ]
-        },
-        {
-          "title": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
-          "link": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
-          "summary": "US congresswoman Alexandria Ocasio-Cortez announced on Tuesday that she will run for Senate in 2028 – ending speculation that she may run for the US presidency that year – in a bid to replace Senator Chuck Schumer, who will not seek re-election.",
-          "published": "2026-12-08T15:06:07.000Z",
-          "section": "world",
-          "score": 4.23,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.93,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
-              "title": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run"
-            }
-          ]
-        },
-        {
-          "title": "What Barrow's third term means for Gambia",
-          "link": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-world-4025-rdf",
-          "summary": "Ten years after ousting longtime ruler Yahya Jammeh, Gambian President Adama Barrow is now firmly part of the establishment. His third term could reshape Gambian politics as challenges such as youth unemployment persist.",
-          "published": "2026-12-08T15:00:00.000Z",
-          "section": "world",
-          "score": 4.22,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
             "recency": 1.92,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "DW",
-              "link": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-world-4025-rdf",
-              "title": "What Barrow's third term means for Gambia"
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+              "title": "Councils warn adding BBC levy to council tax could see non-payment rise"
             }
           ]
         },
         {
-          "title": "Serbia: Muted presidential race after a political earthquake",
-          "link": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-world-4025-rdf",
-          "summary": "Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.",
-          "published": "2026-12-08T14:36:00.000Z",
-          "section": "world",
-          "score": 4.18,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.88,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-world-4025-rdf",
-              "title": "Serbia: Muted presidential race after a political earthquake"
-            }
-          ]
-        },
-        {
-          "title": "Syrians want the film industry to show their country in a positive light",
-          "link": "https://www.france24.com/en/tv-shows/perspective/20261208-syrians-want-the-film-industry-to-show-their-country-in-a-positive-light",
-          "summary": "On the second anniversary of the fall of Bashar al-Assad, FRANCE 24 speaks to internationally renowned film maker, Anne Poiret on her latest documentary project, which she filmed in Syria. The feature, Syria: Filming after Assad, goes behind the scenes of the country's television and film industry as it tries to get back on its feet.",
-          "published": "2026-12-08T13:41:32.000Z",
-          "section": "world",
-          "score": 4.1,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.8,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/perspective/20261208-syrians-want-the-film-industry-to-show-their-country-in-a-positive-light",
-              "title": "Syrians want the film industry to show their country in a positive light"
-            }
-          ]
-        },
-        {
-          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-          "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-          "published": "2026-12-08T12:34:08.000Z",
-          "section": "world",
-          "score": 4.1,
+          "title": "Andrew Tate charged in UK with sexual activity with a child",
+          "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+          "summary": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+          "published": "2026-12-09T17:20:29.000Z",
+          "section": "uk",
+          "score": 4.31,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.7,
+            "recency": 1.91,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-              "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder"
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
+              "title": "Andrew Tate charged in UK with sexual activity with a child"
             }
           ]
         },
         {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-          "published": "2026-12-08T12:18:11.000Z",
-          "section": "world",
-          "score": 4.08,
+          "title": "Police reveal name of boy, 4, found dead in pond",
+          "link": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss",
+          "summary": "A man and a woman arrested on suspicion of neglect are to be held for longer by police.",
+          "published": "2026-12-09T17:18:30.000Z",
+          "section": "uk",
+          "score": 4.31,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.68,
+            "recency": 1.91,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-              "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
-            }
-          ]
-        },
-        {
-          "title": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
-          "link": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
-          "summary": "Israel is building a new barrier in the northern Jordan Valley in the occupied West Bank. Residents and activists have condemned the project, warning that it de facto cuts off access to thousands of hectares of land and isolates Palestinian communities. While Israel has framed the construction as a security measure, locals and NGOs view it as a further effort to displace more Palestinians from the",
-          "published": "2026-12-08T12:55:10.000Z",
-          "section": "world",
-          "score": 4.03,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.73,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
-              "title": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life"
-            }
-          ]
-        },
-        {
-          "title": "Pakistan attacks Afghan site after terror attack on mine project",
-          "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
-          "summary": "Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balochistan on Afghanistan-based militants.",
-          "published": "2026-12-08T12:49:00.000Z",
-          "section": "world",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.72,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
-              "title": "Pakistan attacks Afghan site after terror attack on mine project"
-            }
-          ]
-        },
-        {
-          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-          "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-          "published": "2026-12-08T11:35:44.000Z",
-          "section": "world",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.62,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-              "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks"
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss",
+              "title": "Police reveal name of boy, 4, found dead in pond"
             }
           ]
         }
       ],
-      "dropped": 45
-    },
-    {
-      "id": "ireland",
-      "name": "Ireland",
-      "total": 113,
-      "items": [
-        {
-          "title": "Health minister denies seeking 'preferential treatment' for friend with stage four cancer",
-          "link": "https://www.thejournal.ie/jennifer-carroll-macneill-confidence-vote-health-7251463-Dec2026/",
-          "summary": "The health minister is the subject of a motion of confidence in the Dáil this afternoon.",
-          "published": "2026-12-08T15:19:00.000Z",
-          "section": "ireland",
-          "score": 6.37,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.95,
-            "promoted": [
-              "dáil"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/jennifer-carroll-macneill-confidence-vote-health-7251463-Dec2026/",
-              "title": "Health minister denies seeking 'preferential treatment' for friend with stage four cancer"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/politics/2026/1208/1602085-dail-confidence-motion/",
-              "title": "Dáil told 'no preferential treatment sought' for friend"
-            }
-          ]
-        },
-        {
-          "title": "Man arrested in Dublin in connection with house fire that killed boy (4) and his great-aunt",
-          "link": "https://www.thejournal.ie/edenderry-house-fire-arrest-7251421-Dec2026/",
-          "summary": "The man, who was arrested on Monday at an address in Dublin, is the 16th person to be arrested as part of the investigation into the case.",
-          "published": "2026-12-08T10:21:49.000Z",
-          "section": "ireland",
-          "score": 5.93,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.7,
-            "recency": 1.53,
-            "promoted": [
-              "dublin",
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/edenderry-house-fire-arrest-7251421-Dec2026/",
-              "title": "Man arrested in Dublin in connection with house fire that killed boy (4) and his great-aunt"
-            }
-          ]
-        },
-        {
-          "title": "Ireland pledges further €3m for Ukrainian shelters",
-          "link": "https://www.rte.ie/news/ireland/2026/1208/1602094-ireland-ukraine/",
-          "summary": "Ireland is to deliver a further €3 million for the delivery of civil protection shelters in Ukraine.",
-          "published": "2026-12-08T08:18:14.000Z",
-          "section": "ireland",
-          "score": 5.8,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.38,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ireland/2026/1208/1602094-ireland-ukraine/",
-              "title": "Ireland pledges further €3m for Ukrainian shelters"
-            },
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/ireland-pledges-e3m-towards-civil-protection-shelters-in-ukraine-7251248-Dec2026/",
-              "title": "Ireland pledges €3m towards constructing civil protection shelters in Ukraine"
-            }
-          ]
-        },
-        {
-          "title": "Amble to play five homecoming Christmas gigs in Castlebar",
-          "link": "https://www.rte.ie/entertainment/2026/1208/1602166-amble-to-play-five-homecoming-christmas-gigs-in-castlebar/",
-          "summary": "Irish folk band Amble will play five concerts this Christmas at TF Royal Castlebar and donate a total of €100,000 to two children's charities.",
-          "published": "2026-12-08T14:56:57.000Z",
-          "section": "ireland",
-          "score": 5.52,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.92,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/entertainment/2026/1208/1602166-amble-to-play-five-homecoming-christmas-gigs-in-castlebar/",
-              "title": "Amble to play five homecoming Christmas gigs in Castlebar"
-            }
-          ]
-        },
-        {
-          "title": "Summary of evidence begins in Private Rooney inquest",
-          "link": "https://www.rte.ie/news/2026/1208/1602157-private-sean-rooney-inquest/",
-          "summary": "The Dublin District Coroner has begun summarising evidence to the jury in the inquest into Private Seán Rooney's death.",
-          "published": "2026-12-08T12:59:36.000Z",
-          "section": "ireland",
-          "score": 5.34,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.74,
-            "promoted": [
-              "dublin"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1208/1602157-private-sean-rooney-inquest/",
-              "title": "Summary of evidence begins in Private Rooney inquest"
-            }
-          ]
-        },
-        {
-          "title": "Girls unable to access special care beds in Ireland set to be moved to English units",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/08/three-girls-unable-to-access-special-care-beds-in-ireland-set-to-be-moved-to-english-units/",
-          "summary": "Two of the three girls have been subjected to extreme sexual exploitation by groups of adult men",
-          "published": "2026-12-08T10:00:00.000Z",
-          "section": "ireland",
-          "score": 5.2,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.5,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/08/three-girls-unable-to-access-special-care-beds-in-ireland-set-to-be-moved-to-english-units/",
-              "title": "Girls unable to access special care beds in Ireland set to be moved to English units"
-            }
-          ]
-        },
-        {
-          "title": "Nearly 10,000 bike helmets recalled by Smyths Toys over head injury risk",
-          "link": "https://www.thejournal.ie/smyths-toys-helmet-recall-7251735-Dec2026/",
-          "summary": "The CCPC advised consumers who have the product to stop using it immediately.",
-          "published": "2026-12-08T14:37:50.000Z",
-          "section": "ireland",
-          "score": 5.11,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.89,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/smyths-toys-helmet-recall-7251735-Dec2026/",
-              "title": "Nearly 10,000 bike helmets recalled by Smyths Toys over head injury risk"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1208/1602158-recall-of-verve-bike-helmets/",
-              "title": "Almost 10,000 Verve bike helmets recalled by CCPC"
-            }
-          ]
-        },
-        {
-          "title": "Debunked: No, the Irish are not a minority in the country by any measure",
-          "link": "https://www.thejournal.ie/irish-minority-claim-debunked-letterkenny-niall-mcconell-siol-na-heireann-7250992-Dec2026/",
-          "summary": "In terms of citizenship and ethnicity, the Irish are a majority in Ireland, Donegal and Letterkenny.",
-          "published": "2026-12-08T13:17:27.000Z",
-          "section": "ireland",
-          "score": 5.07,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.7,
-            "recency": 1.77,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/irish-minority-claim-debunked-letterkenny-niall-mcconell-siol-na-heireann-7250992-Dec2026/",
-              "title": "Debunked: No, the Irish are not a minority in the country by any measure"
-            }
-          ]
-        },
-        {
-          "title": "'A political representation to the HSE? That’s how Ireland runs and it’s not normal'",
-          "link": "https://www.thejournal.ie/readme/hse-scandal-health-minister-7251460-Dec2026/",
-          "summary": "The row over Jennifer Carroll MacNeill highlights how Ireland’s flawed and outdated political and administrative system facilitates clientelism.",
-          "published": "2026-12-08T12:32:00.000Z",
-          "section": "ireland",
-          "score": 5,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.7,
-            "recency": 1.7,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/readme/hse-scandal-health-minister-7251460-Dec2026/",
-              "title": "'A political representation to the HSE? That’s how Ireland runs and it’s not normal'"
-            }
-          ]
-        },
-        {
-          "title": "Dublin city ‘safety operatives’ will not be ‘pub bouncers’ or ‘Garda-lite’",
-          "link": "https://www.irishtimes.com/ireland/dublin/2026/12/08/dublin-city-safety-operatives-will-not-be-pub-bouncers-or-garda-lite/",
-          "summary": "Council to tender for one-year pilot project that will see separate ‘foot-mobile teams’ working north and south of Liffey",
-          "published": "2026-12-08T07:00:00.000Z",
-          "section": "ireland",
-          "score": 4.99,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.29,
-            "promoted": [
-              "dublin"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/dublin/2026/12/08/dublin-city-safety-operatives-will-not-be-pub-bouncers-or-garda-lite/",
-              "title": "Dublin city ‘safety operatives’ will not be ‘pub bouncers’ or ‘Garda-lite’"
-            }
-          ]
-        }
-      ],
-      "dropped": 103
-    },
-    {
-      "id": "uk",
-      "name": "United Kingdom",
-      "total": 21,
-      "items": [
-        {
-          "title": "AI told the BBC how to build and detonate a bomb",
-          "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-          "summary": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-          "published": "2026-12-08T15:35:55.000Z",
-          "section": "uk",
-          "score": 5.48,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.98,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-              "title": "AI told the BBC how to build and detonate a bomb"
-            }
-          ]
-        },
-        {
-          "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release",
-          "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-          "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.",
-          "published": "2026-12-08T15:46:32.000Z",
-          "section": "uk",
-          "score": 4.4,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 2,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-              "title": "Mother of Nowak killer detained under immigration powers after early prison sentence release"
-            }
-          ]
-        },
-        {
-          "title": "Lauren Laverne to step down as Desert Island Discs host",
-          "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
-          "summary": "After eight years as presenter, she is due to host her last edition on 20 December.",
-          "published": "2026-12-08T15:40:01.000Z",
-          "section": "uk",
-          "score": 4.39,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.99,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&at_campaign=rss",
-              "title": "Lauren Laverne to step down as Desert Island Discs host"
-            }
-          ]
-        },
-        {
-          "title": "Boy, 14, found guilty of murdering teenager stabbed multiple times",
-          "link": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss",
-          "summary": "The body of Lilly Jones was found in Duffryn Park two days after she was reported missing.",
-          "published": "2026-12-08T15:33:59.000Z",
-          "section": "uk",
-          "score": 4.38,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.98,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/ck5y1l9w7rnvo?at_medium=RSS&at_campaign=rss",
-              "title": "Boy, 14, found guilty of murdering teenager stabbed multiple times"
-            }
-          ]
-        },
-        {
-          "title": "TRNSMT organisers axe Scotland's biggest music festival",
-          "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
-          "summary": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
-          "published": "2026-12-08T14:34:49.000Z",
-          "section": "uk",
-          "score": 4.28,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.88,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
-              "title": "TRNSMT organisers axe Scotland's biggest music festival"
-            }
-          ]
-        },
-        {
-          "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-          "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-          "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-          "published": "2026-12-08T13:37:16.000Z",
-          "section": "uk",
-          "score": 4.19,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.79,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-              "title": "'Knock louder!' - Parcel delivery firms may face stricter rules"
-            }
-          ]
-        }
-      ],
-      "dropped": 15
+      "dropped": 18
     },
     {
       "id": "us",
@@ -840,105 +861,287 @@
       "total": 30,
       "items": [
         {
-          "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-          "summary": "The source of $300 million for Trump's Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats could challenge the funding come January.",
-          "published": "2026-12-08T11:52:35.000Z",
+          "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+          "link": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+          "summary": "President Donald Trump emailed members of the Federal Reserve's board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered.",
+          "published": "2026-12-09T13:57:09.000Z",
           "section": "us",
-          "score": 5.35,
+          "score": 4.91,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.65,
+            "recency": 1.61,
             "promoted": [
-              "urc"
+              "federal reserve"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+              "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting"
+            }
+          ]
+        },
+        {
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+          "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+          "published": "2026-12-09T12:10:33.000Z",
+          "section": "us",
+          "score": 4.88,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.48,
+            "promoted": [
+              "indicted"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "NPR",
-              "link": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-              "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'"
+              "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+              "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed"
             }
           ]
         },
         {
-          "title": "WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran",
-          "link": "https://www.pbs.org/newshour/economy/watch-bessent-and-clayton-announce-new-sanctions-against-illicit-shipping-facilitators-helping-iran",
-          "summary": "\"Iran has no oil on the water,\" Treasury Secretary Scott Bessent said. \"We have proven to the world that it can live without Iranian oil.\"",
-          "published": "2026-12-08T15:32:45.000Z",
+          "title": "How a Supreme Court case could make it harder to register to vote",
+          "link": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+          "summary": "The Supreme Court heard arguments in a case that could allow states to add new restrictions to voter registration. At issue are provisions of Arizona's election law passed by the state's GOP-led legislature after President Trump's false claims about fraud in the 2020 election. Amna Nawaz discussed the case with News Hour Supreme Court analyst Amy Howe of SCOTUSblog and Jessica Huseman of Votebeat.",
+          "published": "2026-12-08T23:40:29.000Z",
           "section": "us",
-          "score": 4.27,
+          "score": 4.2,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.97,
+            "recency": 0.8,
+            "promoted": [
+              "fraud"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+              "title": "How a Supreme Court case could make it harder to register to vote"
+            }
+          ]
+        },
+        {
+          "title": "November's U.S. home sales ground to slowest pace in more than 16 years",
+          "link": "https://www.pbs.org/newshour/economy/novembers-u-s-home-sales-ground-to-slowest-pace-in-more-than-16-years",
+          "summary": "The nation's housing slump deepened last month as rising mortgage rates froze out many would-be homebuyers.",
+          "published": "2026-12-09T16:46:45.000Z",
+          "section": "us",
+          "score": 4.16,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.86,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/economy/watch-bessent-and-clayton-announce-new-sanctions-against-illicit-shipping-facilitators-helping-iran",
-              "title": "WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran"
+              "link": "https://www.pbs.org/newshour/economy/novembers-u-s-home-sales-ground-to-slowest-pace-in-more-than-16-years",
+              "title": "November's U.S. home sales ground to slowest pace in more than 16 years"
             }
           ]
         },
         {
-          "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-          "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
-          "published": "2026-12-08T13:59:29.000Z",
+          "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+          "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+          "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool transcends the news cycle.",
+          "published": "2026-12-09T16:20:13.000Z",
           "section": "us",
-          "score": 4.13,
+          "score": 4.12,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.83,
+            "recency": 1.82,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "NPR",
-              "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-              "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute"
+              "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+              "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either"
             }
           ]
         },
         {
-          "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-          "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-          "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
-          "published": "2026-12-08T13:58:43.000Z",
+          "title": "New Zealand finds design problems in Airbus jet switch that killed an engine during a flight",
+          "link": "https://www.pbs.org/newshour/nation/new-zealand-finds-design-problems-in-airbus-jet-switch-that-killed-an-engine-during-a-flight",
+          "summary": "Investigators released a report Thursday into a 2024 New Zealand flight in which an Airbus A320neo flying from the capital Wellington to Sydney experienced a single engine shutdown at 36,000 feet.",
+          "published": "2026-12-09T16:16:04.000Z",
           "section": "us",
-          "score": 4.13,
+          "score": 4.11,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.83,
+            "recency": 1.81,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-              "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate"
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/nation/new-zealand-finds-design-problems-in-airbus-jet-switch-that-killed-an-engine-during-a-flight",
+              "title": "New Zealand finds design problems in Airbus jet switch that killed an engine during a flight"
+            }
+          ]
+        }
+      ],
+      "dropped": 24
+    },
+    {
+      "id": "carbon",
+      "name": "Climate and carbon",
+      "total": 16,
+      "items": [
+        {
+          "title": "Relae And Microsoft Publish New Framework For Sourcing Rock And Minerals In CDR",
+          "link": "https://carbonherald.com/relae-publishes-new-framework-for-sourcing-rock-and-minerals-in-cdr-in-collaboration-with-microsoft/?utm_source=rss&utm_medium=rss&utm_campaign=relae-publishes-new-framework-for-sourcing-rock-and-minerals-in-cdr-in-collaboration-with-microsoft",
+          "summary": "Relae, in partnership with Microsoft, has released a new framework for sourcing rock and minerals in carbon dioxide… The post Relae And Microsoft Publish New Framework For Sourcing Rock And Minerals In CDR appeared first on Carbon Herald .",
+          "published": "2026-12-08T14:53:28.000Z",
+          "section": "carbon",
+          "score": 6.22,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.52,
+            "promoted": [
+              "cdr",
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/relae-publishes-new-framework-for-sourcing-rock-and-minerals-in-cdr-in-collaboration-with-microsoft/?utm_source=rss&utm_medium=rss&utm_campaign=relae-publishes-new-framework-for-sourcing-rock-and-minerals-in-cdr-in-collaboration-with-microsoft",
+              "title": "Relae And Microsoft Publish New Framework For Sourcing Rock And Minerals In CDR"
             }
           ]
         },
         {
-          "title": "A far-right party will lead a German state for the first time since the Nazi era",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-          "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
-          "published": "2026-12-08T12:29:28.000Z",
-          "section": "us",
+          "title": "EXCLUSIVE: Terradot And IGME-CSIC To Explore ERW Viability In Spain",
+          "link": "https://carbonherald.com/exclusive-terradot-and-igme-csic-to-explore-erw-viability-in-spain/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terradot-and-igme-csic-to-explore-erw-viability-in-spain",
+          "summary": "U.S.-based carbon removal company Terradot has announced a new partnership with the Geological and Mining Institute of Spain… The post EXCLUSIVE: Terradot And IGME-CSIC To Explore ERW Viability In Spain appeared first on Carbon Herald .",
+          "published": "2026-12-09T13:01:10.000Z",
+          "section": "carbon",
+          "score": 5.84,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.54,
+            "promoted": [
+              "carbon removal"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/exclusive-terradot-and-igme-csic-to-explore-erw-viability-in-spain/?utm_source=rss&utm_medium=rss&utm_campaign=exclusive-terradot-and-igme-csic-to-explore-erw-viability-in-spain",
+              "title": "EXCLUSIVE: Terradot And IGME-CSIC To Explore ERW Viability In Spain"
+            }
+          ]
+        },
+        {
+          "title": "EU ETS Reform Advances With Stricter Carbon Limits, New Removal Rules And Aviation Changes",
+          "link": "https://carbonherald.com/eu-ets-reform-advances-with-stricter-carbon-limits-new-removal-rules-and-aviation-changes/?utm_source=rss&utm_medium=rss&utm_campaign=eu-ets-reform-advances-with-stricter-carbon-limits-new-removal-rules-and-aviation-changes",
+          "summary": "The European Parliament’s Environment Committee has backed a compromise on the EU ETS Reform, advancing changes to the… The post EU ETS Reform Advances With Stricter Carbon Limits, New Removal Rules And Aviation Changes appeared first on Carbon Herald .",
+          "published": "2026-12-09T18:00:44.000Z",
+          "section": "carbon",
+          "score": 5.47,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.97,
+            "promoted": [
+              "eu ets"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/eu-ets-reform-advances-with-stricter-carbon-limits-new-removal-rules-and-aviation-changes/?utm_source=rss&utm_medium=rss&utm_campaign=eu-ets-reform-advances-with-stricter-carbon-limits-new-removal-rules-and-aviation-changes",
+              "title": "EU ETS Reform Advances With Stricter Carbon Limits, New Removal Rules And Aviation Changes"
+            }
+          ]
+        },
+        {
+          "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+          "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+          "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds… The post Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol appeared first on Carbon Brief .",
+          "published": "2026-12-09T10:22:00.000Z",
+          "section": "carbon",
+          "score": 4.75,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.3,
+            "recency": 1.35,
+            "promoted": [
+              "rome"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Brief",
+              "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+              "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol"
+            }
+          ]
+        },
+        {
+          "title": "Montana Helium And Carbon Storage Project Gets Federal Green Light",
+          "link": "https://carbonherald.com/montana-helium-and-carbon-storage-project-gets-federal-green-light/?utm_source=rss&utm_medium=rss&utm_campaign=montana-helium-and-carbon-storage-project-gets-federal-green-light",
+          "summary": "Big Sky Industrial has secured an important regulatory milestone after receiving EPA approval for its CO2 monitoring, reporting… The post Montana Helium And Carbon Storage Project Gets Federal Green Light appeared first on Carbon Herald .",
+          "published": "2026-12-09T16:23:11.000Z",
+          "section": "carbon",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.82,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/montana-helium-and-carbon-storage-project-gets-federal-green-light/?utm_source=rss&utm_medium=rss&utm_campaign=montana-helium-and-carbon-storage-project-gets-federal-green-light",
+              "title": "Montana Helium And Carbon Storage Project Gets Federal Green Light"
+            }
+          ]
+        },
+        {
+          "title": "Nvidia Withdraws From SBTi As Scrutiny Of AI’s Carbon Footprint Grows",
+          "link": "https://carbonherald.com/nvidia-withdraws-from-sbti-as-scrutiny-of-ais-carbon-footprint-grows/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-withdraws-from-sbti-as-scrutiny-of-ais-carbon-footprint-grows",
+          "summary": "Nvidia has left the Science Based Targets initiative (SBTi), the organization that validates corporate emissions-reduction goals, after saying… The post Nvidia Withdraws From SBTi As Scrutiny Of AI’s Carbon Footprint Grows appeared first on Carbon Herald .",
+          "published": "2026-12-09T15:02:55.000Z",
+          "section": "carbon",
           "score": 4,
           "outlets": 1,
           "reasons": {
@@ -950,247 +1153,129 @@
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-              "title": "A far-right party will lead a German state for the first time since the Nazi era"
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/nvidia-withdraws-from-sbti-as-scrutiny-of-ais-carbon-footprint-grows/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-withdraws-from-sbti-as-scrutiny-of-ais-carbon-footprint-grows",
+              "title": "Nvidia Withdraws From SBTi As Scrutiny Of AI’s Carbon Footprint Grows"
             }
           ]
         },
         {
-          "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
-          "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-          "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
-          "published": "2026-12-08T11:57:52.000Z",
-          "section": "us",
-          "score": 3.95,
+          "title": "Dioxycle And Brenntag Partner On Electrically Produced Critical Chemicals",
+          "link": "https://carbonherald.com/dioxycle-and-brenntag-partner-on-electrically-produced-critical-chemicals/?utm_source=rss&utm_medium=rss&utm_campaign=dioxycle-and-brenntag-partner-on-electrically-produced-critical-chemicals",
+          "summary": "Dioxycle, a company specializing in next-gen electrically driven chemical manufacturing technologies, has partnered with chemicals and ingredients distribution… The post Dioxycle And Brenntag Partner On Electrically Produced Critical Chemicals appeared first on Carbon Herald .",
+          "published": "2026-12-09T13:54:54.000Z",
+          "section": "carbon",
+          "score": 3.91,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.65,
+            "recency": 1.61,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-              "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch"
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/dioxycle-and-brenntag-partner-on-electrically-produced-critical-chemicals/?utm_source=rss&utm_medium=rss&utm_campaign=dioxycle-and-brenntag-partner-on-electrically-produced-critical-chemicals",
+              "title": "Dioxycle And Brenntag Partner On Electrically Produced Critical Chemicals"
+            }
+          ]
+        },
+        {
+          "title": "Fluor Wins New Carbon Capture Deal With Federated Co-operatives In Canada",
+          "link": "https://carbonherald.com/fluor-wins-new-carbon-capture-deal-with-federated-co-operatives-in-canada/?utm_source=rss&utm_medium=rss&utm_campaign=fluor-wins-new-carbon-capture-deal-with-federated-co-operatives-in-canada",
+          "summary": "Fluor Corporation has secured an engineering and procurement contract from Federated Co-operatives Limited (FCL) for a carbon capture… The post Fluor Wins New Carbon Capture Deal With Federated Co-operatives In Canada appeared first on Carbon Herald .",
+          "published": "2026-12-09T13:20:26.000Z",
+          "section": "carbon",
+          "score": 3.87,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.57,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/fluor-wins-new-carbon-capture-deal-with-federated-co-operatives-in-canada/?utm_source=rss&utm_medium=rss&utm_campaign=fluor-wins-new-carbon-capture-deal-with-federated-co-operatives-in-canada",
+              "title": "Fluor Wins New Carbon Capture Deal With Federated Co-operatives In Canada"
             }
           ]
         }
       ],
-      "dropped": 24
-    },
-    {
-      "id": "carbon",
-      "name": "Climate and carbon",
-      "total": 9,
-      "items": [
-        {
-          "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
-          "link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-          "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called… The post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Carbon Brief .",
-          "published": "2026-12-08T13:41:41.000Z",
-          "section": "carbon",
-          "score": 4.5,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.3,
-            "recency": 1.8,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Carbon Brief",
-              "link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-              "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’"
-            }
-          ]
-        },
-        {
-          "title": "What Color Is the Ocean?",
-          "link": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/",
-          "summary": "Pantone has just announced their newest color of the year for 2027. “Aqua Splash” is a bright blue-green that the company intends to be interpreted as refreshing and allows viewers to take a step away from the hustle and bustle of everyday life. The color was also chosen for its connection to nature by highlighting […]",
-          "published": "2026-12-08T13:30:00.000Z",
-          "section": "carbon",
-          "score": 3.98,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.78,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/08122026/what-color-is-the-ocean/",
-              "title": "What Color Is the Ocean?"
-            }
-          ]
-        },
-        {
-          "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain.",
-          "link": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/",
-          "summary": "The Dam Next Door: Second in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jefferson County, Alabama. Read the first story here. Larry Ward says he was very conservative about spending money when he headed the finance committee of the board overseeing Birmingham Water […]",
-          "published": "2026-12-08T10:00:00.000Z",
-          "section": "carbon",
-          "score": 3.7,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.5,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/08122026/central-alabama-water-halted-lake-purdy-dam-repairs/",
-              "title": "Alabama’s Largest Water Utility Halted Major Dam Repairs. Engineers Say Serious Risks Remain."
-            }
-          ]
-        },
-        {
-          "title": "A Leading Gas Exporter Eyes a New Market: Data Centers",
-          "link": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
-          "summary": "As the nation’s output of natural gas reaches record highs, one company wants to consume an increasing share of the fuel. Venture Global has charted an ambitious course for growth, with plans to become the nation’s largest exporter of liquefied natural gas, or LNG. Its second export terminal just began commercial operations. Its third is […]",
-          "published": "2026-12-08T09:55:00.000Z",
-          "section": "carbon",
-          "score": 3.69,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.49,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/08122026/venture-global-wants-to-power-data-centers/",
-              "title": "A Leading Gas Exporter Eyes a New Market: Data Centers"
-            }
-          ]
-        },
-        {
-          "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
-          "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
-          "summary": "More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100 appeared first on Carbon Brief .",
-          "published": "2026-12-07T20:00:00.000Z",
-          "section": "carbon",
-          "score": 3.45,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.3,
-            "recency": 0.75,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Carbon Brief",
-              "link": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
-              "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100"
-            }
-          ]
-        },
-        {
-          "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
-          "link": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
-          "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim… The post Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next appeared first on Carbon Brief .",
-          "published": "2026-12-07T17:30:00.000Z",
-          "section": "carbon",
-          "score": 3.36,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.3,
-            "recency": 0.66,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Carbon Brief",
-              "link": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
-              "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next"
-            }
-          ]
-        },
-        {
-          "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection",
-          "link": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
-          "summary": "BESSEMER, Ala.—The U.S. Fish and Wildlife Service plans to move forward on a petition seeking protections under the Endangered Species Act for the Birmingham darter, a newly discovered species of fish found only in a few places in central Alabama. The decision comes in the wake of an announcement by Alabama nonprofits that they intended […]",
-          "published": "2026-12-08T00:30:22.000Z",
-          "section": "carbon",
-          "score": 3.14,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.94,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/",
-              "title": "Existentially Threatened by a Data Center, This Colorful Fish Moves One Step Closer to Federal Protection"
-            }
-          ]
-        },
-        {
-          "title": "Abandoned",
-          "link": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/",
-          "summary": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News. The American oil industry traces its roots to western Pennsylvania. It brought a specific kind of development to the region but also left behind hundreds of thousands of since-abandoned wells. Over the past year, Pennsylvania-based ICN senior editor Kiley Bense, ICN data […]",
-          "published": "2026-12-07T10:30:00.000Z",
-          "section": "carbon",
-          "score": 2.67,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.47,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/07122026/inside-climate-podcast-pennsylvania-abandoned-wells/",
-              "title": "Abandoned"
-            }
-          ]
-        }
-      ],
-      "dropped": 1
+      "dropped": 8
     },
     {
       "id": "rugby",
       "name": "Rugby",
-      "total": 38,
+      "total": 43,
       "items": [
+        {
+          "title": "The tale of an Ireland legend, Christian Dior & style icon McCloskey",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwr5gp2leyq5o?at_medium=RSS&at_campaign=rss",
+          "summary": "Ireland centre Stuart McCloskey tells BBC Sport NI about going from the rugby pitch to the catwalk, as well as his return for Ulster.",
+          "published": "2026-12-09T12:03:14.000Z",
+          "section": "rugby",
+          "score": 6.47,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.47,
+            "promoted": [
+              "ireland",
+              "ulster"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwr5gp2leyq5o?at_medium=RSS&at_campaign=rss",
+              "title": "The tale of an Ireland legend, Christian Dior & style icon McCloskey"
+            }
+          ]
+        },
+        {
+          "title": "Northampton look for Parisian cure for travel sickness",
+          "link": "https://www.rugbypass.com/news/northampton-look-for-parisian-cure-for-travel-sickness/",
+          "summary": "Northampton Saints boss Phil Dowson is relishing Friday night’s Champions Cup trip to Stade Français, hoping to end the away-day blues that have seen them lose all six games on the road.",
+          "published": "2026-12-09T16:21:35.000Z",
+          "section": "rugby",
+          "score": 5.52,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.82,
+            "promoted": [
+              "champions cup"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/northampton-look-for-parisian-cure-for-travel-sickness/",
+              "title": "Northampton look for Parisian cure for travel sickness"
+            }
+          ]
+        },
         {
           "title": "Ireland hopeful Jamie Benson suffers unlucky break",
           "link": "https://www.rugbypass.com/news/ireland-hopeful-jamie-benson-suffers-unlucky-break/",
           "summary": "Ireland hopeful Jamie Benson is set for an extended spell on the sidelines after suffering a lower leg fracture injury during Ulster's URC 31-21 victory over Cardiff on Saturday.",
           "published": "2026-12-08T13:50:01.000Z",
           "section": "rugby",
-          "score": 6.71,
+          "score": 5.39,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.81,
+            "recency": 0.49,
             "promoted": [
               "ireland",
               "ulster"
@@ -1206,139 +1291,67 @@
           ]
         },
         {
-          "title": "New Saracens deal for England hooker Dan",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmd61p42xn49o?at_medium=RSS&at_campaign=rss",
-          "summary": "England hooker Theo Dan, who is approaching 100 appearances for Saracens, signs a new two-year contract with the club.",
-          "published": "2026-12-08T15:22:13.000Z",
+          "title": "Exeter boss hopes Champions Cup can kickstart season",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6702vdp7z71o?at_medium=RSS&at_campaign=rss",
+          "summary": "Exeter boss Rob Baxter hopes a good Champions Cup performance against Connacht on Sunday can kickstart his side's season.",
+          "published": "2026-12-09T11:29:31.000Z",
           "section": "rugby",
-          "score": 5.18,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.96,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmd61p42xn49o?at_medium=RSS&at_campaign=rss",
-              "title": "New Saracens deal for England hooker Dan"
-            },
-            {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/englands-theo-dan-signs-new-saracens-deal-with-major-exit-looming-jamie-george/",
-              "title": "England's Theo Dan signs new Saracens deal with major exit looming"
-            }
-          ]
-        },
-        {
-          "title": "Neutral venue to host 2027 Elior Champ Final in historic move",
-          "link": "https://www.rugbypass.com/news/neutral-venue-to-host-2027-elior-champ-final-in-historic-move/",
-          "summary": "Last year’s Elior Champ Rugby Grand Final at Bedford’s Goldington Road witnessed over 6,000 tickets snapped up in record time, as Worcester Warriors beat the hosts to mark their return to pro rugby in style.",
-          "published": "2026-12-08T15:15:24.000Z",
-          "section": "rugby",
-          "score": 4.25,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.95,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/neutral-venue-to-host-2027-elior-champ-final-in-historic-move/",
-              "title": "Neutral venue to host 2027 Elior Champ Final in historic move"
-            }
-          ]
-        },
-        {
-          "title": "Northampton to host Champ Rugby play-off final",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crx271p5jdl7o?at_medium=RSS&at_campaign=rss",
-          "summary": "Northampton Saints' Franklin's Gardens will host the 2026-27 Champ Rugby play-off final.",
-          "published": "2026-12-08T14:11:16.000Z",
-          "section": "rugby",
-          "score": 4.25,
+          "score": 5.23,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.85,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crx271p5jdl7o?at_medium=RSS&at_campaign=rss",
-              "title": "Northampton to host Champ Rugby play-off final"
-            }
-          ]
-        },
-        {
-          "title": "Leinster issue positive update on Springbok enforcer RG Snyman",
-          "link": "https://www.rugbypass.com/news/leinster-issue-positive-update-on-springbok-enforcer-rg-snyman/",
-          "summary": "The 31-year-old suffered the third ACL injury of his career in a URC match against Glasgow in March, but might not have to wait too much longer for his first appearance of the season.",
-          "published": "2026-12-07T13:51:32.000Z",
-          "section": "rugby",
-          "score": 4.25,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 0.55,
+            "recency": 1.43,
             "promoted": [
-              "leinster"
+              "connacht"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6702vdp7z71o?at_medium=RSS&at_campaign=rss",
+              "title": "Exeter boss hopes Champions Cup can kickstart season"
+            }
+          ]
+        },
+        {
+          "title": "New mega TV deal announced for Champions Cup and Challenge Cup",
+          "link": "https://www.rugbypass.com/news/new-mega-tv-deal-announced-for-champions-cup-and-challenge-cup/",
+          "summary": "Premier Sports have retained the UK TV rights for the Investec Champions Cup and the EPCR Challenge Cup until at least 2032, after signing a new five-year deal.",
+          "published": "2026-12-09T11:12:34.000Z",
+          "section": "rugby",
+          "score": 5.11,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.41,
+            "promoted": [
+              "champions cup"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/leinster-issue-positive-update-on-springbok-enforcer-rg-snyman/",
-              "title": "Leinster issue positive update on Springbok enforcer RG Snyman"
+              "link": "https://www.rugbypass.com/news/new-mega-tv-deal-announced-for-champions-cup-and-challenge-cup/",
+              "title": "New mega TV deal announced for Champions Cup and Challenge Cup"
             }
           ]
         },
         {
-          "title": "Cross-code star suffers major fall from grace in 2026 RugbyPass Top 100",
-          "link": "https://www.rugbypass.com/news/cross-code-star-suffers-major-fall-from-grace-in-rugbypass-top-100-in-2026/",
-          "summary": "The countdown to discover RugbyPass’ top men’s player in the world for 2025 has begun with the launch of the Top 100 this week.",
-          "published": "2026-12-08T13:19:35.000Z",
+          "title": "Gavin Hickie: 'If we are all pulling in the same direction and fans can see where we’re going, then I’m very optimistic.'",
+          "link": "https://www.rugbypass.com/plus/gavin-hickie-were-no1-in-the-country-and-weve-been-more-often-no-1-over-the-last-four-or-five-years-than-we-havent/",
+          "summary": "The former Ireland Sevens captain and cousin of former Ireland wing, Denis, is coaching in the US and sees its mass potential",
+          "published": "2026-12-09T13:29:20.000Z",
           "section": "rugby",
-          "score": 4.07,
+          "score": 5.08,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.77,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/cross-code-star-suffers-major-fall-from-grace-in-rugbypass-top-100-in-2026/",
-              "title": "Cross-code star suffers major fall from grace in 2026 RugbyPass Top 100"
-            }
-          ]
-        },
-        {
-          "title": "2026/27 Celtic Challenge: Talking points from Round 1 as Thunder stun Wolfhounds",
-          "link": "https://www.rugbypass.com/news/2026-27-celtic-challenge-talking-points-from-round-1-as-thunder-stun-wolfhounds/",
-          "summary": "The 2026/27 Celtic Challenge competition got underway over the weekend. As two teams from Wales, Ireland and Scotland battle it out in a 10-round tournament with the top four sides in the table advancing to the knockout stages.",
-          "published": "2026-12-07T10:30:53.000Z",
-          "section": "rugby",
-          "score": 3.97,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 0.47,
+            "recency": 1.58,
             "promoted": [
               "ireland"
             ],
@@ -1347,36 +1360,63 @@
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/2026-27-celtic-challenge-talking-points-from-round-1-as-thunder-stun-wolfhounds/",
-              "title": "2026/27 Celtic Challenge: Talking points from Round 1 as Thunder stun Wolfhounds"
+              "link": "https://www.rugbypass.com/plus/gavin-hickie-were-no1-in-the-country-and-weve-been-more-often-no-1-over-the-last-four-or-five-years-than-we-havent/",
+              "title": "Gavin Hickie: 'If we are all pulling in the same direction and fans can see where we’re going, then I’m very optimistic.'"
             }
           ]
         },
         {
-          "title": "Newcastle pair Benitez Cruz and Moreno sign new deals",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987re4d6jmo?at_medium=RSS&at_campaign=rss",
-          "summary": "Newcastle Red Bulls pair Simon Benitez Cruz and Francisco Moreno extend their contracts to stay with the Prem club for a further two years.",
-          "published": "2026-12-08T10:46:26.000Z",
+          "title": "Ruwald van der Merwe: 'We came back from church on my daughter's birthday and our house was broken into'",
+          "link": "https://www.rugbypass.com/plus/ruwald-van-der-merwe-we-came-back-from-church-on-my-daughters-birthday-and-our-house-was-broken-into/",
+          "summary": "The new Glasgow forward suffered a burglary on his daughter's first birthday, but is revelling in what he thought was an improbable move to a top European club.",
+          "published": "2026-12-09T09:18:36.000Z",
           "section": "rugby",
-          "score": 3.96,
+          "score": 4.98,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.28,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/plus/ruwald-van-der-merwe-we-came-back-from-church-on-my-daughters-birthday-and-our-house-was-broken-into/",
+              "title": "Ruwald van der Merwe: 'We came back from church on my daughter's birthday and our house was broken into'"
+            }
+          ]
+        },
+        {
+          "title": "'Beauty' of rugby motivated Todaro during rehab",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63rg203rer3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Northampton Saints and Italy wing Edoardo Todaro says the \"beauty\" of playing rugby inspired him during his recovery from a serious knee injury.",
+          "published": "2026-12-09T16:15:29.000Z",
+          "section": "rugby",
+          "score": 4.91,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.56,
-            "promoted": [],
+            "recency": 1.81,
+            "promoted": [
+              "italy"
+            ],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw987re4d6jmo?at_medium=RSS&at_campaign=rss",
-              "title": "Newcastle pair Benitez Cruz and Moreno sign new deals"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63rg203rer3o?at_medium=RSS&at_campaign=rss",
+              "title": "'Beauty' of rugby motivated Todaro during rehab"
             }
           ]
         }
       ],
-      "dropped": 30
+      "dropped": 35
     },
     {
       "id": "sport",
@@ -1384,92 +1424,43 @@
       "total": 36,
       "items": [
         {
-          "title": "Charlie O'Shea out for up to four months following ankle surgery",
-          "link": "https://www.the42.ie/charlie-oshea-injury-update-7251748-Dec2026/",
-          "summary": "JJ Hanrahan is now the only fit out-half for Munster after four injuries.",
-          "published": "2026-12-08T14:35:06.000Z",
+          "title": "Leinster’s start, Munster’s challenge, and Connacht’s chance",
+          "link": "https://www.the42.ie/irish-provinces-champions-cup-2-7252822-Dec2026/",
+          "summary": "Gav, Ciarán and Murray discuss how the Irish provinces are shaping up for Champions Cup action, while Ulster look to kick on in the Challenge Cup.",
+          "published": "2026-12-09T14:23:53.000Z",
           "section": "sport",
-          "score": 6.08,
+          "score": 7.05,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.88,
+            "recency": 1.65,
             "promoted": [
-              "munster"
+              "irish",
+              "leinster"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/charlie-oshea-injury-update-7251748-Dec2026/",
-              "title": "Charlie O'Shea out for up to four months following ankle surgery"
+              "link": "https://www.the42.ie/irish-provinces-champions-cup-2-7252822-Dec2026/",
+              "title": "Leinster’s start, Munster’s challenge, and Connacht’s chance"
             }
           ]
         },
         {
-          "title": "Ulster confirm Jamie Benson sustained lower-leg fracture against Cardiff",
-          "link": "https://www.the42.ie/ulster-rugby-injury-news-7251600-Dec2026/",
-          "summary": "Rob Baloucoune and Tom Stewart have also suffered injuries.",
-          "published": "2026-12-08T13:12:22.000Z",
+          "title": "World Cup, Troy Parrott’s exploits and Katie Taylor: Ireland’s top Google searches of 2026",
+          "link": "https://www.the42.ie/most-searched-terms-ireland-2-7253502-Dec2026/",
+          "summary": "Football fever dominated Irish search engines with the World Cup topping the overall list.",
+          "published": "2026-12-09T16:24:40.000Z",
           "section": "sport",
-          "score": 5.96,
+          "score": 5.82,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.76,
-            "promoted": [
-              "ulster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "The 42",
-              "link": "https://www.the42.ie/ulster-rugby-injury-news-7251600-Dec2026/",
-              "title": "Ulster confirm Jamie Benson sustained lower-leg fracture against Cardiff"
-            }
-          ]
-        },
-        {
-          "title": "Galway United sign veteran defender Paddy Barrett",
-          "link": "https://www.the42.ie/league-of-ireland-transfers-4-7251551-Dec2026/",
-          "summary": "Cork City have appointed former player Greg Bolger to their coaching staff.",
-          "published": "2026-12-08T12:42:39.000Z",
-          "section": "sport",
-          "score": 5.72,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.4,
-            "recency": 1.72,
-            "promoted": [
-              "cork"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "The 42",
-              "link": "https://www.the42.ie/league-of-ireland-transfers-4-7251551-Dec2026/",
-              "title": "Galway United sign veteran defender Paddy Barrett"
-            }
-          ]
-        },
-        {
-          "title": "How can Ireland make World Cup qualification the norm?",
-          "link": "https://www.the42.ie/ireland-women-world-cup-qualification-7251511-Dec2026/",
-          "summary": "Four years on from their Women’s World Cup debut, Ireland stamped their ticket back to the big dance with a 3-0 aggregate win over Poland. What can Carla Ward’s side realistically expect to achieve next summer? And what do the FAI need to do to make sure that this is not a missed opportunity?",
-          "published": "2026-12-08T11:38:58.000Z",
-          "section": "sport",
-          "score": 5.63,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.4,
-            "recency": 1.63,
+            "recency": 1.82,
             "promoted": [
               "ireland"
             ],
@@ -1478,8 +1469,58 @@
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/ireland-women-world-cup-qualification-7251511-Dec2026/",
-              "title": "How can Ireland make World Cup qualification the norm?"
+              "link": "https://www.the42.ie/most-searched-terms-ireland-2-7253502-Dec2026/",
+              "title": "World Cup, Troy Parrott’s exploits and Katie Taylor: Ireland’s top Google searches of 2026"
+            }
+          ]
+        },
+        {
+          "title": "Premier Sports extends European rugby broadcast deal until 2032",
+          "link": "https://www.the42.ie/premier-sports-european-rugby-7252816-Dec2026/",
+          "summary": "Irish province’s games continue to be shown live on subscription channel.",
+          "published": "2026-12-09T11:32:35.000Z",
+          "section": "sport",
+          "score": 5.43,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.4,
+            "recency": 1.43,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "The 42",
+              "link": "https://www.the42.ie/premier-sports-european-rugby-7252816-Dec2026/",
+              "title": "Premier Sports extends European rugby broadcast deal until 2032"
+            }
+          ]
+        },
+        {
+          "title": "St Pat's youngsters on the brink of more Irish football history",
+          "link": "https://www.the42.ie/st-pats-youngsters-on-the-brink-of-more-irish-football-history-7252286-Dec2026/",
+          "summary": "It has been a busy few weeks for Ireland U17s captain Kian Quigley ahead of his side’s crucial match with Flora Tallinn today.",
+          "published": "2026-12-09T06:15:12.000Z",
+          "section": "sport",
+          "score": 5.1,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.4,
+            "recency": 1.1,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "The 42",
+              "link": "https://www.the42.ie/st-pats-youngsters-on-the-brink-of-more-irish-football-history-7252286-Dec2026/",
+              "title": "St Pat's youngsters on the brink of more Irish football history"
             }
           ]
         }
@@ -1489,225 +1530,227 @@
     {
       "id": "culture",
       "name": "Film and books",
-      "total": 27,
+      "total": 26,
       "items": [
         {
-          "title": "Three Different Movies in One Space: Twin Nigerian Directors Chuko and Arie Esiri on Adapting Virginia Woolf for “Clarissa”",
-          "link": "https://www.rogerebert.com/interviews/three-different-movies-in-one-space-twin-nigerian-directors-chuko-and-arie-esiri-on-adapting-virginia-woolf-for-clarissa",
-          "summary": "An interview with the directors of the excellent \"Clarissa,\" one of the best films of 2026.",
-          "published": "2026-12-08T14:22:19.000Z",
+          "title": "Sundance Announces 2027 Program, First in Boulder",
+          "link": "https://www.rogerebert.com/festivals/sundance-announces-2027-program-first-in-boulder",
+          "summary": "The Sundance Film Festival has announced its first program outside of Park City. As the festival relocates to Boulder next month, we’ll be there with reviews of almost the entire program. Come back for me and check out what to expect from the official press release below. Today the nonprofit Sundance Institute announced 107 feature […]",
+          "published": "2026-12-09T17:00:00.000Z",
           "section": "culture",
-          "score": 4.36,
+          "score": 4.38,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.1,
-            "recency": 1.86,
+            "recency": 1.88,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "RogerEbert.com",
-              "link": "https://www.rogerebert.com/interviews/three-different-movies-in-one-space-twin-nigerian-directors-chuko-and-arie-esiri-on-adapting-virginia-woolf-for-clarissa",
-              "title": "Three Different Movies in One Space: Twin Nigerian Directors Chuko and Arie Esiri on Adapting Virginia Woolf for “Clarissa”"
+              "link": "https://www.rogerebert.com/festivals/sundance-announces-2027-program-first-in-boulder",
+              "title": "Sundance Announces 2027 Program, First in Boulder"
             }
           ]
         },
         {
-          "title": "Why the Cinematography of ‘You Can See Everything’ Looks Like ‘A Strange, Surrealist Dream’",
-          "link": "https://www.indiewire.com/features/craft/you-can-see-everything-cinematography-david-bolen-1235233887/",
-          "summary": "Cinematographer David Bolen didn't See Everything until he saw the film.",
-          "published": "2026-12-08T15:00:00.000Z",
+          "title": "Do You Know Ancient Rome’s Filthiest Poem?",
+          "link": "https://lithub.com/do-you-know-ancient-romes-filthiest-poem/",
+          "summary": "“Carmen 16 probably offers more of an impediment to the translator than any other poem in the corpus.” – T.N. Winter It’s been called the hardest poem to translate in Latin literature, the most disgusting, and the most misunderstood. Beginning",
+          "published": "2026-12-09T08:55:25.000Z",
+          "section": "culture",
+          "score": 4.36,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.26,
+            "promoted": [
+              "rome"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/do-you-know-ancient-romes-filthiest-poem/",
+              "title": "Do You Know Ancient Rome’s Filthiest Poem?"
+            }
+          ]
+        },
+        {
+          "title": "Leonardo DiCaprio’s Appian Way Signs First-Look Deal with David Ellison’s Paramount",
+          "link": "https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/",
+          "summary": "The Oscar-winning actor has returned to the studio that previously housed his company.",
+          "published": "2026-12-09T17:34:07.000Z",
+          "section": "culture",
+          "score": 4.13,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 1.93,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "IndieWire",
+              "link": "https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/",
+              "title": "Leonardo DiCaprio’s Appian Way Signs First-Look Deal with David Ellison’s Paramount"
+            }
+          ]
+        },
+        {
+          "title": "Watch Anne Carson’s stirring Nobel acceptance speech.",
+          "link": "https://lithub.com/watch-anne-carsons-stirring-nobel-acceptance-speech/",
+          "summary": "Anne Carson—the poet, academic, and 21st century high priestess of the Greek classics—received the Nobel Prize for Literature this year. As of today, you can watch her acceptance speech online. Awarded the prize for her “bold and inventive oeuvre,” Carson",
+          "published": "2026-12-09T15:10:39.000Z",
           "section": "culture",
           "score": 4.12,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.92,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/craft/you-can-see-everything-cinematography-david-bolen-1235233887/",
-              "title": "Why the Cinematography of ‘You Can See Everything’ Looks Like ‘A Strange, Surrealist Dream’"
-            }
-          ]
-        },
-        {
-          "title": "The ‘Obsession’ Sound Team Played with Negative Space to Avoid Horror Movie Clichés",
-          "link": "https://www.indiewire.com/features/craft/obsession-sound-design-david-kitchens-ben-zarai-interview-1235234163/",
-          "summary": "Sound supervisor David Kitchens and supervising sound editor and re-recording mixer Ben Zarai tell IndieWire how they crafted the film's most frightening — and funny — moments.",
-          "published": "2026-12-08T14:15:13.000Z",
-          "section": "culture",
-          "score": 4.05,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.85,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/craft/obsession-sound-design-david-kitchens-ben-zarai-interview-1235234163/",
-              "title": "The ‘Obsession’ Sound Team Played with Negative Space to Avoid Horror Movie Clichés"
-            }
-          ]
-        },
-        {
-          "title": "Lit Hub Daily: December 8, 2026",
-          "link": "https://lithub.com/lit-hub-daily-december-8-2026/",
-          "summary": "Why in the age of AI, we must strive to be “gracious readers with a honed sense of discernment who, having spent sufficient time with human-created language, approach the text without this precursory antipathy.” | Lit Hub Technology Andrew Clark",
-          "published": "2026-12-08T11:30:13.000Z",
-          "section": "culture",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
             "source": 1,
+            "recency": 1.72,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/watch-anne-carsons-stirring-nobel-acceptance-speech/",
+              "title": "Watch Anne Carson’s stirring Nobel acceptance speech."
+            }
+          ]
+        },
+        {
+          "title": "The Ten Best Films of 2026",
+          "link": "https://www.rogerebert.com/features/the-ten-best-films-of-2026",
+          "summary": "From Marys to Maddies to Minions, 2026 was an incredible year for movies.",
+          "published": "2026-12-09T14:00:00.000Z",
+          "section": "culture",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
             "recency": 1.62,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "Literary Hub",
-              "link": "https://lithub.com/lit-hub-daily-december-8-2026/",
-              "title": "Lit Hub Daily: December 8, 2026"
+              "name": "RogerEbert.com",
+              "link": "https://www.rogerebert.com/features/the-ten-best-films-of-2026",
+              "title": "The Ten Best Films of 2026"
             }
           ]
         },
         {
-          "title": "Here are the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress.",
-          "link": "https://lithub.com/here-are-the-recipients-of-the-2026-whiting-nonfiction-grant-for-works-in-progress/",
-          "summary": "Today, the Whiting Foundation announced the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress. Each of the ten grantees will receive $40,000 “to support the completion of their book.” Here are the 2026 recipients, along with a",
-          "published": "2026-12-08T11:00:49.000Z",
+          "title": "Nafissa Thompson-Spires has won the Center for Fiction’s 2026 First Novel Prize.",
+          "link": "https://lithub.com/nafissa-thompson-spires-has-won-the-center-for-fictions-2026-first-novel-prize/",
+          "summary": "Last night, at The Center for Fiction’s Annual Awards Benefit in New York City, Nafissa Thompson-Spires was awarded the Center for Fiction’s 2026 First Novel Prize, which comes with a purse of $15,000, for The Four Wives and Five Deaths",
+          "published": "2026-12-09T15:03:30.000Z",
           "section": "culture",
-          "score": 3.98,
+          "score": 4.11,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.58,
+            "recency": 1.71,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "Literary Hub",
-              "link": "https://lithub.com/here-are-the-recipients-of-the-2026-whiting-nonfiction-grant-for-works-in-progress/",
-              "title": "Here are the recipients of the 2026 Whiting Nonfiction Grant for Works in Progress."
-            }
-          ]
-        },
-        {
-          "title": "Whose Language? On Literary Prizes in the Age of AI",
-          "link": "https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/",
-          "summary": "Many weeks after the Zimbabwean writer Simbarashe Steyn Kundizeza was awarded the 2026 Caine Prize, and thereafter the ghostly specter of literary prize-winners accused of AI-generated writing was roused, the Board of Trustees of the Caine Prize for African Writing—a",
-          "published": "2026-12-08T09:00:40.000Z",
-          "section": "culture",
-          "score": 3.83,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.43,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Literary Hub",
-              "link": "https://lithub.com/whose-language-on-literary-prizes-in-the-age-of-ai/",
-              "title": "Whose Language? On Literary Prizes in the Age of AI"
+              "link": "https://lithub.com/nafissa-thompson-spires-has-won-the-center-for-fictions-2026-first-novel-prize/",
+              "title": "Nafissa Thompson-Spires has won the Center for Fiction’s 2026 First Novel Prize."
             }
           ]
         }
       ],
-      "dropped": 21
+      "dropped": 20
     },
     {
       "id": "longform",
       "name": "The long-form shelf",
-      "total": 57,
+      "total": 58,
       "items": [
         {
-          "title": "Is This Working?",
-          "link": "https://longreads.com/2026/12/08/hr-conference-essay/",
-          "summary": "\"At HR’s biggest conference, one writer learns what the office cops talk about when the rest of us aren’t around.\"",
-          "published": "2026-12-08T14:00:00.000Z",
+          "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+          "link": "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+          "summary": "“Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.”",
+          "published": "2026-12-09T13:00:00.000Z",
           "section": "longform",
-          "score": 4.53,
+          "score": 4.24,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.3,
-            "recency": 1.83,
+            "recency": 1.54,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "Longreads",
-              "link": "https://longreads.com/2026/12/08/hr-conference-essay/",
-              "title": "Is This Working?"
+              "link": "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+              "title": "What Can We Learn From the Absurdity of Boltzmann Brains?"
             }
           ]
         },
         {
-          "title": "You Had to Hear It",
-          "link": "https://longreads.com/2026/12/08/new-orleans-oral-history/",
-          "summary": "\"An oral history of New Orleans, told by the ear.\"",
-          "published": "2026-12-08T13:00:00.000Z",
+          "title": "Inside the Chinese City Where Furniture Dupes Are Made",
+          "link": "https://longreads.com/2026/12/09/foshan-china-furniture-dupes/",
+          "summary": "\"Across social media, influencers share the fake luxury pieces they got directly from China—for one-tenth the price. Here’s where that viral sofa came from.\"",
+          "published": "2026-12-09T12:00:00.000Z",
           "section": "longform",
-          "score": 4.44,
+          "score": 4.17,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.3,
-            "recency": 1.74,
+            "recency": 1.47,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "Longreads",
-              "link": "https://longreads.com/2026/12/08/new-orleans-oral-history/",
-              "title": "You Had to Hear It"
+              "link": "https://longreads.com/2026/12/09/foshan-china-furniture-dupes/",
+              "title": "Inside the Chinese City Where Furniture Dupes Are Made"
             }
           ]
         },
         {
-          "title": "A Gravitational Lens",
-          "link": "https://www.theatlantic.com/photography/2026/12/day-8-2026-space-telescope-advent-calendar-gravitational-lens/689631/?utm_source=feed",
-          "summary": "The light from distant galaxies, stretched and distorted by strong gravitational fields",
-          "published": "2026-12-08T15:43:32.000Z",
+          "title": "Gadi Eisenkot Wants to Make Israel Rational Again",
+          "link": "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/?utm_source=feed",
+          "summary": "Whether he can instate his government may be the first test.",
+          "published": "2026-12-09T16:17:08.000Z",
           "section": "longform",
-          "score": 4.29,
+          "score": 4.11,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.99,
+            "recency": 1.81,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "The Atlantic",
-              "link": "https://www.theatlantic.com/photography/2026/12/day-8-2026-space-telescope-advent-calendar-gravitational-lens/689631/?utm_source=feed",
-              "title": "A Gravitational Lens"
+              "link": "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/?utm_source=feed",
+              "title": "Gadi Eisenkot Wants to Make Israel Rational Again"
             }
           ]
         }
       ],
-      "dropped": 54
+      "dropped": 55
     }
   ]
 }

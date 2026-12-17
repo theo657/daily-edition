@@ -1,25 +1,30 @@
 {
   "title": "The Daily Edition",
-  "editionDate": "2026-12-16",
-  "builtAt": "2026-12-16T00:38:34.000Z",
+  "editionDate": "2026-12-17",
+  "builtAt": "2026-12-17T11:11:22.740Z",
   "timezone": "Europe/Rome",
   "longformShelfSize": 3,
   "stats": {
     "feedsConfigured": 32,
-    "feedsOk": 29,
-    "itemsFetched": 663,
-    "itemsInWindow": 398,
-    "blocked": 2,
-    "clusters": 382,
-    "merged": 12,
-    "sameOutletDuplicates": 4,
-    "shown": 65
+    "feedsOk": 28,
+    "itemsFetched": 624,
+    "itemsInWindow": 402,
+    "blocked": 0,
+    "clusters": 391,
+    "merged": 5,
+    "sameOutletDuplicates": 6,
+    "shown": 67
   },
   "failures": [
     {
-      "name": "Carbon Herald",
-      "id": "carbonherald",
-      "error": "no items in response"
+      "name": "Marginal Carbon",
+      "id": "marginal",
+      "error": "HTTP 403"
+    },
+    {
+      "name": "Rugby Unity",
+      "id": "rugbyunity",
+      "error": "HTTP 403"
     },
     {
       "name": "Quillette",
@@ -36,113 +41,41 @@
     {
       "id": "world",
       "name": "Wires and world",
-      "total": 71,
+      "total": 65,
       "items": [
         {
-          "title": "UN decries Haiti raids that killed nearly 300 people",
-          "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-          "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-          "published": "2026-12-15T17:32:27.000Z",
+          "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
+          "link": "https://www.france24.com/en/video/20261217-france-s-far-right-to-attend-auschwitz-survivor-tribute-despite-family-s-objection",
+          "summary": "France's far-right National Rally party said Wednesday it would still take part in a national tribute to Holocaust survivor Ginette Kolinka, who died last week, despite opposition from her family and a call for \"decency\" from President Emmanuel Macron. A ceremony is to take place in Paris on Thursday honouring Kolinka, who was one of the last survivors of the Auschwitz-Birkenau death camp living i",
+          "published": "2026-12-17T10:55:41.000Z",
           "section": "world",
-          "score": 4.91,
-          "outlets": 1,
+          "score": 5.19,
+          "outlets": 2,
           "reasons": {
-            "corroboration": 1.4,
+            "corroboration": 2.22,
             "source": 1,
-            "recency": 1.41,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-              "title": "UN decries Haiti raids that killed nearly 300 people"
-            }
-          ]
-        },
-        {
-          "title": "This French town has been crowned Europe's 'Best Organic City'",
-          "link": "https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city",
-          "summary": "Cussac-Fort-Médoc, a small town in southwestern France, has transformed the way it sources food by hiring its own personal market gardener. His seasonal fruit and vegetables now supply the local school, grocery store and restaurant. This approach has earned the town an award: Europe's \"Best Organic City\". Our Down to Earth team reports.",
-          "published": "2026-12-15T13:26:37.000Z",
-          "section": "world",
-          "score": 4.85,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.15,
-            "promoted": [
-              "urc"
-            ],
+            "recency": 1.97,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/down-to-earth/20261215-this-french-town-has-been-crowned-europe-s-best-organic-city",
-              "title": "This French town has been crowned Europe's 'Best Organic City'"
-            }
-          ]
-        },
-        {
-          "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-          "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-          "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-          "published": "2026-12-15T19:32:53.000Z",
-          "section": "world",
-          "score": 4.65,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.55,
-            "promoted": [
-              "italian"
-            ],
-            "demoted": []
-          },
-          "sources": [
+              "link": "https://www.france24.com/en/video/20261217-france-s-far-right-to-attend-auschwitz-survivor-tribute-despite-family-s-objection",
+              "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection"
+            },
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-              "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive"
+              "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+              "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor"
             }
           ]
         },
         {
-          "title": "Top court asks for Air India crash report to be submitted confidentially",
-          "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-          "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
-          "published": "2026-12-15T11:29:12.000Z",
-          "section": "world",
-          "score": 4.54,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.04,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-              "title": "Top court asks for Air India crash report to be submitted confidentially"
-            }
-          ]
-        },
-        {
-          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-          "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-          "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
-          "published": "2026-12-16T00:25:42.000Z",
+          "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "published": "2026-12-17T10:58:14.000Z",
           "section": "world",
           "score": 4.38,
           "outlets": 1,
@@ -156,154 +89,292 @@
           "sources": [
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-              "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams"
+              "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+              "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says"
             }
           ]
         },
         {
-          "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-          "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-          "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-          "published": "2026-12-16T00:23:55.000Z",
+          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+          "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+          "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+          "published": "2026-12-17T10:55:00.000Z",
           "section": "world",
-          "score": 4.38,
+          "score": 4.37,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.98,
+            "recency": 1.97,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-              "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse"
+              "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+              "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion"
             }
           ]
         },
         {
-          "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-          "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-          "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
-          "published": "2026-12-15T23:02:39.000Z",
+          "title": "Going overboard for Christmas: German family sets decorated tree world record",
+          "link": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
+          "summary": "A christmas forest... in the middle of the living room. A German family has just broken its own world record for the largest amount of decorated christmas trees in one place. Meet Thomas Jeromin, a man whose passion for christmas goes far beyond a simple dinner and presents.",
+          "published": "2026-12-17T11:07:13.000Z",
           "section": "world",
-          "score": 4.15,
+          "score": 4.29,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
+            "recency": 1.99,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
+              "title": "Going overboard for Christmas: German family sets decorated tree world record"
+            }
+          ]
+        },
+        {
+          "title": "EU leaders agree Ukraine can take further step in membership bid",
+          "link": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
+          "summary": "European Union ⁠leaders agreed on Wednesday ​to advance Ukraine's bid to join the bloc by opening up the ​full range of membership negotiations even as the country battles Russia's invasion. The ‌EU accession process generally involves years-long negotiations, further complicated in ⁠the case of Ukraine by the ongoing war. FRANCE 24's Gulliver Cragg reports from Lviv, Ukraine.",
+          "published": "2026-12-17T11:04:00.000Z",
+          "section": "world",
+          "score": 4.29,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.99,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
+              "title": "EU leaders agree Ukraine can take further step in membership bid"
+            }
+          ]
+        },
+        {
+          "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations",
+          "link": "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations",
+          "summary": "Russia continues to pound Ukraine’s energy infrastructure. In parts of the capital, Kyiv, and other cities, power cuts have become so frequent that, this winter, the lights are off more often than they’re on. FRANCE 24’s correspondent Gulliver Cragg has been granted rare access to one of Ukraine’s coal-fired power stations, where workers are racing to repair the damage – all too aware that, under ",
+          "published": "2026-12-17T11:02:12.000Z",
+          "section": "world",
+          "score": 4.28,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.98,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261217-under-russian-attack-inside-ukraine-s-race-to-repair-its-power-stations",
+              "title": "Under Russian attack: Inside Ukraine’s race to repair its power stations"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations'",
+          "link": "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations",
+          "summary": "Evacuations are intensifying from the Ukrainian cities of Sloviansk and Kramatorsk. Volunteers are taking enormous risks to evacuate civilians living just a few kilometres from the front line. Despite the danger, some residents are still reluctant to leave their homes.",
+          "published": "2026-12-17T10:54:03.000Z",
+          "section": "world",
+          "score": 4.27,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/europe/20261217-ukraine-fighting-donbas-wave-evacuations",
+              "title": "Ukraine: Escalating fighting in the Donbas leads to a 'wave of evacuations'"
+            }
+          ]
+        },
+        {
+          "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+          "link": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
+          "summary": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing. The killings, which took place in an area of southern Syria occupied by Israel, drew condemnation, including from Nepali Prime Minister Balendra Shah.",
+          "published": "2026-12-17T10:52:52.000Z",
+          "section": "world",
+          "score": 4.27,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
+              "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria"
+            }
+          ]
+        },
+        {
+          "title": "With time running out, UN Security Council fails to break deadlock over UN chief",
+          "link": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
+          "summary": "The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major powers just two weeks before Secretary-General Antonio Guterres steps down after a decade in office. The 15-member Security Council has until December 31 to avoid ​becoming leaderless, which ‌has happened only once in its 81-year history, when",
+          "published": "2026-12-17T10:50:36.000Z",
+          "section": "world",
+          "score": 4.27,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
+              "title": "With time running out, UN Security Council fails to break deadlock over UN chief"
+            }
+          ]
+        },
+        {
+          "title": "Nigeria hit by nationwide blackout after power grid collapse",
+          "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+          "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+          "published": "2026-12-17T09:33:39.000Z",
+          "section": "world",
+          "score": 4.25,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
             "recency": 1.85,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-              "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+              "title": "Nigeria hit by nationwide blackout after power grid collapse"
             }
           ]
         },
         {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-          "published": "2026-12-15T21:32:38.000Z",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+          "published": "2026-12-17T09:31:08.000Z",
           "section": "world",
-          "score": 4.12,
+          "score": 4.24,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.72,
+            "recency": 1.84,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-              "title": "Russia and Ukraine begin largest prisoner exchange of the war"
+              "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+              "title": "Trump vetoes Epstein files bill minutes before deadline"
             }
           ]
         },
         {
-          "title": "Tesla's self-driving system wins EU-wide approval",
-          "link": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
-          "summary": "A qualified majority of EU member states voted to approve Tesla's self-driving system, paving the way for the automaker to expand its deployment across Europe. Tesla had changed the name of the software from \"Full Self-Driving\" to \"Assisted Driving\" to avoid making drivers overly complacent. Also in the segment, Warren Buffett's will reveals the late billionaire had set aside millions for long-tim",
-          "published": "2026-12-15T22:18:38.000Z",
+          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+          "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+          "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+          "published": "2026-12-17T07:58:48.000Z",
           "section": "world",
-          "score": 4.08,
+          "score": 4.11,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.78,
+            "source": 1,
+            "recency": 1.71,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
-              "title": "Tesla's self-driving system wins EU-wide approval"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+              "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist"
             }
           ]
         },
         {
-          "title": "Israeli state inquiry into Oct. 7 to examine more than a decade of policy decisions",
-          "link": "https://www.csmonitor.com/World/Middle-East/2026/1215/oct-7-israel-hamas-inquiry-eisenkot-netanyahu?icid=rss",
-          "summary": "Israel’s new government says it has ordered an official inquiry into Oct. 7, 2023, and more than a decade leading up to it.",
-          "published": "2026-12-15T23:17:48.000Z",
+          "title": "Great movies for the whole family? They arrive once in a blue moon.",
+          "link": "https://www.csmonitor.com/Arts-Culture/Movies/2026/1217/10-family-movies-red-balloon-big-night?icid=rss",
+          "summary": "During the holidays, gather your kin around the electronic hearth for our film critic’s picks of movies that, in their own ways, bring joy to the world.",
+          "published": "2026-12-17T10:00:17.000Z",
           "section": "world",
-          "score": 4.07,
+          "score": 4.09,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 1.87,
+            "recency": 1.89,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "CS Monitor",
-              "link": "https://www.csmonitor.com/World/Middle-East/2026/1215/oct-7-israel-hamas-inquiry-eisenkot-netanyahu?icid=rss",
-              "title": "Israeli state inquiry into Oct. 7 to examine more than a decade of policy decisions"
+              "link": "https://www.csmonitor.com/Arts-Culture/Movies/2026/1217/10-family-movies-red-balloon-big-night?icid=rss",
+              "title": "Great movies for the whole family? They arrive once in a blue moon."
             }
           ]
         },
         {
-          "title": "Germany: Success of AfD puts democracy to the test",
-          "link": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf",
-          "summary": "Questions on identity, migration and democratic values have turned into major talking points in Germany, as the stellar rise of the Alternative for Germany (AfD) party upends values previously thought to be unshakable.",
-          "published": "2026-12-15T22:06:00.000Z",
+          "title": "As Route 66 turned 100, I found an American story beyond what I expected",
+          "link": "https://www.csmonitor.com/USA/Society/2026/1217/route-66-100th-anniversary-road-trip?icid=rss",
+          "summary": "The Monitor’s Heartland Correspondent Harry Bruinius reflects on what he discovered about America today by driving Route 66 during its 100th year.",
+          "published": "2026-12-17T10:00:10.000Z",
           "section": "world",
-          "score": 4.06,
+          "score": 4.09,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.76,
+            "source": 0.8,
+            "recency": 1.89,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "DW",
-              "link": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf",
-              "title": "Germany: Success of AfD puts democracy to the test"
+              "name": "CS Monitor",
+              "link": "https://www.csmonitor.com/USA/Society/2026/1217/route-66-100th-anniversary-road-trip?icid=rss",
+              "title": "As Route 66 turned 100, I found an American story beyond what I expected"
             }
           ]
         },
         {
-          "title": "🔴Live: President Trump give press conference to conclude G20 summit",
-          "link": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
-          "summary": "",
-          "published": "2026-12-15T21:59:02.000Z",
+          "title": "Live: France pays tribute to Holocaust survivor Ginette Kolinka",
+          "link": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
+          "summary": "French President Emmanuel Macron on Thursday leads a national tribute to Holocaust survivor Ginette Kolinka, who died earlier this month at the age of 101, in the main courtyard of Les Invalides in the heart of Paris. Watch FRANCE 24’s live coverage of the ceremony.",
+          "published": "2026-12-17T08:27:42.000Z",
           "section": "world",
           "score": 4.05,
           "outlets": 1,
@@ -317,85 +388,16 @@
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
-              "title": "🔴Live: President Trump give press conference to conclude G20 summit"
+              "link": "https://www.france24.com/en/france/20261217-holocaust-survivor-ginette-kolinka-s-grandson-to-skip-tribute-over-le-pen-party-attendance",
+              "title": "Live: France pays tribute to Holocaust survivor Ginette Kolinka"
             }
           ]
         },
         {
-          "title": "Nepal’s flood took his colleagues. Now, he’s helping their families.",
-          "link": "https://www.csmonitor.com/World/Asia-South-Central/2026/1215/Nepal-flood-aid-survivors?icid=rss",
-          "summary": "Arjun Neupane, who worked as a social officer at a now-destroyed hydropower plant, has been making sure aid reaches survivors.",
-          "published": "2026-12-15T22:43:35.000Z",
-          "section": "world",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.82,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "CS Monitor",
-              "link": "https://www.csmonitor.com/World/Asia-South-Central/2026/1215/Nepal-flood-aid-survivors?icid=rss",
-              "title": "Nepal’s flood took his colleagues. Now, he’s helping their families."
-            }
-          ]
-        },
-        {
-          "title": "‘Dozy Don’: Trump appears to fall asleep at G20 summit, sparking online mockery",
-          "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery",
-          "summary": "Donald Trump has been accused of falling asleep during the G20 summit he hosted in Florida, after viral footage appeared to show him struggling to stay awake. While the images are authentic, they do not establish whether the US president was actually asleep. The clip has sparked online mockery, with users dubbing him “Sleepy Donald” or “Dozy Don”, turning his own nickname for Joe Biden against him",
-          "published": "2026-12-15T21:26:29.000Z",
-          "section": "world",
-          "score": 4.01,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.71,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261215-dozy-don-trump-appears-to-fall-asleep-at-g20-summit-sparking-online-mockery",
-              "title": "‘Dozy Don’: Trump appears to fall asleep at G20 summit, sparking online mockery"
-            }
-          ]
-        },
-        {
-          "title": "Zelensky says he is ready to step down if Russia ends the war",
-          "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
-          "summary": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.",
-          "published": "2026-12-15T21:25:25.000Z",
-          "section": "world",
-          "score": 4.01,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.71,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
-              "title": "Zelensky says he is ready to step down if Russia ends the war"
-            }
-          ]
-        },
-        {
-          "title": "South Africa's ambassador to US fields fallout from G20 mineral deal pitch",
-          "link": "https://www.france24.com/en/south-africa-s-ambassador-to-us-fields-fallout-from-g20-mineral-deal-pitch",
-          "summary": "In tonight's edition, South Africa's ambassador to the US faces blowback over reportedly pitching a 31 billion dollar critical mineral deal to Washington. Also, concerns in Nigeria that thousands of Mahamid Arabs have fled into the country from Niger after they were forced out by authorities there. And Ghanaian lawmakers move forward for the third time on a homophobic bill that proposes tough jail",
-          "published": "2026-12-15T21:22:07.000Z",
+          "title": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
+          "link": "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
+          "summary": "A four-year-old male panda named Ziyu and a three-year-old female, Xingyun, are due to arrive at the Beauval Zoo in central France in China's latest shot at panda diplomacy. The pair will replace Yuandudu and Huanlili, who left the zoo Thursday for the the Chengdu Research Base of Giant Panda Breeding in southwestern China.",
+          "published": "2026-12-17T07:56:35.000Z",
           "section": "world",
           "score": 4,
           "outlets": 1,
@@ -409,57 +411,31 @@
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/south-africa-s-ambassador-to-us-fields-fallout-from-g20-mineral-deal-pitch",
-              "title": "South Africa's ambassador to US fields fallout from G20 mineral deal pitch"
+              "link": "https://www.france24.com/en/france/20261217-china-to-send-two-new-pandas-ziyu-and-xingyun-to-french-zoo",
+              "title": "China to send two new pandas, Ziyu and Xingyun, to French zoo"
             }
           ]
         }
       ],
-      "dropped": 55
+      "dropped": 49
     },
     {
       "id": "ireland",
       "name": "Ireland",
-      "total": 105,
+      "total": 117,
       "items": [
         {
-          "title": "Former Green leader turns Black Santa: ‘This is pure joy. I couldn’t say the same about being party leader’",
-          "link": "https://www.irishtimes.com/ireland/2026/12/15/former-green-leader-turns-black-santa-to-raise-funds-for-poor-and-homeless/",
-          "summary": "Rev Trevor Sargent, who was ordained in 2018, takes part in 26th annual sit-out event in Dublin, near his one-time Leinster House workplace",
-          "published": "2026-12-15T19:25:52.000Z",
+          "title": "Blair was advised to tell Sinn Féin he had 'turned blind eye' to IRA violence to save peace process",
+          "link": "https://www.thejournal.ie/uk-state-papers-tony-blair-sinn-fein-ira-violence-7261736-Dec2026/",
+          "summary": "The suggestion to the former UK prime minister by senior officials was included in newly released British government files.",
+          "published": "2026-12-17T07:38:18.000Z",
           "section": "ireland",
-          "score": 6.65,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.55,
-            "promoted": [
-              "dublin",
-              "leinster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/15/former-green-leader-turns-black-santa-to-raise-funds-for-poor-and-homeless/",
-              "title": "Former Green leader turns Black Santa: ‘This is pure joy. I couldn’t say the same about being party leader’"
-            }
-          ]
-        },
-        {
-          "title": "Cyclist in his 40s dies following collision with lorry",
-          "link": "https://www.rte.ie/news/2026/1215/1603001-kimmage-dublin-rtc/",
-          "summary": "A man in his 40s has died following a collision involving a bicycle and a lorry in Dublin.",
-          "published": "2026-12-15T13:21:54.000Z",
-          "section": "ireland",
-          "score": 6.24,
+          "score": 6.78,
           "outlets": 3,
           "reasons": {
             "corroboration": 2.8,
             "source": 1.1,
-            "recency": 1.14,
+            "recency": 1.68,
             "promoted": [
               "dublin"
             ],
@@ -467,456 +443,895 @@
           },
           "sources": [
             {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/uk-state-papers-tony-blair-sinn-fein-ira-violence-7261736-Dec2026/",
+              "title": "Blair was advised to tell Sinn Féin he had 'turned blind eye' to IRA violence to save peace process"
+            },
+            {
               "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1215/1603001-kimmage-dublin-rtc/",
-              "title": "Cyclist in his 40s dies following collision with lorry"
+              "link": "https://www.rte.ie/news/2026/1217/1603197-tony-blair-national-archives/",
+              "title": "Blair told to say he 'turned blind eye' to IRA violence"
             },
             {
               "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/15/cyclist-dies-following-collision-with-lorry-in-kimmage-south-dublin/",
-              "title": "Cyclist dies following crash with lorry in Kimmage, south Dublin"
-            },
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/cyclist-in-his-40s-dies-after-being-struck-by-lorry-in-dublin-7259282-Dec2026/",
-              "title": "Cyclist in his 40s dies after being struck by lorry in Dublin"
+              "link": "https://www.irishtimes.com/ireland/2026/12/17/dublin-monaghan-bombing-files-named-30-suspects-who-may-have-been-informers/",
+              "title": "Dublin-Monaghan bombing files named 30 suspects who may have been informers"
             }
           ]
         },
         {
-          "title": "Woman arrested as part of Daniel Aruebose investigation",
-          "link": "https://www.rte.ie/news/ireland/2026/1215/1603032-arrest-daniel-aruebose/",
-          "summary": "A woman in her 20s has been arrested as part of an investigation into the death of Daniel Aruebose, the child whose skeletal remains were found in Donabate in Dublin last year.",
-          "published": "2026-12-15T17:32:02.000Z",
+          "title": "Govt publishes Climate Action Plan, NGOs express concerns",
+          "link": "https://www.rte.ie/news/ireland/2026/1216/1603181-climate-action-plan/",
+          "summary": "The Government has approved a new Climate Action Plan which identifies 18 strategic priorities on which efforts and resources are to be concentrated in a bid to accelerate reductions in Ireland's greenhouse gas emissions.",
+          "published": "2026-12-16T21:50:38.000Z",
           "section": "ireland",
-          "score": 6.11,
+          "score": 6.03,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.41,
+            "recency": 1.03,
             "promoted": [
-              "dublin",
+              "ireland",
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/ireland/2026/1216/1603181-climate-action-plan/",
+              "title": "Govt publishes Climate Action Plan, NGOs express concerns"
+            }
+          ]
+        },
+        {
+          "title": "Man jailed for fracturing delivery driver’s eye socket after food order arrived late",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/17/man-jailed-for-fracturing-delivery-drivers-eye-socket-after-food-order-arrived-late/",
+          "summary": "Festus Ehimetalor was convicted of assault causing harm on South Circular Road, Dublin, on June 7th, 2021",
+          "published": "2026-12-17T11:00:00.000Z",
+          "section": "ireland",
+          "score": 5.68,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.98,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/17/man-jailed-for-fracturing-delivery-drivers-eye-socket-after-food-order-arrived-late/",
+              "title": "Man jailed for fracturing delivery driver’s eye socket after food order arrived late"
+            }
+          ]
+        },
+        {
+          "title": "Former Church of Ireland preacher (92) jailed for indecent assault of two orphaned sisters",
+          "link": "https://www.thejournal.ie/hugh-weir-indecent-assault-jailed-7261355-Dec2026/",
+          "summary": "Hugh Weir (92) has been jailed for one year and four months.",
+          "published": "2026-12-16T17:20:48.000Z",
+          "section": "ireland",
+          "score": 5.53,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.7,
+            "recency": 0.83,
+            "promoted": [
+              "ireland",
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/hugh-weir-indecent-assault-jailed-7261355-Dec2026/",
+              "title": "Former Church of Ireland preacher (92) jailed for indecent assault of two orphaned sisters"
+            }
+          ]
+        },
+        {
+          "title": "Retired garda who failed to demolish unauthorised holiday home released from jail pending appeal",
+          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/17/retired-garda-who-failed-to-demolish-unauthorised-holiday-home-released-from-jail-pending-appeal/",
+          "summary": "Brian DeCourcey (83) will not spend Christmas behind bars as solicitor lodges appeal over beach house in Connemara",
+          "published": "2026-12-17T06:00:01.000Z",
+          "section": "ireland",
+          "score": 5.45,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.55,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/17/retired-garda-who-failed-to-demolish-unauthorised-holiday-home-released-from-jail-pending-appeal/",
+              "title": "Retired garda who failed to demolish unauthorised holiday home released from jail pending appeal"
+            }
+          ]
+        },
+        {
+          "title": "Chay Bowes’s wife says family income stopped as result of EU sanctions",
+          "link": "https://www.irishtimes.com/ireland/2026/12/17/chay-bowess-wife-says-family-income-stopped-as-result-of-eu-sanctions/",
+          "summary": "Central Bank warned of possible legal action if freeze orders on accounts not altered",
+          "published": "2026-12-17T10:00:00.000Z",
+          "section": "ireland",
+          "score": 5.39,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.89,
+            "promoted": [
+              "central bank"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/17/chay-bowess-wife-says-family-income-stopped-as-result-of-eu-sanctions/",
+              "title": "Chay Bowes’s wife says family income stopped as result of EU sanctions"
+            }
+          ]
+        },
+        {
+          "title": "Russian-linked gambling brand sanctioned by Ukraine sponsors Irish sports and Conor McGregor",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/17/russian-linked-gambling-brand-sanctioned-by-ukraine-sponsors-irish-sports-and-conor-mcgregor/",
+          "summary": "Gambling regulator has stalled on issuing licence to Irish entity operating 1XBet.ie as it examines ownership structure and financing",
+          "published": "2026-12-17T06:00:01.000Z",
+          "section": "ireland",
+          "score": 5.25,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.55,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/crime-law/2026/12/17/russian-linked-gambling-brand-sanctioned-by-ukraine-sponsors-irish-sports-and-conor-mcgregor/",
+              "title": "Russian-linked gambling brand sanctioned by Ukraine sponsors Irish sports and Conor McGregor"
+            }
+          ]
+        },
+        {
+          "title": "The Spire goes up, 2003, sparking ‘division between young and old’",
+          "link": "https://www.irishtimes.com/ireland/dublin/2026/12/17/the-spire-goes-up-2003-sparking-division-between-young-and-old/",
+          "summary": "Times Past: Like a smaller version of Apollo 13, the final section was lifted from the ground, accompanied by blaring car horns and a shout of ‘Come on Ireland’",
+          "published": "2026-12-17T06:00:00.000Z",
+          "section": "ireland",
+          "score": 5.25,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.55,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/dublin/2026/12/17/the-spire-goes-up-2003-sparking-division-between-young-and-old/",
+              "title": "The Spire goes up, 2003, sparking ‘division between young and old’"
+            }
+          ]
+        },
+        {
+          "title": "Fórsa and Aer Lingus to attend 'exploratory talks' at WRC ahead of planned strikes",
+          "link": "https://www.thejournal.ie/micheal-martin-aer-lingus-forsa-dialogue-planned-strikes-7261747-Dec2026/",
+          "summary": "The union has announced two days of work stoppages over the Christmas period, which could impact thousands of people set to travel home.",
+          "published": "2026-12-17T11:07:00.000Z",
+          "section": "ireland",
+          "score": 5.21,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1,
+            "recency": 1.99,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/micheal-martin-aer-lingus-forsa-dialogue-planned-strikes-7261747-Dec2026/",
+              "title": "Fórsa and Aer Lingus to attend 'exploratory talks' at WRC ahead of planned strikes"
+            },
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1217/1603189-aer-lingus-strike/",
+              "title": "Fórsa and Aer Lingus to attend exploratory talks at WRC"
+            }
+          ]
+        },
+        {
+          "title": "Hero's welcome home for Cork man after epic Everest cycle",
+          "link": "https://www.rte.ie/news/2026/1217/1603192-daragh-cronin-everest/",
+          "summary": "An endurance cyclist and adventurer received a hero's welcome home in Cork airport last night, after completing an almost 11,000km journey from Ireland to Mount Everest base camp by bicycle.",
+          "published": "2026-12-17T06:48:22.000Z",
+          "section": "ireland",
+          "score": 5.21,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.61,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1217/1603192-daragh-cronin-everest/",
+              "title": "Hero's welcome home for Cork man after epic Everest cycle"
+            }
+          ]
+        }
+      ],
+      "dropped": 107
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "total": 19,
+      "items": [
+        {
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+          "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+          "published": "2026-12-17T11:10:50.000Z",
+          "section": "uk",
+          "score": 5.6,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 2,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+              "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs"
+            }
+          ]
+        },
+        {
+          "title": "PM promises free bus fares for some teens as part of 10-year plan",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+          "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+          "published": "2026-12-17T11:08:55.000Z",
+          "section": "uk",
+          "score": 4.4,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 2,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+              "title": "PM promises free bus fares for some teens as part of 10-year plan"
+            }
+          ]
+        },
+        {
+          "title": "Allianz Stadium to stage more events to boost revenue",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+          "summary": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
+          "published": "2026-12-17T10:52:11.000Z",
+          "section": "uk",
+          "score": 4.37,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+              "title": "Allianz Stadium to stage more events to boost revenue"
+            }
+          ]
+        },
+        {
+          "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+          "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+          "published": "2026-12-17T10:52:03.000Z",
+          "section": "uk",
+          "score": 4.37,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+              "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'"
+            }
+          ]
+        },
+        {
+          "title": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
+          "link": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go?at_medium=RSS&at_campaign=rss",
+          "summary": "The Constitutions of Free-Masons is one of the earliest books published about Freemasonry.",
+          "published": "2026-12-17T10:33:41.000Z",
+          "section": "uk",
+          "score": 4.34,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.94,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cwy80ln7d23go?at_medium=RSS&at_campaign=rss",
+              "title": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000"
+            }
+          ]
+        },
+        {
+          "title": "Why is Wigan known for its pies?",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y11ll8e9lo?at_medium=RSS&at_campaign=rss",
+          "summary": "From a miners' dispute to a world championship, how did pies become part of Wigan's identity?",
+          "published": "2026-12-17T08:35:32.000Z",
+          "section": "uk",
+          "score": 4.16,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.76,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cw5y11ll8e9lo?at_medium=RSS&at_campaign=rss",
+              "title": "Why is Wigan known for its pies?"
+            }
+          ]
+        }
+      ],
+      "dropped": 13
+    },
+    {
+      "id": "us",
+      "name": "United States",
+      "total": 30,
+      "items": [
+        {
+          "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+          "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+          "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+          "published": "2026-12-16T22:57:06.000Z",
+          "section": "us",
+          "score": 4.79,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.09,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+              "title": "A Trump order led to an English-only federal voter registration form and a lawsuit"
+            }
+          ]
+        },
+        {
+          "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken",
+          "link": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+          "summary": "Alaska authorities said Wednesday that they have closed a criminal investigation into the state's U.S. Senate election, finding no evidence that laws were broken when a candidate with the same name as the incumbent appeared on the ballot.",
+          "published": "2026-12-16T21:52:28.000Z",
+          "section": "us",
+          "score": 4.43,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.03,
+            "promoted": [
               "investigation"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ireland/2026/1215/1603032-arrest-daniel-aruebose/",
-              "title": "Woman arrested as part of Daniel Aruebose investigation"
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/politics/alaska-officials-close-investigation-into-u-s-senate-race-find-no-criminal-laws-broken",
+              "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken"
             }
           ]
         },
         {
-          "title": "Seven members of international organised crime group operating in Cork jailed for total of 79 years",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/15/international-heroin-gang-sentenced-to-a-combined-total-of-79-years-in-jail/",
-          "summary": "Crime group leader Pranas Motriuk (48) told gardaí of his ‘clear conscience’ as he had ‘never put a needle into anyone’s arm’",
-          "published": "2026-12-15T18:21:52.000Z",
-          "section": "ireland",
-          "score": 5.98,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1.1,
-            "recency": 1.47,
-            "promoted": [
-              "cork"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/15/international-heroin-gang-sentenced-to-a-combined-total-of-79-years-in-jail/",
-              "title": "Seven members of international organised crime group operating in Cork jailed for total of 79 years"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ireland/2026/1215/1603000-pranas-motriuk-court/",
-              "title": "Cork drug gang leader Motriuk jailed for 22 years"
-            }
-          ]
-        },
-        {
-          "title": "Taoiseach met with Apple's Tim Cook and Jared Kushner at Mar-a-Lago do for G20 leaders",
-          "link": "https://www.thejournal.ie/micheal-martin-tim-cook-jared-kushner-7259613-Dec2026/",
-          "summary": "Singer Andrea Bocelli serenaded the world’s leaders at the dinner in Florida hosted by US President Donald Trump on Monday night.",
-          "published": "2026-12-15T17:29:58.000Z",
-          "section": "ireland",
-          "score": 5.82,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.4,
-            "promoted": [
-              "taoiseach"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/micheal-martin-tim-cook-jared-kushner-7259613-Dec2026/",
-              "title": "Taoiseach met with Apple's Tim Cook and Jared Kushner at Mar-a-Lago do for G20 leaders"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1215/1602972-donald-trump-g20/",
-              "title": "Trump on G20 leaders: 'Some of them I do not like'"
-            }
-          ]
-        },
-        {
-          "title": "Increase in deer numbers impacting native woodland",
-          "link": "https://www.rte.ie/news/2026/1216/1603048-deer-population/",
-          "summary": "No one knows how many deer there are in Ireland, but most agree there are too many.",
-          "published": "2026-12-16T00:01:00.000Z",
-          "section": "ireland",
-          "score": 5.54,
+          "title": "AP report: New York attorney general is investigating Nvidia",
+          "link": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
+          "summary": "The investigation was first reported by The Wall Street Journal.",
+          "published": "2026-12-16T20:48:01.000Z",
+          "section": "us",
+          "score": 4.38,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.94,
+            "source": 0.9,
+            "recency": 0.98,
             "promoted": [
-              "ireland"
+              "investigation"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1216/1603048-deer-population/",
-              "title": "Increase in deer numbers impacting native woodland"
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia",
+              "title": "AP report: New York attorney general is investigating Nvidia"
             }
           ]
         },
         {
-          "title": "Man found guilty a second time of murdering a teenager exactly four years after first",
-          "link": "https://www.thejournal.ie/aaron-connolly-murder-trial-second-jury-7259716-Dec2026/",
-          "summary": "Connolly had pleaded not guilty to murder but guilty to Cameron Reilly’s manslaughter at Shamrock Hill, Dunleer in 2018.",
-          "published": "2026-12-15T19:08:00.000Z",
-          "section": "ireland",
-          "score": 5.42,
-          "outlets": 3,
+          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+          "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+          "published": "2026-12-17T10:22:33.000Z",
+          "section": "us",
+          "score": 4.22,
+          "outlets": 1,
           "reasons": {
-            "corroboration": 2.8,
-            "source": 1.1,
-            "recency": 1.52,
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.92,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/aaron-connolly-murder-trial-second-jury-7259716-Dec2026/",
-              "title": "Man found guilty a second time of murdering a teenager exactly four years after first"
-            },
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/15/aaron-connolly-found-guilty-of-murder-for-second-time/",
-              "title": "Aaron Connolly found guilty of 2018 murder of Cameron Reilly (18) for second time"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/courts/2026/1215/1603011-aaron-connolly/",
-              "title": "Man found guilty a second time of Cameron Reilly murder"
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+              "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth"
             }
           ]
         },
         {
-          "title": "Two carved elephant tusks seized in Rosslare",
-          "link": "https://www.thejournal.ie/elephant-tusks-seized-revenue-rosslare-7258635-Dec2026/",
-          "summary": "The tusks were confirmed as proboscidean ivory.",
-          "published": "2026-12-15T09:33:00.000Z",
-          "section": "ireland",
-          "score": 5.37,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 0.95,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/elephant-tusks-seized-revenue-rosslare-7258635-Dec2026/",
-              "title": "Two carved elephant tusks seized in Rosslare"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ireland/2026/1215/1602948-elephant-tusks/",
-              "title": "Seized elephant ivory tusks not unusual, says NMI"
-            }
-          ]
-        },
-        {
-          "title": "Woman to have Christmas in own home after homelessness",
-          "link": "https://www.rte.ie/news/2026/1215/1603045-homelessness-oireachtas-committee/",
-          "summary": "A mother who spent two years in emergency homeless accommodation has told the Oireachtas Committee on Housing that she will celebrate her first Christmas in her own home this year.",
-          "published": "2026-12-15T21:11:36.000Z",
-          "section": "ireland",
-          "score": 5.29,
+          "title": "'Walking soccer' keeps athletes on the field into old age",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+          "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+          "published": "2026-12-17T10:06:00.000Z",
+          "section": "us",
+          "score": 4.19,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.69,
-            "promoted": [
-              "oireachtas"
-            ],
+            "source": 0.9,
+            "recency": 1.89,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1215/1603045-homelessness-oireachtas-committee/",
-              "title": "Woman to have Christmas in own home after homelessness"
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+              "title": "'Walking soccer' keeps athletes on the field into old age"
             }
           ]
         },
         {
-          "title": "Ireland set to be blocked from securing extra fish quotas",
-          "link": "https://www.rte.ie/news/2026/1215/1603043-fish-quotes-eu/",
-          "summary": "RTÉ News understands that Ireland is expected to be blocked from invoking the Hague Preferences as the 2027 fishing quota negotiations in Brussels draws near a conclusion.",
-          "published": "2026-12-15T20:41:08.000Z",
-          "section": "ireland",
-          "score": 5.24,
+          "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+          "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+          "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+          "published": "2026-12-17T10:00:00.000Z",
+          "section": "us",
+          "score": 4.19,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.64,
-            "promoted": [
-              "ireland"
-            ],
+            "source": 0.9,
+            "recency": 1.89,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1215/1603043-fish-quotes-eu/",
-              "title": "Ireland set to be blocked from securing extra fish quotas"
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+              "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?"
             }
           ]
         }
       ],
-      "dropped": 95
+      "dropped": 24
     },
     {
-      "id": "uk",
-      "name": "United Kingdom",
-      "total": 23,
+      "id": "carbon",
+      "name": "Climate and carbon",
+      "total": 12,
       "items": [
         {
-          "title": "Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found",
-          "link": "https://www.bbc.co.uk/news/articles/c9x2e8gelkylo?at_medium=RSS&at_campaign=rss",
-          "summary": "Thomas John Jones sold thousands of puppies to people including rugby player Tom Curry.",
-          "published": "2026-12-15T16:57:13.000Z",
-          "section": "uk",
+          "title": "Mombak Delivers McLaren Credits Ahead Of Schedule And Locks In Major New Deals",
+          "link": "https://carbonherald.com/mombak-delivers-mclaren-credits-ahead-of-schedule-and-locks-in-major-new-deals/",
+          "summary": "This week, Brazilian carbon removal company Mombak shared that it has delivered the credits under its carbon removal… The post Mombak Delivers McLaren Credits Ahead Of Schedule And Locks In Major New Deals appeared first on Carbon Herald .",
+          "published": "2026-12-16T09:48:52.000Z",
+          "section": "carbon",
           "score": 4.87,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.37,
+            "source": 0.9,
+            "recency": 0.57,
             "promoted": [
-              "fraud"
+              "carbon removal"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/c9x2e8gelkylo?at_medium=RSS&at_campaign=rss",
-              "title": "Puppies sold at 'industrial scale' in £1.3m fraud as dead dogs and cash found"
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/mombak-delivers-mclaren-credits-ahead-of-schedule-and-locks-in-major-new-deals/",
+              "title": "Mombak Delivers McLaren Credits Ahead Of Schedule And Locks In Major New Deals"
             }
           ]
         },
         {
-          "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-          "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-          "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-          "published": "2026-12-15T22:17:57.000Z",
-          "section": "uk",
-          "score": 4.18,
+          "title": "ICVCM Clears Five Gold Standard Methodologies For Core Carbon Principles Label",
+          "link": "https://carbonherald.com/icvcm-clears-five-gold-standard-methodologies-for-core-carbon-principles-label/",
+          "summary": "The Integrity Council for the Voluntary Carbon Market (ICVCM) has approved five Gold Standard carbon crediting methodologies for… The post ICVCM Clears Five Gold Standard Methodologies For Core Carbon Principles Label appeared first on Carbon Herald .",
+          "published": "2026-12-16T09:12:49.000Z",
+          "section": "carbon",
+          "score": 4.85,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.78,
+            "source": 0.9,
+            "recency": 0.55,
+            "promoted": [
+              "carbon credit"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/icvcm-clears-five-gold-standard-methodologies-for-core-carbon-principles-label/",
+              "title": "ICVCM Clears Five Gold Standard Methodologies For Core Carbon Principles Label"
+            }
+          ]
+        },
+        {
+          "title": "NEG8 Carbon And Danube Carbon Storage To Explore DACCS In Hungary",
+          "link": "https://carbonherald.com/neg8-carbon-and-danube-carbon-storage-to-explore-daccs-in-hungary/",
+          "summary": "Irish company NEG8 Carbon has signed a Memorandum of Understanding (MOU) with Danube Carbon Storage, a firm part… The post NEG8 Carbon And Danube Carbon Storage To Explore DACCS In Hungary appeared first on Carbon Herald .",
+          "published": "2026-12-16T11:37:10.000Z",
+          "section": "carbon",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.62,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/neg8-carbon-and-danube-carbon-storage-to-explore-daccs-in-hungary/",
+              "title": "NEG8 Carbon And Danube Carbon Storage To Explore DACCS In Hungary"
+            }
+          ]
+        },
+        {
+          "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+          "link": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+          "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively unregulated, casually and […]",
+          "published": "2026-12-17T10:00:00.000Z",
+          "section": "carbon",
+          "score": 4.09,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 1.89,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-              "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo"
+              "name": "Inside Climate",
+              "link": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+              "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas"
             }
           ]
         },
         {
-          "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
-          "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-          "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
-          "published": "2026-12-15T22:00:03.000Z",
-          "section": "uk",
-          "score": 4.15,
+          "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+          "link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+          "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .",
+          "published": "2026-12-16T23:01:00.000Z",
+          "section": "carbon",
+          "score": 3.79,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.75,
+            "source": 1.3,
+            "recency": 1.09,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
-              "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women"
+              "name": "Carbon Brief",
+              "link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+              "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months"
             }
           ]
         },
         {
-          "title": "Pre-Christmas Tube strikes called off after talks",
-          "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
-          "summary": "Two 24-hour Tube strikes planned for later this week are called off, after talks between TfL and the RMT union.",
-          "published": "2026-12-15T20:44:32.000Z",
-          "section": "uk",
-          "score": 4.05,
+          "title": "TROOPS Signs $1B Environmental Commodities Supply Deal With Aither Group",
+          "link": "https://carbonherald.com/troops-signs-1b-environmental-commodities-supply-deal-with-aither-group/",
+          "summary": "Digital asset infrastructure company TROOPS, Inc (NASDAQ: TROO) has signed a definitive Collaboration and Supply Agreement with Switzerland-based… The post TROOPS Signs $1B Environmental Commodities Supply Deal With Aither Group appeared first on Carbon Herald .",
+          "published": "2026-12-16T10:00:16.000Z",
+          "section": "carbon",
+          "score": 3.77,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.65,
+            "source": 0.9,
+            "recency": 0.57,
+            "promoted": [
+              "commodities"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/troops-signs-1b-environmental-commodities-supply-deal-with-aither-group/",
+              "title": "TROOPS Signs $1B Environmental Commodities Supply Deal With Aither Group"
+            }
+          ]
+        },
+        {
+          "title": "Origen Secures Investment From Air Liquide Venture Arm ALIAD",
+          "link": "https://carbonherald.com/origen-secures-investment-from-air-liquide-venture-arm-aliad/",
+          "summary": "Industrial decarbonization developer Origen has secured a strategic investment from ALIAD, the corporate venture capital arm of French… The post Origen Secures Investment From Air Liquide Venture Arm ALIAD appeared first on Carbon Herald .",
+          "published": "2026-12-16T08:40:56.000Z",
+          "section": "carbon",
+          "score": 3.64,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.54,
+            "promoted": [
+              "venture capital"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/origen-secures-investment-from-air-liquide-venture-arm-aliad/",
+              "title": "Origen Secures Investment From Air Liquide Venture Arm ALIAD"
+            }
+          ]
+        },
+        {
+          "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+          "link": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+          "summary": "Floodwaters in Florida are unlikely to recede anytime soon, after unprecedented rainfall in November and December. “There has never been anything like this before in recorded history,” said Alan Harris, emergency manager in Seminole County, situated along the St. Johns River in central Florida. Up to 30 inches of rain have swamped the county since […]",
+          "published": "2026-12-16T23:54:39.000Z",
+          "section": "carbon",
+          "score": 3.34,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 1.14,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss",
-              "title": "Pre-Christmas Tube strikes called off after talks"
-            }
-          ]
-        },
-        {
-          "title": "Mother and children's arson deaths probably preventable, says coroner",
-          "link": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
-          "summary": "Michelle Pearson, 37, and her four youngest children died following a fire at their home in Salford.",
-          "published": "2026-12-15T20:22:00.000Z",
-          "section": "uk",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.62,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/ck5y1n42zv37o?at_medium=RSS&at_campaign=rss",
-              "title": "Mother and children's arson deaths probably preventable, says coroner"
-            }
-          ]
-        },
-        {
-          "title": "Men accused of high-value Pokemon theft plead guilty",
-          "link": "https://www.bbc.co.uk/news/articles/c6zxvj0kkjvjo?at_medium=RSS&at_campaign=rss",
-          "summary": "A total of 26 boxes of Pokemon cards were taken from a warehouse, police previously said.",
-          "published": "2026-12-15T18:38:40.000Z",
-          "section": "uk",
-          "score": 3.89,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.49,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/c6zxvj0kkjvjo?at_medium=RSS&at_campaign=rss",
-              "title": "Men accused of high-value Pokemon theft plead guilty"
+              "name": "Inside Climate",
+              "link": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+              "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding"
             }
           ]
         }
       ],
-      "dropped": 17
+      "dropped": 4
     },
     {
-      "id": "us",
-      "name": "United States",
-      "total": 29,
+      "id": "rugby",
+      "name": "Rugby",
+      "total": 46,
       "items": [
         {
-          "title": "Wholesale prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
-          "link": "https://www.pbs.org/newshour/economy/wholesale-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high",
-          "summary": "Compared to November 2025, wholesale prices were up 5.7%, down from a 6.3% year-over-year increase in October but still uncomfortably high.",
-          "published": "2026-12-15T20:26:38.000Z",
-          "section": "us",
-          "score": 4.92,
-          "outlets": 1,
+          "title": "'I absolutely adore the man': Sale announce re-signing of Luke Cowan-Dickie",
+          "link": "https://www.rugbypass.com/news/i-absolutely-adore-the-man-sale-announce-re-signing-of-luke-cowan-dickie/",
+          "summary": "England and British and Irish Lions hooker Luke Cowan-Dickie has signed a new contract keeping him at Sale Sharks until at least 2029.",
+          "published": "2026-12-16T11:28:41.000Z",
+          "section": "rugby",
+          "score": 6.44,
+          "outlets": 2,
           "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.62,
+            "corroboration": 2.22,
+            "source": 1,
+            "recency": 0.62,
             "promoted": [
-              "inflation"
+              "irish",
+              "british and irish lions"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/economy/wholesale-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high",
-              "title": "Wholesale prices dropped 0.1% last month on plunging energy prices, but inflation remains high"
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/i-absolutely-adore-the-man-sale-announce-re-signing-of-luke-cowan-dickie/",
+              "title": "'I absolutely adore the man': Sale announce re-signing of Luke Cowan-Dickie"
+            },
+            {
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq074x8jdy3no?at_medium=RSS&at_campaign=rss",
+              "title": "Cowan-Dickie signs new Sale Sharks contract"
             }
           ]
         },
         {
-          "title": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question",
-          "link": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question",
-          "summary": "President Donald Trump said Tuesday during his closing news conference at the G20 summit that he is \"not a corrupt person.\"",
-          "published": "2026-12-16T00:07:55.000Z",
-          "section": "us",
-          "score": 4.25,
+          "title": "The journey from Ireland coach to US collegiate guru has been a road less travelled for Eddie O'Sullivan",
+          "link": "https://www.rugbypass.com/plus/the-road-from-ireland-coach-to-us-collegiate-guru-has-been-a-road-less-travelled-for-eddie-o-sullivan/",
+          "summary": "Now coaching at Brown University, at 68, the decorated former Ireland head coach is still hugely motivated to improve players",
+          "published": "2026-12-17T09:57:56.000Z",
+          "section": "rugby",
+          "score": 5.38,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.95,
+            "recency": 1.88,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/plus/the-road-from-ireland-coach-to-us-collegiate-guru-has-been-a-road-less-travelled-for-eddie-o-sullivan/",
+              "title": "The journey from Ireland coach to US collegiate guru has been a road less travelled for Eddie O'Sullivan"
+            }
+          ]
+        },
+        {
+          "title": "Ex-England coach Paul Gustard in the dock over Champions Cup comments",
+          "link": "https://www.rugbypass.com/news/ex-england-coach-paul-gustard-in-the-dock-over-champions-cup-comments/",
+          "summary": "Stade Francais head coach Paul Gustard faces an EPCR misconduct hearing over a disparaging comment he made in a post-match television interview about the standard of refereeing in his side's 38-31 Champions Cup loss at home to Northampton.",
+          "published": "2026-12-16T18:07:02.000Z",
+          "section": "rugby",
+          "score": 4.56,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.86,
+            "promoted": [
+              "champions cup"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/ex-england-coach-paul-gustard-in-the-dock-over-champions-cup-comments/",
+              "title": "Ex-England coach Paul Gustard in the dock over Champions Cup comments"
+            }
+          ]
+        },
+        {
+          "title": "Allianz Stadium to stage more events to boost revenue",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+          "summary": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
+          "published": "2026-12-17T10:52:11.000Z",
+          "section": "rugby",
+          "score": 4.37,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.97,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/politics/watch-im-not-a-corrupt-person-trump-says-after-not-letting-a-reporter-finish-her-question",
-              "title": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question"
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+              "title": "Allianz Stadium to stage more events to boost revenue"
             }
           ]
         },
         {
-          "title": "G20 ends with divisions over Russia and Ukraine war on full display",
-          "link": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
-          "summary": "G20 world leaders wrapped up their final day in Florida, releasing a joint declaration on areas of agreement, but no mention of serious issues, like AI regulation or Russia's war in Ukraine, which loomed large once again. Though the summit has ended, a dinner between President Trump and China's Xi Jinping is up next. Liz Landers reports.",
-          "published": "2026-12-15T23:55:24.000Z",
-          "section": "us",
+          "title": "Anthony Belleau set for end-of-season Saints exit",
+          "link": "https://www.rugbypass.com/news/anthony-belleau-set-for-end-of-season-northampton-saints-exit-top-14-gallagher-prem/",
+          "summary": "Northampton Saints appear set to lose former France fly-half Anthony Belleau at the end of the season after he agreed a two-year contract to join Stade Français next summer.",
+          "published": "2026-12-17T10:35:50.000Z",
+          "section": "rugby",
+          "score": 4.24,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.94,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/anthony-belleau-set-for-end-of-season-northampton-saints-exit-top-14-gallagher-prem/",
+              "title": "Anthony Belleau set for end-of-season Saints exit"
+            }
+          ]
+        },
+        {
+          "title": "England ace Fin Smith snapped on Eddie Hearn's yacht as major news incoming",
+          "link": "https://www.rugbypass.com/news/fin-smith-snapped-on-eddie-hearns-yacht-as-major-news-incoming/",
+          "summary": "Northampton Saints and England fly-half Fin Smith could be set to become the third big-name Gallagher PREM star to join Eddie Hearn’s ever-growing Matchroom Talent Agency.",
+          "published": "2026-12-17T10:25:23.000Z",
+          "section": "rugby",
           "score": 4.23,
           "outlets": 1,
           "reasons": {
@@ -928,337 +1343,9 @@
           },
           "sources": [
             {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display",
-              "title": "G20 ends with divisions over Russia and Ukraine war on full display"
-            }
-          ]
-        },
-        {
-          "title": "News Wrap: Immigration officer charged in death of Alex Pretti",
-          "link": "https://www.pbs.org/newshour/show/news-wrap-immigration-officer-charged-in-death-of-alex-pretti",
-          "summary": "In our news wrap Tuesday, a federal officer has been charged with two counts of second-degree murder in the death of Alex Pretti, the FAA is investigating a collision at New York's JFK International Airport and the FDA approved a blood test designed to detect some 50 types of cancer in a single blood draw—the first test of its kind to win U.S. regulatory approval.",
-          "published": "2026-12-15T23:45:02.000Z",
-          "section": "us",
-          "score": 4.21,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.91,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/news-wrap-immigration-officer-charged-in-death-of-alex-pretti",
-              "title": "News Wrap: Immigration officer charged in death of Alex Pretti"
-            }
-          ]
-        },
-        {
-          "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China",
-          "link": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
-          "summary": "Commerce Secretary Howard Lutnick will appear before the Senate Banking Committee and is expected to receive a bipartisan grilling on his oversight of Nvidia's exports to China, and whether his department turned a blind eye to smuggling that allowed China access to advanced tech. Geoff Bennett spoke with Gina Raimondo, commerce secretary under President Biden.",
-          "published": "2026-12-15T23:40:49.000Z",
-          "section": "us",
-          "score": 4.21,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.91,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china",
-              "title": "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China"
-            }
-          ]
-        },
-        {
-          "title": "Afghanistan's youth bear physical and emotional scars from decades of war",
-          "link": "https://www.pbs.org/newshour/show/afghanistans-youth-bear-physical-and-emotional-scars-from-decades-of-war",
-          "summary": "In the final installment of their series from Afghanistan, special correspondent Leila Molana-Allen and videographer Eric O'Connor examine the toll decades of war have taken on the country's children. They take us to the remote front lines of Afghanistan's latest conflict, this time with neighboring Pakistan, for this exclusive report. A warning: Some of the images are disturbing.",
-          "published": "2026-12-15T23:35:07.000Z",
-          "section": "us",
-          "score": 4.2,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.9,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/afghanistans-youth-bear-physical-and-emotional-scars-from-decades-of-war",
-              "title": "Afghanistan's youth bear physical and emotional scars from decades of war"
-            }
-          ]
-        }
-      ],
-      "dropped": 23
-    },
-    {
-      "id": "carbon",
-      "name": "Climate and carbon",
-      "total": 6,
-      "items": [
-        {
-          "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
-          "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
-          "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.… The post Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions appeared first on Carbon Brief .",
-          "published": "2026-12-15T17:10:28.000Z",
-          "section": "carbon",
-          "score": 7.28,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.3,
-            "recency": 1.38,
-            "promoted": [
-              "corsia",
-              "offset"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Carbon Brief",
-              "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
-              "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions"
-            }
-          ]
-        },
-        {
-          "title": "We Can Pull Off Climate Solutions",
-          "link": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
-          "summary": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all of the novel ways in which climate change is mutating and the millions of lives it impacts. It’s understandable that some would get tired of trying […]",
-          "published": "2026-12-15T13:30:00.000Z",
-          "section": "carbon",
-          "score": 3.35,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.15,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
-              "title": "We Can Pull Off Climate Solutions"
-            }
-          ]
-        },
-        {
-          "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-          "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-          "summary": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of crop and pasturelands is now so degraded that those soil conditions imperil global food and political security. In the latest Global Land Outlook report, published Thursday and released at the United […]",
-          "published": "2026-12-15T10:00:00.000Z",
-          "section": "carbon",
-          "score": 3.17,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.97,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-              "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security"
-            }
-          ]
-        },
-        {
-          "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’",
-          "link": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition/",
-          "summary": "Botanist Mark Darrach watched as two tourists headed off-trail on Mount Howard, a peak in the Wallowa Mountains of northeast Oregon, this past June. The pair stepped through a portion of Greenman’s biscuitroot—what environmentalists call an irreplaceable little plant whose lineage goes back about 6.5 million years. Tiny clusters of yellow flowers bloom from the […]",
-          "published": "2026-12-15T02:06:11.000Z",
-          "section": "carbon",
-          "score": 2.86,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.66,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/14122026/oregon-greenmans-biscuitroot-endangered-species-petition/",
-              "title": "Groups Vie to Save Rare Oregon Plant ‘In Desperate Need of Protection’"
-            }
-          ]
-        },
-        {
-          "title": "El costo tóxico de quemar residuos plásticos",
-          "link": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-          "summary": "Read this article in English. Prisioneros del Plástico: Segunda parte de una serie sobre los daños a la salud y al medio ambiente que provoca la quema de plástico al aire libre en países con escasos recursos, como Guatemala. Este historia contó con el apoyo del Centro Pulitzer. Hace unos diez años, Lisa Thompson estaba […]",
-          "published": "2026-12-14T22:23:02.000Z",
-          "section": "carbon",
-          "score": 2.75,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.55,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/14122026/el-costo-toxico-de-quemar-residuos-plasticos/",
-              "title": "El costo tóxico de quemar residuos plásticos"
-            }
-          ]
-        },
-        {
-          "title": "Why Climate Models Underestimate the Risk of Extreme Weather",
-          "link": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-          "summary": "Dangerous heatwaves, flooding and droughts will be more intense and more frequent than expected in the coming years, new research suggests. A shift of regional weather patterns caused by global warming sets the stage for extremes that would not have been possible without the buildup of heat-trapping greenhouse gases in the atmosphere in recent decades, […]",
-          "published": "2026-12-14T20:09:53.000Z",
-          "section": "carbon",
-          "score": 2.69,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.49,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/14122026/weather-extremes-underestimated/",
-              "title": "Why Climate Models Underestimate the Risk of Extreme Weather"
-            }
-          ]
-        }
-      ],
-      "dropped": 0
-    },
-    {
-      "id": "rugby",
-      "name": "Rugby",
-      "total": 41,
-      "items": [
-        {
-          "title": "Ulster to make call on Ireland star Robert Baloucoune",
-          "link": "https://www.rugbypass.com/news/ulster-to-make-call-on-ireland-star-robert-baloucoune/",
-          "summary": "Ireland winger Robert Baloucoune is back in training and has been joined by Ben Donnell, with the pair's availability for this Friday's home clash against the Ospreys to be assessed throughout the week.",
-          "published": "2026-12-15T14:58:18.000Z",
-          "section": "rugby",
-          "score": 6.14,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.24,
-            "promoted": [
-              "ireland",
-              "ulster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/ulster-to-make-call-on-ireland-star-robert-baloucoune/",
-              "title": "Ulster to make call on Ireland star Robert Baloucoune"
-            }
-          ]
-        },
-        {
-          "title": "Ulster's McNabney keen for more Ireland involvement",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno?at_medium=RSS&at_campaign=rss",
-          "summary": "Ireland back row James McNabney tells The Ireland Rugby Social podcast that his involvement in the Nations Championship autumn matches has whetted his appetire for more international rugby.",
-          "published": "2026-12-14T15:07:36.000Z",
-          "section": "rugby",
-          "score": 5.38,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.38,
-            "promoted": [
-              "ireland",
-              "ulster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z0kzg7n1lno?at_medium=RSS&at_campaign=rss",
-              "title": "Ulster's McNabney keen for more Ireland involvement"
-            }
-          ]
-        },
-        {
-          "title": "Carpenter hopes Leinster win gives Sale blueprint",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4gn1k40kmlo?at_medium=RSS&at_campaign=rss",
-          "summary": "Full-back Joe Carpenter wants the shock Champions Cup win in Leinster to provide a blueprint for how Sale Sharks should play.",
-          "published": "2026-12-15T17:19:10.000Z",
-          "section": "rugby",
-          "score": 5.19,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.39,
-            "promoted": [
-              "leinster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4gn1k40kmlo?at_medium=RSS&at_campaign=rss",
-              "title": "Carpenter hopes Leinster win gives Sale blueprint"
-            }
-          ]
-        },
-        {
-          "title": "Murray set to miss Scarlets trip to Munster",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr5y1ng7q0pzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Wales full-back Blair Murray is set to be missing again for Scarlets when they travel to face Munster on Friday night (19:45 GMT).",
-          "published": "2026-12-15T14:44:03.000Z",
-          "section": "rugby",
-          "score": 5.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.22,
-            "promoted": [
-              "munster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr5y1ng7q0pzo?at_medium=RSS&at_campaign=rss",
-              "title": "Murray set to miss Scarlets trip to Munster"
+              "link": "https://www.rugbypass.com/news/fin-smith-snapped-on-eddie-hearns-yacht-as-major-news-incoming/",
+              "title": "England ace Fin Smith snapped on Eddie Hearn's yacht as major news incoming"
             }
           ]
         },
@@ -1266,14 +1353,14 @@
           "title": "Tom Curry among victims of 'industrial scale' fraud dog business",
           "link": "https://www.bbc.co.uk/news/articles/c9x2e8gelkylo?at_medium=RSS&at_campaign=rss",
           "summary": "Thomas John Jones sold thousands of puppies to people including rugby player Tom Curry.",
-          "published": "2026-12-15T16:57:13.000Z",
+          "published": "2026-12-16T14:30:48.000Z",
           "section": "rugby",
-          "score": 4.87,
+          "score": 4.22,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.37,
+            "recency": 0.72,
             "promoted": [
               "fraud"
             ],
@@ -1288,423 +1375,364 @@
           ]
         },
         {
-          "title": "Newcastle Red Bulls unveil plans to upgrade Kingston Park",
-          "link": "https://www.rugbypass.com/news/newcastle-red-bulls-unveil-plans-to-upgrade-kingston-park/",
-          "summary": "Newcastle Red Bulls have unveiled plans to upgrade Kingston Park, with the aim of improving the club's high performance facilities and the matchday experience for fans.",
-          "published": "2026-12-15T20:30:35.000Z",
+          "title": "Manu Tshituka admits he was ‘really surprised’ by call from Bok coaches",
+          "link": "https://www.rugbypass.com/news/manu-tshituka-admits-he-was-really-surprised-by-call-from-springboks-coaches-sharks-south-africa/",
+          "summary": "It’s already been a season to remember for Manu Tshituka but he will be hoping there are plenty more highlights to come.",
+          "published": "2026-12-17T09:39:38.000Z",
           "section": "rugby",
-          "score": 4.85,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.63,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/newcastle-red-bulls-unveil-plans-to-upgrade-kingston-park/",
-              "title": "Newcastle Red Bulls unveil plans to upgrade Kingston Park"
-            },
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr15ejw1wegdo?at_medium=RSS&at_campaign=rss",
-              "title": "Newcastle unveil plans for Kingston Park upgrade"
-            }
-          ]
-        },
-        {
-          "title": "'Class above' Mack Hansen delighted to play his part in making history",
-          "link": "https://www.rugbypass.com/news/class-above-mack-hansen-delighted-to-play-his-part-in-making-history/",
-          "summary": "The 33-cap winger delivered a superb Player of the Match display in Connacht Rugby’s eye-catching 28-19 Investec Champions Cup victory away to Exeter Chiefs on Sunday.",
-          "published": "2026-12-15T10:31:05.000Z",
-          "section": "rugby",
-          "score": 4.69,
+          "score": 4.15,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 0.99,
-            "promoted": [
-              "connacht"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/class-above-mack-hansen-delighted-to-play-his-part-in-making-history/",
-              "title": "'Class above' Mack Hansen delighted to play his part in making history"
-            }
-          ]
-        },
-        {
-          "title": "England prop Rodd signs new Sale contract",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzd96l2lzjmo?at_medium=RSS&at_campaign=rss",
-          "summary": "England prop Bevan Rodd signs a new contract to keep him at Sale Sharks until the end of the 2028-29 season.",
-          "published": "2026-12-15T11:56:56.000Z",
-          "section": "rugby",
-          "score": 4.29,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.07,
+            "recency": 1.85,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzd96l2lzjmo?at_medium=RSS&at_campaign=rss",
-              "title": "England prop Rodd signs new Sale contract"
-            },
-            {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/bigger-and-more-powerful-bevan-rodd-backed-for-england-return-after-deal-sale-sharks-gallagher-prem/",
-              "title": "'Bigger and more powerful' Bevan Rodd backed for England return after deal"
+              "link": "https://www.rugbypass.com/news/manu-tshituka-admits-he-was-really-surprised-by-call-from-springboks-coaches-sharks-south-africa/",
+              "title": "Manu Tshituka admits he was ‘really surprised’ by call from Bok coaches"
             }
           ]
         }
       ],
-      "dropped": 33
+      "dropped": 38
     },
     {
       "id": "sport",
       "name": "Other sport",
-      "total": 32,
+      "total": 29,
       "items": [
         {
-          "title": "Parrott starts as Betis advance in Copa del Rey, Cancelo stars for Barca until bizarre red card",
-          "link": "https://www.the42.ie/troy-parrott-real-betis-4-7260179-Dec2026/",
-          "summary": "The Ireland striker was withdrawn on the hour mark.",
-          "published": "2026-12-15T22:27:46.000Z",
+          "title": "Two Irish referees to take charge of Six Nations games",
+          "link": "https://www.the42.ie/referees-2027-six-nations-7261890-Dec2026/",
+          "summary": "Roster for officials for the championship which starts in February is out.",
+          "published": "2026-12-17T11:06:34.000Z",
           "section": "sport",
-          "score": 5.8,
+          "score": 7.39,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.8,
+            "recency": 1.99,
             "promoted": [
-              "ireland"
+              "irish",
+              "six nations"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/troy-parrott-real-betis-4-7260179-Dec2026/",
-              "title": "Parrott starts as Betis advance in Copa del Rey, Cancelo stars for Barca until bizarre red card"
+              "link": "https://www.the42.ie/referees-2027-six-nations-7261890-Dec2026/",
+              "title": "Two Irish referees to take charge of Six Nations games"
             }
           ]
         },
         {
-          "title": "Munster's Tom Farrell and John Hodnett back for Scarlets clash",
-          "link": "https://www.the42.ie/munster-rugby-injury-update-2-7259481-Dec2026/",
-          "summary": "Lee Barron, Shane Daly and Diarmuid Kilgallen are all injured after Bristol win.",
-          "published": "2026-12-15T16:49:52.000Z",
+          "title": "Leinster’s defence, Munster’s 12-man stand, Connors for Ireland and JT’s 100km challenge",
+          "link": "https://www.the42.ie/irish-rugby-podcast-22-7260682-Dec2026/",
+          "summary": "James Tracy joins Ciarán Kennedy to analyse the key moments from the province’s Champions Cup fixtures.",
+          "published": "2026-12-16T12:18:36.000Z",
           "section": "sport",
-          "score": 5.56,
+          "score": 6.04,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.36,
+            "recency": 0.64,
             "promoted": [
-              "munster"
+              "ireland",
+              "leinster"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/munster-rugby-injury-update-2-7259481-Dec2026/",
-              "title": "Munster's Tom Farrell and John Hodnett back for Scarlets clash"
+              "link": "https://www.the42.ie/irish-rugby-podcast-22-7260682-Dec2026/",
+              "title": "Leinster’s defence, Munster’s 12-man stand, Connors for Ireland and JT’s 100km challenge"
             }
           ]
         },
         {
-          "title": "All-Ireland club football semi-final fixture details confirmed",
-          "link": "https://www.the42.ie/all-ireland-club-football-semi-final-fixtures-7259929-Dec2026/",
-          "summary": "The senior semis will be broadcast live on TG4, with the intermediate and junior ties set to be carried by the station’s YouTube channel.",
-          "published": "2026-12-15T19:13:07.000Z",
+          "title": "League of Ireland opener between St Pat's and Shamrock Rovers moved to avoid Six Nations clash",
+          "link": "https://www.the42.ie/2027-league-of-ireland-fixtures-7260483-Dec2026/",
+          "summary": "Champions start defence of their crown with Dublin derby and will be shown live on Virgin Media on Thursday 4 February.",
+          "published": "2026-12-16T11:28:10.000Z",
           "section": "sport",
-          "score": 5.53,
+          "score": 6.02,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.53,
+            "recency": 0.62,
             "promoted": [
-              "ireland"
+              "ireland",
+              "six nations"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/all-ireland-club-football-semi-final-fixtures-7259929-Dec2026/",
-              "title": "All-Ireland club football semi-final fixture details confirmed"
+              "link": "https://www.the42.ie/2027-league-of-ireland-fixtures-7260483-Dec2026/",
+              "title": "League of Ireland opener between St Pat's and Shamrock Rovers moved to avoid Six Nations clash"
             }
           ]
         },
         {
-          "title": "Munster GAA announce new partnership with StreamSport",
-          "link": "https://www.the42.ie/munster-gaa-streamsport-partnership-7259447-Dec2026/",
-          "summary": "The Limerick-based company will stream pre-season and underage Munster competitions in 2027.",
-          "published": "2026-12-15T15:18:18.000Z",
+          "title": "Louth Leinster winner Durnin announces inter-county retirement after 13 seasons",
+          "link": "https://www.the42.ie/tommy-durnin-retires-from-louth-7261745-Dec2026/",
+          "summary": "Durnin made 140 appearances for his county and earned an All-Star nomination in 2024.",
+          "published": "2026-12-17T08:19:47.000Z",
           "section": "sport",
-          "score": 5.46,
+          "score": 5.94,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.26,
+            "recency": 1.74,
             "promoted": [
-              "munster"
+              "leinster"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/munster-gaa-streamsport-partnership-7259447-Dec2026/",
-              "title": "Munster GAA announce new partnership with StreamSport"
+              "link": "https://www.the42.ie/tommy-durnin-retires-from-louth-7261745-Dec2026/",
+              "title": "Louth Leinster winner Durnin announces inter-county retirement after 13 seasons"
             }
           ]
         }
       ],
-      "dropped": 28
+      "dropped": 25
     },
     {
       "id": "culture",
       "name": "Film and books",
-      "total": 23,
+      "total": 22,
       "items": [
         {
-          "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic",
-          "link": "https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/",
-          "summary": "At IndieWire's recent Craft Roundtables, Willie Burton illustrated how nothing worth doing is ever easy.",
-          "published": "2026-12-15T23:30:00.000Z",
+          "title": "The Ultimate Best Books of 2026 List",
+          "link": "https://lithub.com/the-ultimate-best-books-of-2026-list/",
+          "summary": "It’s that time of year again, and as usual, the lists are legion. Though to be fair, they are somewhat less legion than usual, because books coverage is collapsing a little bit more every day (though you, yes you, can",
+          "published": "2026-12-17T09:00:16.000Z",
           "section": "culture",
-          "score": 4.09,
+          "score": 4.19,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.8,
+            "source": 1,
+            "recency": 1.79,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/the-ultimate-best-books-of-2026-list/",
+              "title": "The Ultimate Best Books of 2026 List"
+            }
+          ]
+        },
+        {
+          "title": "The 10 Best Book Reviews of 2026",
+          "link": "https://lithub.com/the-10-best-book-reviews-of-2026/",
+          "summary": "The year in literary criticism began rather ominously with news that the Washington Post was eliminating its beloved Book World section and leaving the paper without a dedicated books staff. A month later, the New York Times cut ties with",
+          "published": "2026-12-17T08:55:37.000Z",
+          "section": "culture",
+          "score": 4.19,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.79,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/the-10-best-book-reviews-of-2026/",
+              "title": "The 10 Best Book Reviews of 2026"
+            }
+          ]
+        },
+        {
+          "title": "Learning to Be Chinese in America From a Chinese Restaurant",
+          "link": "https://lithub.com/learning-to-be-chinese-in-america-from-a-chinese-restaurant/",
+          "summary": "I came to the United States as a “parachute child,” an unaccompanied child sent abroad for the sake of their education, who stays with relatives or with host families. This was not an unusual arrangement in our family. We were",
+          "published": "2026-12-17T08:40:24.000Z",
+          "section": "culture",
+          "score": 4.17,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.77,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/learning-to-be-chinese-in-america-from-a-chinese-restaurant/",
+              "title": "Learning to Be Chinese in America From a Chinese Restaurant"
+            }
+          ]
+        },
+        {
+          "title": "Am I the Literary Asshole for Thinking Books Make Bad Christmas Gifts?",
+          "link": "https://lithub.com/am-i-the-literary-asshole-for-thinking-books-make-bad-christmas-gifts/",
+          "summary": "Hello, my cheerful readers! Happiest, brilliant, brightest! My shining stars! Welcome back to the twinkliest, most illuminated advice column on the internet. That’s right, it’s time for another dazzling edition of Am I the Literary Asshole, a column that would",
+          "published": "2026-12-17T08:20:17.000Z",
+          "section": "culture",
+          "score": 4.14,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.74,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/am-i-the-literary-asshole-for-thinking-books-make-bad-christmas-gifts/",
+              "title": "Am I the Literary Asshole for Thinking Books Make Bad Christmas Gifts?"
+            }
+          ]
+        },
+        {
+          "title": "The Annotated Nightstand: What Amelia Ada is Reading Now, and Next",
+          "link": "https://lithub.com/the-annotated-nightstand-what-amelia-ada-is-reading-now-and-next/",
+          "summary": "What a rickety rollercoaster ride this year has been. It would do us good to cast a glance over the last year and recognize the gains we’ve won—in the realm of literature as well as anywhere else. Here at Lit",
+          "published": "2026-12-17T08:15:33.000Z",
+          "section": "culture",
+          "score": 4.13,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.73,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/the-annotated-nightstand-what-amelia-ada-is-reading-now-and-next/",
+              "title": "The Annotated Nightstand: What Amelia Ada is Reading Now, and Next"
+            }
+          ]
+        },
+        {
+          "title": "The Independent Press Top 40 Bestsellers: Fiction",
+          "link": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-46/",
+          "summary": "Here are this week’s Independent Press Top 40 Bestsellers for fiction, based on sales in hundreds of independent bookstores nationwide, generously provided by the American Booksellers Association. Compiled, designed, and distributed by The Independent Publishers Caucus. * 1. The Calamity",
+          "published": "2026-12-17T08:06:11.000Z",
+          "section": "culture",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.72,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Literary Hub",
+              "link": "https://lithub.com/the-independent-press-top-40-bestsellers-fiction-46/",
+              "title": "The Independent Press Top 40 Bestsellers: Fiction"
+            }
+          ]
+        }
+      ],
+      "dropped": 16
+    },
+    {
+      "id": "longform",
+      "name": "The long-form shelf",
+      "total": 51,
+      "items": [
+        {
+          "title": "Best of 2026: All Our Number Five Story Picks",
+          "link": "https://longreads.com/2026/12/17/best-of-2026-number-five-story-picks/",
+          "summary": "Always the perfect distraction, here's every caboose from our Weekly Top 5.",
+          "published": "2026-12-17T10:00:00.000Z",
+          "section": "longform",
+          "score": 4.59,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.3,
             "recency": 1.89,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/craft/the-odyssey-sound-mixing-craft-roundtables-1235236729/",
-              "title": "Watch ‘The Odyssey’ Producing Sound Mixer Recall the Wind, Rain, and Seasickness That Went Into the Epic"
-            }
-          ]
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-          "link": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-          "summary": "The MCU hits rock bottom with a hideous and dramatically incoherent movie that begins the difficult process of trying to correct for the mega-franchise's streaming era.",
-          "published": "2026-12-15T23:00:00.000Z",
-          "section": "culture",
-          "score": 4.04,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.84,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-              "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him"
-            }
-          ]
-        },
-        {
-          "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters",
-          "link": "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/",
-          "summary": "Director Steph Green tells IndieWire about the holistic approach that can make directing young actors so rewarding.",
-          "published": "2026-12-15T22:45:00.000Z",
-          "section": "culture",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.82,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/craft/director-interview-steph-green-the-good-daughter-1235229783/",
-              "title": "How Good TV Direction Hones in on Character — Especially Really Young Characters"
-            }
-          ]
-        },
-        {
-          "title": "‘It’s All About Finding the Movie That’s in the Director’s Head’ — Watch IndieWire’s 2026 Film Editing Roundtable",
-          "link": "https://www.indiewire.com/features/craft/craft-roundtables-watch-full-editing-panel-1235236622/",
-          "summary": "Editors from seven of 2026's best films broke down the invisible work of assembling what we see on the big screen.",
-          "published": "2026-12-15T22:00:00.000Z",
-          "section": "culture",
-          "score": 3.95,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.75,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/craft/craft-roundtables-watch-full-editing-panel-1235236622/",
-              "title": "‘It’s All About Finding the Movie That’s in the Director’s Head’ — Watch IndieWire’s 2026 Film Editing Roundtable"
-            }
-          ]
-        },
-        {
-          "title": "‘Hook’ Turns 35: A Lost Boys Oral History on the Tumultuous Making of Steven Spielberg’s Classic Film",
-          "link": "https://www.indiewire.com/features/interviews/steven-spielberg-hook-turns-35-lost-boys-oral-history-1235236553/",
-          "summary": "The cast of the fantasy adventure details its chaotic production, working with Robin Williams and Dustin Hoffman, and why the movie had an unlikely second life.",
-          "published": "2026-12-15T21:02:20.000Z",
-          "section": "culture",
-          "score": 3.87,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.67,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/interviews/steven-spielberg-hook-turns-35-lost-boys-oral-history-1235236553/",
-              "title": "‘Hook’ Turns 35: A Lost Boys Oral History on the Tumultuous Making of Steven Spielberg’s Classic Film"
-            }
-          ]
-        },
-        {
-          "title": "The Oscar Shortlists Dig New Roads Through the Craft Race",
-          "link": "https://www.indiewire.com/awards/predictions/oscar-shortlists-digger-the-odyssey-wild-horse-nine-1235236692/",
-          "summary": "\"The Odyssey\" shot an arrow through all seven shortlist categories it was eligible for, but \"Digger,\" \"Project Hail Mary,\" and \"Wild Horse Nine\" follow close behind.",
-          "published": "2026-12-15T20:53:52.000Z",
-          "section": "culture",
-          "score": 3.86,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.66,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/awards/predictions/oscar-shortlists-digger-the-odyssey-wild-horse-nine-1235236692/",
-              "title": "The Oscar Shortlists Dig New Roads Through the Craft Race"
-            }
-          ]
-        }
-      ],
-      "dropped": 17
-    },
-    {
-      "id": "longform",
-      "name": "The long-form shelf",
-      "total": 52,
-      "items": [
-        {
-          "title": "Forrest MacGregor’s Problem",
-          "link": "https://longreads.com/2026/12/15/historical-society-archives-dump-collections/",
-          "summary": "\"How a retired engineer, through an unusual home-purchasing agreement, became the official custodian of one small town’s historical junk.\"",
-          "published": "2026-12-15T17:18:05.000Z",
-          "section": "longform",
-          "score": 5.49,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.3,
-            "recency": 1.39,
-            "promoted": [
-              "urc"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
               "name": "Longreads",
-              "link": "https://longreads.com/2026/12/15/historical-society-archives-dump-collections/",
-              "title": "Forrest MacGregor’s Problem"
+              "link": "https://longreads.com/2026/12/17/best-of-2026-number-five-story-picks/",
+              "title": "Best of 2026: All Our Number Five Story Picks"
             }
           ]
         },
         {
-          "title": "How to spot an academic fraud",
-          "link": "https://unherd.com/2026/12/how-to-spot-an-academic-fraud/?edition=us",
-          "summary": "AI is a gift to unscrupulous researchers",
-          "published": "2026-12-16T00:03:50.000Z",
+          "title": "Inside Some of the Least Regulated Schools in the Country",
+          "link": "https://www.propublica.org/article/microschools-child-safety-west-virginia-arkansas",
+          "summary": "The post Inside Some of the Least Regulated Schools in the Country appeared first on ProPublica .",
+          "published": "2026-12-17T11:00:00.000Z",
           "section": "longform",
-          "score": 5.44,
+          "score": 4.58,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.94,
-            "promoted": [
-              "fraud"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "UnHerd",
-              "link": "https://unherd.com/2026/12/how-to-spot-an-academic-fraud/?edition=us",
-              "title": "How to spot an academic fraud"
-            }
-          ]
-        },
-        {
-          "title": "The false promise of universal income",
-          "link": "https://unherd.com/2026/12/the-false-promise-of-universal-income/?edition=us",
-          "summary": "The AI barons won’t give in without a fight",
-          "published": "2026-12-16T00:16:40.000Z",
-          "section": "longform",
-          "score": 4.36,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.96,
+            "source": 1.2,
+            "recency": 1.98,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "UnHerd",
-              "link": "https://unherd.com/2026/12/the-false-promise-of-universal-income/?edition=us",
-              "title": "The false promise of universal income"
+              "name": "ProPublica",
+              "link": "https://www.propublica.org/article/microschools-child-safety-west-virginia-arkansas",
+              "title": "Inside Some of the Least Regulated Schools in the Country"
+            }
+          ]
+        },
+        {
+          "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done.",
+          "link": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa",
+          "summary": "The post The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done. appeared first on ProPublica .",
+          "published": "2026-12-17T10:30:00.000Z",
+          "section": "longform",
+          "score": 4.53,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.2,
+            "recency": 1.93,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "ProPublica",
+              "link": "https://www.propublica.org/article/omaha-nebraska-lead-testing-council-bluffs-epa",
+              "title": "The EPA Spent $273M on Lead Cleanup in Omaha. Our New Test Results Suggest There’s More Work to Be Done."
             }
           ]
         }
       ],
-      "dropped": 49
+      "dropped": 48
     }
   ]
 }

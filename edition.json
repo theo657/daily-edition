@@ -1,30 +1,25 @@
 {
   "title": "The Daily Edition",
-  "editionDate": "2026-12-24",
-  "builtAt": "2026-12-24T11:50:56.401Z",
+  "editionDate": "2026-12-25",
+  "builtAt": "2026-12-25T11:44:01.672Z",
   "timezone": "Europe/Rome",
   "longformShelfSize": 3,
   "stats": {
     "feedsConfigured": 32,
-    "feedsOk": 28,
-    "itemsFetched": 631,
-    "itemsInWindow": 347,
-    "blocked": 0,
-    "clusters": 332,
-    "merged": 6,
-    "sameOutletDuplicates": 9,
-    "shown": 67
+    "feedsOk": 29,
+    "itemsFetched": 666,
+    "itemsInWindow": 264,
+    "blocked": 1,
+    "clusters": 251,
+    "merged": 8,
+    "sameOutletDuplicates": 5,
+    "shown": 58
   },
   "failures": [
     {
-      "name": "Marginal Carbon",
-      "id": "marginal",
-      "error": "HTTP 403"
-    },
-    {
-      "name": "Rugby Unity",
-      "id": "rugbyunity",
-      "error": "HTTP 403"
+      "name": "Carbon Herald",
+      "id": "carbonherald",
+      "error": "no items in response"
     },
     {
       "name": "Quillette",
@@ -41,28 +36,56 @@
     {
       "id": "world",
       "name": "Wires and world",
-      "total": 56,
+      "total": 46,
       "items": [
         {
-          "title": "Bangladesh: Hasina plans return despite death sentence",
-          "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-          "summary": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed in political clashes since November.",
-          "published": "2026-12-24T11:37:09.000Z",
+          "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+          "published": "2026-12-25T09:57:25.000Z",
           "section": "world",
-          "score": 5.2,
+          "score": 5.05,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
             "source": 1,
-            "recency": 1.98,
+            "recency": 1.83,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+              "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds"
+            },
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+              "title": "Christmas: What do Ukrainians and Russians think about the truce?"
+            }
+          ]
+        },
+        {
+          "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+          "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+          "summary": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a lack of cooperation from the Dhaka government. Here are details of her plans.",
+          "published": "2026-12-25T09:42:12.000Z",
+          "section": "world",
+          "score": 5.03,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1,
+            "recency": 1.81,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-              "title": "Bangladesh: Hasina plans return despite death sentence"
+              "link": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+              "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh"
             },
             {
               "name": "BBC World",
@@ -72,79 +95,58 @@
           ]
         },
         {
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-          "published": "2026-12-24T11:29:05.000Z",
-          "section": "world",
-          "score": 4.36,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.96,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-              "title": "Australian mainland set for first white Christmas in 20 years"
-            }
-          ]
-        },
-        {
-          "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-          "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-          "published": "2026-12-24T11:15:33.000Z",
+          "title": "Foie gras, oysters and bûche de Noël: A look at France’s traditional Christmas feast",
+          "link": "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast",
+          "summary": "In France as elsewhere, people prepare well in advance for the Christmas festivities. As early as November, the avenues are garlanded with lights and the streets are packed with holiday shoppers preparing for a traditional holiday feast. Historically, Christmas Eve dinner was the big, traditional meal served after a nighttime church service.",
+          "published": "2026-12-24T12:50:09.000Z",
           "section": "world",
           "score": 4.34,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.94,
-            "promoted": [],
+            "source": 0.9,
+            "recency": 0.64,
+            "promoted": [
+              "urc"
+            ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-              "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans"
+              "name": "France 24",
+              "link": "https://www.france24.com/en/france/20261224-foie-gras-oysters-and-b%C3%BBche-de-no%C3%ABl-a-look-at-france-s-traditional-christmas-feast",
+              "title": "Foie gras, oysters and bûche de Noël: A look at France’s traditional Christmas feast"
             }
           ]
         },
         {
-          "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-          "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-          "published": "2026-12-24T10:53:36.000Z",
+          "title": "Santa visits war-torn Goma, DRC",
+          "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+          "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher reports.",
+          "published": "2026-12-25T11:37:59.000Z",
           "section": "world",
-          "score": 4.31,
+          "score": 4.29,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.91,
+            "source": 0.9,
+            "recency": 1.99,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-              "title": "Ukraine and European allies call for 48-hour truce to extend into January"
+              "name": "France 24",
+              "link": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+              "title": "Santa visits war-torn Goma, DRC"
             }
           ]
         },
         {
-          "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-          "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-          "summary": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day.",
-          "published": "2026-12-24T11:40:28.000Z",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.",
+          "published": "2026-12-25T11:33:43.000Z",
           "section": "world",
           "score": 4.28,
           "outlets": 1,
@@ -158,286 +160,315 @@
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-              "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel"
+              "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+              "title": "Kyiv, Moscow trade blame over ceasefire violations"
             }
           ]
         },
         {
-          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-          "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-          "summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.",
-          "published": "2026-12-24T11:08:00.000Z",
+          "title": "Georgia's surrogacy industry is booming, but at what cost?",
+          "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+          "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+          "published": "2026-12-25T10:51:00.000Z",
           "section": "world",
-          "score": 4.23,
+          "score": 4.21,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.93,
+            "recency": 1.91,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "DW",
+              "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+              "title": "Georgia's surrogacy industry is booming, but at what cost?"
+            }
+          ]
+        },
+        {
+          "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+          "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+          "summary": "Days of flooding in Kinshasa have killed at least 115 people, authorities said on Thursday. The floods, which began on Monday and were caused by heavy rain, have affected at least 5,600 households and left 12 people missing, according to a provincial health report.",
+          "published": "2026-12-25T10:38:01.000Z",
+          "section": "world",
+          "score": 4.19,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.89,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-              "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use"
+              "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+              "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa"
             }
           ]
         },
         {
-          "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-          "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-          "summary": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The truce is due to last until Friday, December 25, although both sides remain wary of each other's intentions. US President Donald Trump says he expects both countries to fully respect the agreement.",
-          "published": "2026-12-24T11:03:44.000Z",
+          "title": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+          "link": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
+          "summary": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
+          "published": "2026-12-25T10:24:36.000Z",
           "section": "world",
-          "score": 4.22,
+          "score": 4.17,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.92,
+            "recency": 1.87,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-              "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks"
+              "link": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
+              "title": "Premier League: Manchester United's strange Christmas, between crisis and festivities"
             }
           ]
         },
         {
-          "title": "Ukraine: Foster families offer children a new home amid war",
-          "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-          "summary": "The war in Ukraine has left many children without parents or unable to live with their families. As Russia continues to hold thousands of Ukrainian children it unlawfully deported, the country is seeking to move away from institutional care and expand small, family-type homes. Our correspondent Gulliver Cragg meets one foster family of nine children at a Christmas dinner in Lviv, organised by the ",
-          "published": "2026-12-24T10:01:22.000Z",
+          "title": "Trump refuses to rule out military action against Cuba",
+          "link": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+          "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not po",
+          "published": "2026-12-25T09:37:54.000Z",
           "section": "world",
-          "score": 4.13,
+          "score": 4.1,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.83,
+            "recency": 1.8,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-ukraine-foster-families-offer-children-a-new-home",
-              "title": "Ukraine: Foster families offer children a new home amid war"
+              "link": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+              "title": "Trump refuses to rule out military action against Cuba"
             }
           ]
         },
         {
-          "title": "France: 2027 presidential election dates changed",
-          "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-          "summary": "France has brought forward the second round of its 2027 presidential election to April 25, instead of May 2. The change follows objections from several potential candidates, who warned that the original date could complicate campaigning and coincide with Labour Day demonstrations, potentially disrupting the vote.",
-          "published": "2026-12-24T09:59:54.000Z",
+          "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+          "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+          "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he would decide in the \"next couple of weeks\" whether launching military operations in Cuba was necessary.",
+          "published": "2026-12-25T08:22:34.000Z",
           "section": "world",
-          "score": 4.12,
+          "score": 3.99,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
+            "recency": 1.69,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+              "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action"
+            }
+          ]
+        },
+        {
+          "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+          "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+          "summary": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in strikes in the past 24 hours, according to a regional official. Follow our liveblog for the latest updates.",
+          "published": "2026-12-25T06:18:22.000Z",
+          "section": "world",
+          "score": 3.83,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.53,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+              "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce"
+            }
+          ]
+        },
+        {
+          "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
+          "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+          "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aquarium at a zoo in Mexico. FRANCE 24 takes a look at some of his most intrepid adventures.",
+          "published": "2026-12-25T05:42:05.000Z",
+          "section": "world",
+          "score": 3.78,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.48,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+              "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas"
+            }
+          ]
+        },
+        {
+          "title": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing",
+          "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+          "summary": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas.",
+          "published": "2026-12-25T03:25:43.000Z",
+          "section": "world",
+          "score": 3.63,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.33,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+              "title": "Pope prays for an end to the 'darkness of humanity' in traditional Urbi et Orbi blessing"
+            }
+          ]
+        },
+        {
+          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "published": "2026-12-25T01:21:15.000Z",
+          "section": "world",
+          "score": 3.6,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.2,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+              "title": "Christmas Eve storms bring flight chaos and flood warnings to US"
+            }
+          ]
+        },
+        {
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+          "published": "2026-12-25T00:22:28.000Z",
+          "section": "world",
+          "score": 3.54,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.14,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+              "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence"
+            }
+          ]
+        },
+        {
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "published": "2026-12-24T23:45:25.000Z",
+          "section": "world",
+          "score": 3.51,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.11,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+              "title": "Australian mainland set for first white Christmas in 20 years"
+            }
+          ]
+        }
+      ],
+      "dropped": 30
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "total": 79,
+      "items": [
+        {
+          "title": "Man critically injured in Christmas Day shooting in Finglas, north Dublin",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/25/man-critically-injured-in-christmas-day-shooting-in-finglas-north-dublin/",
+          "summary": "Victim, a man in his 20s, was treated at the scene before being taken to Connolly Hospital in Blanchardstown",
+          "published": "2026-12-25T09:49:14.000Z",
+          "section": "ireland",
+          "score": 7.44,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
             "recency": 1.82,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-              "title": "France: 2027 presidential election dates changed"
-            }
-          ]
-        },
-        {
-          "title": "Bethlehem: Christians fear for their future amid regional tensions",
-          "link": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
-          "summary": "Bethlehem, in the occupied West Bank, is revered by Christians worldwide as the birthplace of Jesus Christ. But amid worsening security conditions across the Middle East, pilgrims remain scarce and many local Christians say they are considering leaving the city.",
-          "published": "2026-12-24T09:55:54.000Z",
-          "section": "world",
-          "score": 4.12,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.82,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
-              "title": "Bethlehem: Christians fear for their future amid regional tensions"
-            }
-          ]
-        },
-        {
-          "title": "Christmas truce takes effect in war-weary Ukraine",
-          "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-          "summary": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more.",
-          "published": "2026-12-24T09:53:20.000Z",
-          "section": "world",
-          "score": 4.12,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.82,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-              "title": "Christmas truce takes effect in war-weary Ukraine"
-            }
-          ]
-        },
-        {
-          "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-          "link": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-          "summary": "The United Nations on Wednesday warned that about 340,000 people in Haiti need \"urgent assistance\" in the wake of a massive offensive launched against gangs three weeks ago, sparking widespread displacement. More than 39,000 people have fled fighting in the coastal town of Carrefour due to difficulties accessing water, food and healthcare.",
-          "published": "2026-12-24T09:34:10.000Z",
-          "section": "world",
-          "score": 4.09,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.79,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-              "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'"
-            }
-          ]
-        },
-        {
-          "title": "The last supermoon of the year lights up skies around the world",
-          "link": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
-          "summary": "The last supermoon of the year peaked Wednesday night, and will be visible on Thursday night as well. The moon’s path around the Earth isn’t a perfect circle, so it gets nearer and farther as it orbits. When a full moon is closer to Earth, it is called a supermoon.",
-          "published": "2026-12-24T08:17:22.000Z",
-          "section": "world",
-          "score": 3.98,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.68,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
-              "title": "The last supermoon of the year lights up skies around the world"
-            }
-          ]
-        },
-        {
-          "title": "Heavy rain and snow disrupt holiday air travel across the eastern US",
-          "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-          "summary": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year, while severe winds and thunderstorms are expected to stretch from the lower Great Lakes region down into the Carolinas and Florida.",
-          "published": "2026-12-24T07:39:57.000Z",
-          "section": "world",
-          "score": 3.93,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.63,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-              "title": "Heavy rain and snow disrupt holiday air travel across the eastern US"
-            }
-          ]
-        },
-        {
-          "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8",
-          "link": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-          "summary": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique opportunity\" to reach \"permanent peace\" and called for it to be extended for a full two weeks. The statement followed a call for peace from Ukrainian President Volodymyr Zelensky, who earlier said it \"would be even better not to return to war\". Follow our liveblog for the latest updates. ‌",
-          "published": "2026-12-24T06:56:59.000Z",
-          "section": "world",
-          "score": 3.87,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.57,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-              "title": "Live: EU, European leaders back Ukraine's call for continuous truce until January 8"
-            }
-          ]
-        },
-        {
-          "title": "Somali refugees are the Trump administration’s next deportation target. Here’s why.",
-          "link": "https://www.csmonitor.com/USA/2026/1223/somalia-refugees-trump-deportation?icid=rss",
-          "summary": "The Trump administration cites foreign policy, terrorism, and fraud in making the case to deport thousands of Somali refugees without green cards.",
-          "published": "2026-12-23T10:00:18.000Z",
-          "section": "world",
-          "score": 3.86,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.56,
             "promoted": [
-              "fraud"
+              "dublin",
+              "investigation"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "CS Monitor",
-              "link": "https://www.csmonitor.com/USA/2026/1223/somalia-refugees-trump-deportation?icid=rss",
-              "title": "Somali refugees are the Trump administration’s next deportation target. Here’s why."
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/crime-law/2026/12/25/man-critically-injured-in-christmas-day-shooting-in-finglas-north-dublin/",
+              "title": "Man critically injured in Christmas Day shooting in Finglas, north Dublin"
+            },
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/ireland/2026/1225/1604032-finglas-investigation/",
+              "title": "Man, 20s, critically injured in Finglas shooting incident"
             }
           ]
-        }
-      ],
-      "dropped": 40
-    },
-    {
-      "id": "ireland",
-      "name": "Ireland",
-      "total": 94,
-      "items": [
+        },
         {
           "title": "‘You never know who you’re going to get’: The magic of midnight Christmas Eve services",
           "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/you-never-know-who-youre-going-to-get-the-magic-of-midnight-christmas-eve-services/",
           "summary": "Dublin’s Christ Church Cathedral creates another link with the past with a Neapolitan crib ‘in the 18th century style’",
           "published": "2026-12-24T06:00:00.000Z",
           "section": "ireland",
-          "score": 6.6,
+          "score": 5.56,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.1,
-            "recency": 1.5,
+            "recency": 0.46,
             "promoted": [
               "dublin",
               "urc"
@@ -453,17 +484,17 @@
           ]
         },
         {
-          "title": "Man arrested after estimated €1.6m of cannabis seized in Co Dublin",
-          "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-arrested-after-estimated-16m-of-cannabis-seized-in-co-dublin/",
-          "summary": "Some 120kg of drugs found after van searched on the Naas Road at Rathcoole",
-          "published": "2026-12-24T11:30:07.000Z",
+          "title": "Hozier, Dermot Kennedy, Imelda May and more perform in emotional annual Christmas Eve busk",
+          "link": "https://www.thejournal.ie/christmas-eve-busk-dublin-2-7268717-Dec2026/",
+          "summary": "Danny O’Donoghue, Mundy, The Coronas and more joined in the charity busk and paid tribute to Glen Hansard.",
+          "published": "2026-12-24T19:55:00.000Z",
           "section": "ireland",
-          "score": 6.48,
+          "score": 5.43,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
             "source": 1.1,
-            "recency": 1.97,
+            "recency": 0.91,
             "promoted": [
               "dublin"
             ],
@@ -471,14 +502,64 @@
           },
           "sources": [
             {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-arrested-after-estimated-16m-of-cannabis-seized-in-co-dublin/",
-              "title": "Man arrested after estimated €1.6m of cannabis seized in Co Dublin"
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/christmas-eve-busk-dublin-2-7268717-Dec2026/",
+              "title": "Hozier, Dermot Kennedy, Imelda May and more perform in emotional annual Christmas Eve busk"
             },
             {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/dublin/2026/12/24/hes-here-with-us-memories-of-glen-hansard-add-poignancy-to-the-christmas-busk/",
+              "title": "‘He’s here with us’ – memories of Glen Hansard add poignancy to the Christmas busk"
+            }
+          ]
+        },
+        {
+          "title": "Gardaí appeal for witnesses after firearm discharged in Dublin",
+          "link": "https://www.thejournal.ie/gardai-appeal-for-witnesses-after-firearm-discharged-in-dublin-7268974-Dec2026/",
+          "summary": "A man aged in his 20s was treated at the scene for an apparent gunshot wound.",
+          "published": "2026-12-25T10:11:16.000Z",
+          "section": "ireland",
+          "score": 5.15,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.7,
+            "recency": 1.85,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/gardai-appeal-for-witnesses-after-firearm-discharged-in-dublin-7268974-Dec2026/",
+              "title": "Gardaí appeal for witnesses after firearm discharged in Dublin"
+            }
+          ]
+        },
+        {
+          "title": "Over 500 people to attend charitable Christmas dinner",
+          "link": "https://www.rte.ie/news/ireland/2026/1225/1604025-rds-christmas-dinner/",
+          "summary": "More than 500 people are expected to gather at the RDS in Dublin for their Christmas dinner later today.",
+          "published": "2026-12-25T06:01:02.000Z",
+          "section": "ireland",
+          "score": 5.11,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.51,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
               "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1224/1604002-dublin-drug-seizure/",
-              "title": "Man arrested as cannabis worth €1.6m seized in Dublin"
+              "link": "https://www.rte.ie/news/ireland/2026/1225/1604025-rds-christmas-dinner/",
+              "title": "Over 500 people to attend charitable Christmas dinner"
             }
           ]
         },
@@ -488,12 +569,12 @@
           "summary": "More than 950 drivers caught speeding during road safety operation on Wednesday",
           "published": "2026-12-24T10:12:57.000Z",
           "section": "ireland",
-          "score": 6.36,
+          "score": 5.08,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
             "source": 1.1,
-            "recency": 1.84,
+            "recency": 0.57,
             "promoted": [
               "dublin"
             ],
@@ -513,47 +594,45 @@
           ]
         },
         {
-          "title": "Man due to appear in court charged in connection with Waterford arson attack that killed five",
-          "link": "https://www.thejournal.ie/waterford-arson-attack-charge-2-7268633-Dec2026/",
-          "summary": "He is due to appear before Carlow District Court on Thursday afternoon.",
-          "published": "2026-12-24T09:15:00.000Z",
+          "title": "Man (50s) seriously injured after hit-and-run in early hours of Christmas morning",
+          "link": "https://www.thejournal.ie/man-50s-seriously-injured-after-cavan-hit-and-run-7268966-Dec2026/",
+          "summary": "The incident happened on the N55 at Corduff, Ballinagh, shortly before 1am this morning.",
+          "published": "2026-12-25T08:50:56.000Z",
           "section": "ireland",
-          "score": 6.08,
+          "score": 5.05,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.76,
-            "promoted": [
-              "investigation"
-            ],
+            "source": 1.1,
+            "recency": 1.73,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/waterford-arson-attack-charge-2-7268633-Dec2026/",
-              "title": "Man due to appear in court charged in connection with Waterford arson attack that killed five"
+              "link": "https://www.thejournal.ie/man-50s-seriously-injured-after-cavan-hit-and-run-7268966-Dec2026/",
+              "title": "Man (50s) seriously injured after hit-and-run in early hours of Christmas morning"
             },
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ireland/2026/1224/1603978-waterford-arson-investigation/",
-              "title": "Man due in court over Waterford arson investigation"
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/25/man-injured-in-christmas-day-hit-and-run-incident-in-co-cavan/",
+              "title": "Man injured in Christmas Day hit and run incident in Co Cavan"
             }
           ]
         },
         {
-          "title": "Photo agency ceases trading after 32 years in business",
-          "link": "https://www.rte.ie/news/business/2026/1224/1604001-rollingnews-closure/",
-          "summary": "A \"sea change\" in the media and new technology has seen the Photocall Picture Agency, trading as Photocall Ireland and RollingNews.ie, close its doors after 32 years.",
-          "published": "2026-12-24T11:06:24.000Z",
+          "title": "Doing the Christmas Day swim? Here's how to stay safe in the water",
+          "link": "https://www.thejournal.ie/christmas-day-swim-safety-2-7266529-Dec2026/",
+          "summary": "Roger Sweeney of Water Safety Ireland is reminding swimmers that “it’s a dip, not an endurance test”.",
+          "published": "2026-12-25T06:30:37.000Z",
           "section": "ireland",
-          "score": 5.53,
+          "score": 4.84,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.93,
+            "source": 0.7,
+            "recency": 1.54,
             "promoted": [
               "ireland"
             ],
@@ -561,74 +640,49 @@
           },
           "sources": [
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/business/2026/1224/1604001-rollingnews-closure/",
-              "title": "Photo agency ceases trading after 32 years in business"
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/christmas-day-swim-safety-2-7266529-Dec2026/",
+              "title": "Doing the Christmas Day swim? Here's how to stay safe in the water"
             }
           ]
         },
         {
-          "title": "Church services",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/church-services/",
-          "summary": "Week beginning Saturday, December 26th, 2026",
-          "published": "2026-12-24T06:00:01.000Z",
+          "title": "Man charged after estimated €1.6m of cannabis seized in Co Dublin",
+          "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-charged-after-estimated-16m-of-cannabis-seized-in-co-dublin/",
+          "summary": "Some 120kg of drugs found after van searched on the Naas Road at Rathcoole",
+          "published": "2026-12-24T15:16:48.000Z",
           "section": "ireland",
-          "score": 5.4,
+          "score": 4.43,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.1,
-            "recency": 1.5,
+            "recency": 0.73,
             "promoted": [
-              "urc"
+              "dublin"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/church-services/",
-              "title": "Church services"
+              "link": "https://www.irishtimes.com/crime-law/2026/12/24/man-charged-after-estimated-16m-of-cannabis-seized-in-co-dublin/",
+              "title": "Man charged after estimated €1.6m of cannabis seized in Co Dublin"
             }
           ]
         },
         {
-          "title": "One of Ireland’s leading photo agencies closes its doors after over 30 years",
-          "link": "https://www.thejournal.ie/photocall-ireland-closes-7268789-Dec2026/",
-          "summary": "The agency was struggling financially, its editor Eamonn Farrell said.",
-          "published": "2026-12-24T10:59:55.000Z",
+          "title": "‘I still miss him’: Irish George Michael fans share their memories, 10 years on from his death",
+          "link": "https://www.thejournal.ie/george-michael-fans-share-memories-10-years-on-from-death-7260782-Dec2026/",
+          "summary": "One woman recalled following his tour around Europe and the US, while another recalled getting to meet him after winning an MTV competition.",
+          "published": "2026-12-25T00:05:45.000Z",
           "section": "ireland",
-          "score": 5.22,
+          "score": 4.42,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.7,
-            "recency": 1.92,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/photocall-ireland-closes-7268789-Dec2026/",
-              "title": "One of Ireland’s leading photo agencies closes its doors after over 30 years"
-            }
-          ]
-        },
-        {
-          "title": "Head of the Irish Christian Brothers: the religious order is ‘dying’",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/24/head-of-the-irish-christian-brothers-the-religious-order-is-dying/",
-          "summary": "David Gibson argues the congregation’s controversial legal strategy in child sex abuse claims is designed to limit legal costs",
-          "published": "2026-12-24T06:00:00.000Z",
-          "section": "ireland",
-          "score": 5.2,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.5,
+            "recency": 1.12,
             "promoted": [
               "irish"
             ],
@@ -636,82 +690,103 @@
           },
           "sources": [
             {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/24/head-of-the-irish-christian-brothers-the-religious-order-is-dying/",
-              "title": "Head of the Irish Christian Brothers: the religious order is ‘dying’"
-            }
-          ]
-        },
-        {
-          "title": "‘Dinosaurs didn’t last forever’: Head of Christian Brothers in Ireland says order nearing its end",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/the-dinosaurs-didnt-last-forever-head-of-christian-brothers-in-ireland-says-order-is-dying/",
-          "summary": "Brother David Gibson says congregation’s criticised legal strategy in abuse cases is aimed at cutting fees",
-          "published": "2026-12-24T06:00:00.000Z",
-          "section": "ireland",
-          "score": 5.2,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.5,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/social-affairs/2026/12/24/the-dinosaurs-didnt-last-forever-head-of-christian-brothers-in-ireland-says-order-is-dying/",
-              "title": "‘Dinosaurs didn’t last forever’: Head of Christian Brothers in Ireland says order nearing its end"
-            }
-          ]
-        },
-        {
-          "title": "Man who fled to Ireland after hit-and-run in US 12 years ago gets plea deal",
-          "link": "https://www.irishtimes.com/ireland/2026/12/24/man-who-fled-to-ireland-after-hit-and-run-in-us-12-years-ago-gets-plea-deal/",
-          "summary": "Enda Gerald Browne (44) receives largely suspended sentence as victim describes lasting health effects",
-          "published": "2026-12-24T06:00:00.000Z",
-          "section": "ireland",
-          "score": 5.2,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.5,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/24/man-who-fled-to-ireland-after-hit-and-run-in-us-12-years-ago-gets-plea-deal/",
-              "title": "Man who fled to Ireland after hit-and-run in US 12 years ago gets plea deal"
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/george-michael-fans-share-memories-10-years-on-from-death-7260782-Dec2026/",
+              "title": "‘I still miss him’: Irish George Michael fans share their memories, 10 years on from his death"
             }
           ]
         }
       ],
-      "dropped": 84
+      "dropped": 69
     },
     {
       "id": "uk",
       "name": "United Kingdom",
-      "total": 23,
+      "total": 30,
       "items": [
+        {
+          "title": "Hot water bottles in the pews - the fight to protect church buildings",
+          "link": "https://www.bbc.co.uk/news/articles/crvg24yyxlw2o?at_medium=RSS&at_campaign=rss",
+          "summary": "One minister says maintaining an old church is \"like eating an elephant\".",
+          "published": "2026-12-25T00:00:05.000Z",
+          "section": "uk",
+          "score": 4.92,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.12,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/crvg24yyxlw2o?at_medium=RSS&at_campaign=rss",
+              "title": "Hot water bottles in the pews - the fight to protect church buildings"
+            }
+          ]
+        },
+        {
+          "title": "Ignore talk of a divided country, Archbishop of Canterbury to say",
+          "link": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss",
+          "summary": "Dame Sarah Mullally will use her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves.",
+          "published": "2026-12-25T11:26:05.000Z",
+          "section": "uk",
+          "score": 4.37,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.97,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss",
+              "title": "Ignore talk of a divided country, Archbishop of Canterbury to say"
+            }
+          ]
+        },
+        {
+          "title": "UK records its mildest Christmas Day morning on record",
+          "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+          "summary": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+          "published": "2026-12-25T10:48:04.000Z",
+          "section": "uk",
+          "score": 4.31,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.91,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+              "title": "UK records its mildest Christmas Day morning on record"
+            }
+          ]
+        },
         {
           "title": "One in four Church of England senior bishop posts vacant at Christmas",
           "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
           "summary": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
           "published": "2026-12-24T06:00:04.000Z",
           "section": "uk",
-          "score": 5.3,
+          "score": 4.26,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.5,
+            "recency": 0.46,
             "promoted": [
               "urc"
             ],
@@ -726,17 +801,40 @@
           ]
         },
         {
-          "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-          "published": "2026-12-24T11:22:53.000Z",
+          "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+          "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+          "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+          "published": "2026-12-25T08:19:46.000Z",
           "section": "uk",
-          "score": 5.15,
+          "score": 4.09,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.95,
+            "recency": 1.69,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+              "title": "No turkey and a dip in the hot tub - living off-grid over the festive season"
+            }
+          ]
+        },
+        {
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "published": "2026-12-24T15:28:06.000Z",
+          "section": "uk",
+          "score": 3.93,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.73,
             "promoted": [
               "takeover"
             ],
@@ -746,251 +844,7 @@
             {
               "name": "BBC UK",
               "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-              "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover"
-            }
-          ]
-        },
-        {
-          "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-          "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-          "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-          "published": "2026-12-24T09:11:00.000Z",
-          "section": "uk",
-          "score": 4.85,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.75,
-            "promoted": [
-              "rome"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-              "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name"
-            }
-          ]
-        },
-        {
-          "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
-          "link": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
-          "summary": "Hospital de Faro thanked the singer's family for the \"gesture of recognition and affection\".",
-          "published": "2026-12-24T10:57:27.000Z",
-          "section": "uk",
-          "score": 4.31,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.91,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo?at_medium=RSS&at_campaign=rss",
-              "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her"
-            }
-          ]
-        },
-        {
-          "title": "Medal thieves are scum of the earth, MP Carns says",
-          "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-          "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-          "published": "2026-12-24T10:45:26.000Z",
-          "section": "uk",
-          "score": 4.29,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.89,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-              "title": "Medal thieves are scum of the earth, MP Carns says"
-            }
-          ]
-        },
-        {
-          "title": "UK could see one of its warmest Christmas Days on record",
-          "link": "https://www.bbc.co.uk/news/videos/c3wyy5175qjro?at_medium=RSS&at_campaign=rss",
-          "summary": "The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.",
-          "published": "2026-12-24T10:01:05.000Z",
-          "section": "uk",
-          "score": 4.23,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.83,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/videos/c3wyy5175qjro?at_medium=RSS&at_campaign=rss",
-              "title": "UK could see one of its warmest Christmas Days on record"
-            }
-          ]
-        }
-      ],
-      "dropped": 17
-    },
-    {
-      "id": "us",
-      "name": "United States",
-      "total": 30,
-      "items": [
-        {
-          "title": "AP source: Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-          "link": "https://www.pbs.org/newshour/nation/ap-source-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine",
-          "summary": "David Brouillette shot and killed 25-year-old Johan Sebastián Durán Guerrero in July while Durán Guerrero was in his car near his home in the coastal city of Biddeford.",
-          "published": "2026-12-23T18:31:35.000Z",
-          "section": "us",
-          "score": 4.55,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 0.85,
-            "promoted": [
-              "urc"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/nation/ap-source-homeland-security-has-fired-an-ice-officer-who-fatally-shot-a-man-in-maine",
-              "title": "AP source: Homeland Security has fired an ICE officer who fatally shot a man in Maine"
-            }
-          ]
-        },
-        {
-          "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid",
-          "link": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
-          "summary": "Earlier this month, the Trump administration halted all federal disaster aid to Minnesota, freezing $125 million in approved funding. It came after the White House budget director alleged \"fraud runs rampant and citizens are unsafe.\" To discuss the impact and what comes next, Amna Nawaz spoke with Jake Johnson, the Democratic representative-elect from Minnesota's 1st congressional district.",
-          "published": "2026-12-23T23:35:19.000Z",
-          "section": "us",
-          "score": 4.49,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.09,
-            "promoted": [
-              "fraud"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/rep-elect-calls-on-trump-to-unfreeze-minnesota-disaster-aid",
-              "title": "Rep.-elect calls on Trump to unfreeze Minnesota disaster aid"
-            }
-          ]
-        },
-        {
-          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-          "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-          "published": "2026-12-24T11:30:18.000Z",
-          "section": "us",
-          "score": 4.27,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.97,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-              "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia"
-            }
-          ]
-        },
-        {
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-          "published": "2026-12-24T11:13:06.000Z",
-          "section": "us",
-          "score": 4.24,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.94,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-              "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan"
-            }
-          ]
-        },
-        {
-          "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
-          "published": "2026-12-24T10:01:00.000Z",
-          "section": "us",
-          "score": 4.13,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.83,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-              "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers"
-            }
-          ]
-        },
-        {
-          "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-          "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-          "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit <em>Jersey Boys</em>. <em>Originally broadcast in 2007.</em>",
-          "published": "2026-12-24T10:00:00.000Z",
-          "section": "us",
-          "score": 4.13,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.83,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-              "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons"
+              "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover"
             }
           ]
         }
@@ -998,82 +852,183 @@
       "dropped": 24
     },
     {
-      "id": "carbon",
-      "name": "Climate and carbon",
-      "total": 11,
+      "id": "us",
+      "name": "United States",
+      "total": 27,
       "items": [
         {
-          "title": "U.S. Congress Advances $100 Million Carbon Mineralization Initiative In Bipartisan Infrastructure Deal",
-          "link": "https://carbonherald.com/u-s-congress-advances-100-million-carbon-mineralization-initiative-in-bipartisan-infrastructure-deal/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-congress-advances-100-million-carbon-mineralization-initiative-in-bipartisan-infrastructure-deal",
-          "summary": "The United States has taken a significant legislative step towards expanding carbon removal and mineralization, with Congress approving… The post U.S. Congress Advances $100 Million Carbon Mineralization Initiative In Bipartisan Infrastructure Deal appeared first on Carbon Herald .",
-          "published": "2026-12-23T14:04:55.000Z",
-          "section": "carbon",
-          "score": 4.98,
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+          "published": "2026-12-25T10:56:42.000Z",
+          "section": "us",
+          "score": 4.22,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 0.68,
+            "recency": 1.92,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+            }
+          ]
+        },
+        {
+          "title": "Spotted lanternfly honey stirs up strong reactions",
+          "link": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions",
+          "summary": "Many people on the East Coast might have noticed the colorful spotted lanternflies invading trees and buildings. One sweet side effect of this otherwise unpleasant takeover is the creation of spotted lanternfly honey. Digital producer Tim McPhillips explores this new delicacy and the stark reactions it elicits.",
+          "published": "2026-12-24T23:30:03.000Z",
+          "section": "us",
+          "score": 4.19,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.09,
             "promoted": [
-              "carbon removal"
+              "takeover"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "Carbon Herald",
-              "link": "https://carbonherald.com/u-s-congress-advances-100-million-carbon-mineralization-initiative-in-bipartisan-infrastructure-deal/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-congress-advances-100-million-carbon-mineralization-initiative-in-bipartisan-infrastructure-deal",
-              "title": "U.S. Congress Advances $100 Million Carbon Mineralization Initiative In Bipartisan Infrastructure Deal"
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions",
+              "title": "Spotted lanternfly honey stirs up strong reactions"
             }
           ]
         },
         {
-          "title": "Inaugural LatAm CDR Summit Set For São Paulo In February 2027",
-          "link": "https://carbonherald.com/inaugural-latam-cdr-summit-set-for-sao-paulo-in-february-2027/?utm_source=rss&utm_medium=rss&utm_campaign=inaugural-latam-cdr-summit-set-for-sao-paulo-in-february-2027",
-          "summary": "The first LatAm CDR Summit is scheduled to convene in São Paulo, Brazil, on February 17-18, 2027, bringing… The post Inaugural LatAm CDR Summit Set For São Paulo In February 2027 appeared first on Carbon Herald .",
-          "published": "2026-12-23T08:26:28.000Z",
-          "section": "carbon",
-          "score": 4.81,
+          "title": "How 'love thy neighbor' became a political rallying cry",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+          "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
+          "published": "2026-12-25T10:00:00.000Z",
+          "section": "us",
+          "score": 4.14,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 0.51,
-            "promoted": [
-              "cdr"
-            ],
+            "recency": 1.84,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "Carbon Herald",
-              "link": "https://carbonherald.com/inaugural-latam-cdr-summit-set-for-sao-paulo-in-february-2027/?utm_source=rss&utm_medium=rss&utm_campaign=inaugural-latam-cdr-summit-set-for-sao-paulo-in-february-2027",
-              "title": "Inaugural LatAm CDR Summit Set For São Paulo In February 2027"
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+              "title": "How 'love thy neighbor' became a political rallying cry"
             }
           ]
         },
         {
-          "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
-          "link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-          "summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center. JALAPA, Guatemala—Néstor Rodriguez has big plans for managing the steady stream of plastic trash that inundates the long-neglected municipal dump he oversees on the […]",
-          "published": "2026-12-23T09:55:00.000Z",
+          "title": "Morning news brief",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+          "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+          "published": "2026-12-25T09:47:36.000Z",
+          "section": "us",
+          "score": 4.12,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.82,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+              "title": "Morning news brief"
+            }
+          ]
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+          "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+          "summary": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+          "published": "2026-12-24T16:45:08.000Z",
+          "section": "us",
+          "score": 3.9,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 0.9,
+            "recency": 0.78,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+              "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire"
+            },
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+              "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire"
+            }
+          ]
+        },
+        {
+          "title": "California encourages Colorado River states to follow its lead",
+          "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+          "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?<br><br>",
+          "published": "2026-12-25T05:01:00.000Z",
+          "section": "us",
+          "score": 3.73,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.43,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+              "title": "California encourages Colorado River states to follow its lead"
+            }
+          ]
+        }
+      ],
+      "dropped": 21
+    },
+    {
+      "id": "carbon",
+      "name": "Climate and carbon",
+      "total": 3,
+      "items": [
+        {
+          "title": "Rare Earths Versus Reindeer",
+          "link": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+          "summary": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful males with stately antlers walked in front of a few dozen members of the Gabna and Laevas Sámi communities until someone threw a lasso and hauled one in, holding it firmly […]",
+          "published": "2026-12-25T10:00:00.000Z",
           "section": "carbon",
-          "score": 4.15,
+          "score": 4.04,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 0.55,
-            "promoted": [
-              "urc"
-            ],
+            "recency": 1.84,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
-              "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste"
+              "link": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
+              "title": "Rare Earths Versus Reindeer"
             }
           ]
         },
@@ -1083,12 +1038,12 @@
           "summary": "Five days after Hurricane Lala unleashed torrential rains and fierce winds across Hawai‘i in August, triggering catastrophic flooding and mass power outages across the state, Julia Rose snorkeled offshore Hawai‘i Island to assess a more hidden trail of destruction. Underwater, she was overwhelmed by what she saw. Coral colonies 10 feet wide were flipped upside […]",
           "published": "2026-12-24T10:00:00.000Z",
           "section": "carbon",
-          "score": 4.03,
+          "score": 2.76,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 1.83,
+            "recency": 0.56,
             "promoted": [],
             "demoted": []
           },
@@ -1106,12 +1061,12 @@
           "summary": "A protracted legal dispute over who can receive funding from a historic agreement between the state of North Carolina and Smithfield Foods has tentatively been resolved, releasing more than $11 million in grant money for environmental projects. Originally negotiated in 2000, the Smithfield Agreement is a binding pact between the state and the industrial hog […]",
           "published": "2026-12-24T09:55:00.000Z",
           "section": "carbon",
-          "score": 4.02,
+          "score": 2.76,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 1.82,
+            "recency": 0.56,
             "promoted": [],
             "demoted": []
           },
@@ -1122,282 +1077,209 @@
               "title": "In North Carolina, Millions in Future Environmental Grants Could Be Redirected to Public Schools"
             }
           ]
-        },
-        {
-          "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
-          "link": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-          "summary": "This story is a partnership between Inside Climate News and the Billings Gazette. A mining firm’s private foundation in Montana pushed tirelessly this year to generate local support for the Crow Revenue Act, a federal land-swap bill designed to benefit the company. Board members of the Signal Peak Community Foundation, the philanthropic arm of Bull […]",
-          "published": "2026-12-23T19:00:00.000Z",
-          "section": "carbon",
-          "score": 3.07,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.87,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
-              "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support."
-            }
-          ]
-        },
-        {
-          "title": "UK And Netherlands Sign Deal To Advance Cross-Border CO2 Storage",
-          "link": "https://carbonherald.com/uk-and-netherlands-sign-deal-to-advance-cross-border-co2-storage/?utm_source=rss&utm_medium=rss&utm_campaign=uk-and-netherlands-sign-deal-to-advance-cross-border-co2-storage",
-          "summary": "The United Kingdom and the Netherlands have signed an agreement intended to establish the framework for transporting captured… The post UK And Netherlands Sign Deal To Advance Cross-Border CO2 Storage appeared first on Carbon Herald .",
-          "published": "2026-12-23T13:01:54.000Z",
-          "section": "carbon",
-          "score": 2.95,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 0.65,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Carbon Herald",
-              "link": "https://carbonherald.com/uk-and-netherlands-sign-deal-to-advance-cross-border-co2-storage/?utm_source=rss&utm_medium=rss&utm_campaign=uk-and-netherlands-sign-deal-to-advance-cross-border-co2-storage",
-              "title": "UK And Netherlands Sign Deal To Advance Cross-Border CO2 Storage"
-            }
-          ]
-        },
-        {
-          "title": "Sweden Gives Malmö CO2 Hub Strategic Status In Major Carbon Capture Infrastructure Milestone",
-          "link": "https://carbonherald.com/sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone/?utm_source=rss&utm_medium=rss&utm_campaign=sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone",
-          "summary": "Sweden has strengthened its CO2 Transport ambitions after recognising the Malmö CO2 Hub as a Strategic Net-Zero Project,… The post Sweden Gives Malmö CO2 Hub Strategic Status In Major Carbon Capture Infrastructure Milestone appeared first on Carbon Herald .",
-          "published": "2026-12-23T11:44:56.000Z",
-          "section": "carbon",
-          "score": 2.91,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 0.61,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Carbon Herald",
-              "link": "https://carbonherald.com/sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone/?utm_source=rss&utm_medium=rss&utm_campaign=sweden-gives-malmo-co2-hub-strategic-status-in-major-carbon-capture-infrastructure-milestone",
-              "title": "Sweden Gives Malmö CO2 Hub Strategic Status In Major Carbon Capture Infrastructure Milestone"
-            }
-          ]
         }
       ],
-      "dropped": 3
+      "dropped": 0
     },
     {
       "id": "rugby",
       "name": "Rugby",
-      "total": 26,
+      "total": 15,
       "items": [
         {
-          "title": "The Ireland Rugby Social Podcast",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pvsmsl?at_medium=RSS&at_campaign=rss",
-          "summary": "The twists, turns and ‘luck’ that have taken him to the top of the game.",
-          "published": "2026-12-23T11:11:00.000Z",
+          "title": "Saracens sign England and Lions prop Sinckler",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
+          "summary": "England and British and Irish Lions prop Kyle Sinckler will be eligible for a third World Cup after signing a one-year deal with Saracens.",
+          "published": "2026-12-24T13:17:18.000Z",
           "section": "rugby",
-          "score": 5.59,
+          "score": 5.66,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 0.59,
+            "recency": 0.66,
             "promoted": [
-              "ireland",
-              "ireland rugby"
+              "irish",
+              "british and irish lions"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sounds/play/p0pvsmsl?at_medium=RSS&at_campaign=rss",
-              "title": "The Ireland Rugby Social Podcast"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
+              "title": "Saracens sign England and Lions prop Sinckler"
             }
           ]
         },
         {
-          "title": "Bristol scrum-half Marmion signs new deal",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6eqqxy4wg84o?at_medium=RSS&at_campaign=rss",
-          "summary": "Bristol Bears scrum-half Kieran Marmion signs a new undisclosed deal to extend his stay at Ashton Gate.",
-          "published": "2026-12-24T11:31:13.000Z",
+          "title": "PREM stars: The biggest signings in the history of English club rugby",
+          "link": "https://www.rugbypass.com/news/prem-stars-the-biggest-signings-in-the-history-of-english-club-rugby/",
+          "summary": "Bristol Bears’ signing of Beauden Barrett has been rightly touted as one of the biggest by an English club. RugbyPass looks at some of the others since the game went professional that have also grabbed the headlines.",
+          "published": "2026-12-25T09:38:54.000Z",
           "section": "rugby",
-          "score": 4.37,
+          "score": 4.1,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.8,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/prem-stars-the-biggest-signings-in-the-history-of-english-club-rugby/",
+              "title": "PREM stars: The biggest signings in the history of English club rugby"
+            }
+          ]
+        },
+        {
+          "title": "Ospreys and Scarlets aim to prove who is best in west",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
+          "summary": "There will be small piece of history made at St Helen's on 26 December when Ospreys host Scarlets in the first Boxing Day derby at their new Swansea home.",
+          "published": "2026-12-24T17:22:42.000Z",
+          "section": "rugby",
+          "score": 3.21,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.97,
+            "recency": 0.81,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6eqqxy4wg84o?at_medium=RSS&at_campaign=rss",
-              "title": "Bristol scrum-half Marmion signs new deal"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6lyylrz8112o?at_medium=RSS&at_campaign=rss",
+              "title": "Ospreys and Scarlets aim to prove who is best in west"
             }
           ]
         },
         {
-          "title": "'In the dark ages' - or is rugby finally letting stars shine?",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-          "summary": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
-          "published": "2026-12-24T11:18:37.000Z",
+          "title": "Dragons aim to finally end 12-year Cardiff hoodoo",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Dragons look to end a 12-year run of 23 consecutive league defeats by Cardiff when the two rivals meet at Rodney Parade on 26 December.",
+          "published": "2026-12-24T17:22:30.000Z",
           "section": "rugby",
-          "score": 4.35,
+          "score": 3.21,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.95,
+            "recency": 0.81,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-              "title": "'In the dark ages' - or is rugby finally letting stars shine?"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
+              "title": "Dragons aim to finally end 12-year Cardiff hoodoo"
             }
           ]
         },
         {
-          "title": "'It could have been Wales' - Beirne on unlikely rise",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss",
-          "summary": "Tadhg Beirne may now be one of the most influential forwards in Irish rugby, but his journey to the top has been far from straightforward.",
-          "published": "2026-12-23T11:49:23.000Z",
+          "title": "Is All Black great Barrett the biggest signing in Prem history?",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+          "summary": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
+          "published": "2026-12-24T15:50:15.000Z",
           "section": "rugby",
-          "score": 4.21,
+          "score": 3.15,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 0.61,
-            "promoted": [
-              "irish"
-            ],
+            "recency": 0.75,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss",
-              "title": "'It could have been Wales' - Beirne on unlikely rise"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
+              "title": "Is All Black great Barrett the biggest signing in Prem history?"
             }
           ]
         },
         {
-          "title": "'It's no different': How George Ford plans to spend his Christmas morning",
-          "link": "https://www.rugbypass.com/news/how-george-ford-plans-to-spend-christmas-morning/",
-          "summary": "Sale Sharks and England fly-half George Ford says he will spend Christmas morning going through his pre-match routine, including a kicking session, ahead of Gloucester’s Boxing Day visit to the North West.",
-          "published": "2026-12-24T10:41:11.000Z",
+          "title": "Stafford McDowall staying focused against improved Edinburgh",
+          "link": "https://www.rugbypass.com/news/stafford-mcdowall-staying-focused-against-improved-edinburgh/",
+          "summary": "Glasgow centre Stafford McDowall has been impressed with Edinburgh this season but will not be distracted by the league table ahead of Sunday’s derby.",
+          "published": "2026-12-24T17:59:52.000Z",
           "section": "rugby",
-          "score": 4.19,
+          "score": 3.13,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.89,
+            "recency": 0.83,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/how-george-ford-plans-to-spend-christmas-morning/",
-              "title": "'It's no different': How George Ford plans to spend his Christmas morning"
+              "link": "https://www.rugbypass.com/news/stafford-mcdowall-staying-focused-against-improved-edinburgh/",
+              "title": "Stafford McDowall staying focused against improved Edinburgh"
             }
           ]
         },
         {
-          "title": "Sione Tuipulotu and Jamie Ritchie in Glasgow team to face Edinburgh",
-          "link": "https://www.rugbypass.com/news/sione-tuipulotu-and-jamie-ritchie-in-glasgow-team-to-face-edinburgh/",
-          "summary": "Sione Tuipulotu and Jamie Ritchie have both been named in the Glasgow team to take on Edinburgh at Murrayfield on Sunday following fitness battles.",
-          "published": "2026-12-24T10:40:21.000Z",
+          "title": "Curry makes 200th Sale appearance - Prem team news",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
+          "summary": "Sale Sharks flanker Ben Curry is set for his 200th appearance for the club against Gloucester, among this weekend's Prem team news.",
+          "published": "2026-12-24T13:32:35.000Z",
           "section": "rugby",
-          "score": 4.19,
+          "score": 3.07,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.89,
+            "source": 1,
+            "recency": 0.67,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/sione-tuipulotu-and-jamie-ritchie-in-glasgow-team-to-face-edinburgh/",
-              "title": "Sione Tuipulotu and Jamie Ritchie in Glasgow team to face Edinburgh"
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c63eglg3j5x1o?at_medium=RSS&at_campaign=rss",
+              "title": "Curry makes 200th Sale appearance - Prem team news"
             }
           ]
         },
         {
-          "title": "Broadcaster confirmed for historic first British & Irish Lions Women’s Tour",
-          "link": "https://www.rugbypass.com/news/broadcaster-confirmed-for-historic-first-british-irish-lions-womens-tour/",
-          "summary": "Sky Sports have been confirmed as the broadcaster of the first-ever British & Irish Lions Women tour in September 2027 and the Men's tour in 2029.",
-          "published": "2026-12-23T09:43:36.000Z",
+          "title": "Wales flanker Botham signs new Cardiff contract",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
+          "summary": "James Botham joins fellow Wales internationals Ben Thomas and Taine Basham in committing his longer-term future to Cardiff.",
+          "published": "2026-12-24T12:30:11.000Z",
           "section": "rugby",
-          "score": 4.05,
+          "score": 3.03,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 0.55,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/broadcaster-confirmed-for-historic-first-british-irish-lions-womens-tour/",
-              "title": "Broadcaster confirmed for historic first British & Irish Lions Women’s Tour"
-            }
-          ]
-        },
-        {
-          "title": "Chiefs already facing familiar question ahead of 2027 Super season",
-          "link": "https://www.rugbypass.com/news/chiefs-already-facing-familiar-question-ahead-of-2027-super-season/",
-          "summary": "A familiar talking point is already taking hold ahead of the new Super Rugby Pacific season as the Chiefs face mounting pressure after four consecutive finals defeats.",
-          "published": "2026-12-24T04:46:26.000Z",
-          "section": "rugby",
-          "score": 3.71,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.41,
+            "source": 1,
+            "recency": 0.63,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/chiefs-already-facing-familiar-question-ahead-of-2027-super-season/",
-              "title": "Chiefs already facing familiar question ahead of 2027 Super season"
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
+              "title": "Wales flanker Botham signs new Cardiff contract"
             }
           ]
         }
       ],
-      "dropped": 18
+      "dropped": 7
     },
     {
       "id": "sport",
       "name": "Other sport",
-      "total": 20,
+      "total": 11,
       "items": [
         {
           "title": "Dan Morrissey: After 'extra special' Munster title, Limerick head into 2027 hungrier than ever",
@@ -1405,12 +1287,12 @@
           "summary": "If Limerick could capture their seventh All-Ireland in the space of a decade, it would match the seven the Treaty County had won from the GAA’s foundation until 2018.",
           "published": "2026-12-24T06:15:38.000Z",
           "section": "sport",
-          "score": 6.92,
+          "score": 5.86,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.52,
+            "recency": 0.46,
             "promoted": [
               "ireland",
               "munster"
@@ -1426,126 +1308,94 @@
           ]
         },
         {
-          "title": "Repeat of this year's final to get 2027 Munster hurling championship underway",
-          "link": "https://www.the42.ie/munster-hurling-and-football-championship-2027-7268228-Dec2026/",
-          "summary": "Defending champions Limerick to host Cork while in football things begin at quarter-final stage on Sunday 11 April.",
-          "published": "2026-12-23T14:31:46.000Z",
+          "title": "Stroud throws for two touchdowns as Texans grind out win over Eagles",
+          "link": "https://www.the42.ie/texans-eagles-match-report-7268982-Dec2026/",
+          "summary": "Both teams have already been eliminated from NFL playoff contention.",
+          "published": "2026-12-25T10:27:17.000Z",
           "section": "sport",
-          "score": 6.1,
+          "score": 4.68,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 0.7,
-            "promoted": [
-              "cork",
-              "munster"
-            ],
+            "recency": 1.88,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/munster-hurling-and-football-championship-2027-7268228-Dec2026/",
-              "title": "Repeat of this year's final to get 2027 Munster hurling championship underway"
+              "link": "https://www.the42.ie/texans-eagles-match-report-7268982-Dec2026/",
+              "title": "Stroud throws for two touchdowns as Texans grind out win over Eagles"
             }
           ]
         },
         {
-          "title": "Ireland's Keane Barry falls short after brave effort against Michael van Gerwen at Ally Pally",
-          "link": "https://www.the42.ie/keane-barry-michael-van-gerwen-7268617-Dec2026/",
-          "summary": "Barry outplayed Van Gerwen in the final two sets but a slow start proved costly.",
-          "published": "2026-12-23T22:13:59.000Z",
+          "title": "11 of our favourite sports photos of the year",
+          "link": "https://www.the42.ie/sports-photos-of-the-year-7262378-Dec2026/",
+          "summary": "Relive 2026 through the lenses of Inpho’s photographers.",
+          "published": "2026-12-25T08:00:38.000Z",
           "section": "sport",
-          "score": 5.02,
+          "score": 4.46,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.02,
-            "promoted": [
-              "ireland"
-            ],
+            "recency": 1.66,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/keane-barry-michael-van-gerwen-7268617-Dec2026/",
-              "title": "Ireland's Keane Barry falls short after brave effort against Michael van Gerwen at Ally Pally"
+              "link": "https://www.the42.ie/sports-photos-of-the-year-7262378-Dec2026/",
+              "title": "11 of our favourite sports photos of the year"
             }
           ]
         },
         {
-          "title": "'Should be talked about more' - Hayes calls on GAA to consider paying inter-county players",
-          "link": "https://www.the42.ie/brian-hayes-gaa-paying-inter-county-players-7268559-Dec2026/",
-          "summary": "The Cork hurling star discussed the idea of the GAA moving towards professionalism on The GAA Social podcast.",
-          "published": "2026-12-23T20:39:27.000Z",
+          "title": "A jockey's Christmas: 'To a normal person in a stable job, they think it sounds crazy'",
+          "link": "https://www.the42.ie/paddy-ohanlon-jockey-john-shinnick-7268933-Dec2026/",
+          "summary": "For some jockeys, Christmas dinner is the first hurdle. For others, injuries can curb the turkey leftovers. Either way, Paddy O’Hanlon and John Shinnick would rather be inside the rails than watching on.",
+          "published": "2026-12-25T07:00:06.000Z",
           "section": "sport",
-          "score": 4.94,
+          "score": 4.38,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 0.94,
-            "promoted": [
-              "cork"
-            ],
+            "recency": 1.58,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/brian-hayes-gaa-paying-inter-county-players-7268559-Dec2026/",
-              "title": "'Should be talked about more' - Hayes calls on GAA to consider paying inter-county players"
+              "link": "https://www.the42.ie/paddy-ohanlon-jockey-john-shinnick-7268933-Dec2026/",
+              "title": "A jockey's Christmas: 'To a normal person in a stable job, they think it sounds crazy'"
             }
           ]
         }
       ],
-      "dropped": 16
+      "dropped": 7
     },
     {
       "id": "culture",
       "name": "Film and books",
-      "total": 20,
+      "total": 2,
       "items": [
         {
-          "title": "‘Chronovisor’ Comes Home for Christmas: One of the Year’s Best Movies Is Releasing on VOD for One Week Only",
-          "link": "https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/",
-          "summary": "Grasshopper is giving the gift of archival conspiracy investigations with a limited digital release of the film, beginning on Christmas Day.",
-          "published": "2026-12-23T15:00:00.000Z",
+          "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie",
+          "link": "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/",
+          "summary": "Eggers tells IndieWire that he indeed \"went through something\" trying to conjure up the darkest film of his career, starring Aaron Taylor-Johnson. \"But it wasn’t like I was consciously working through something.\"",
+          "published": "2026-12-24T14:00:00.000Z",
           "section": "culture",
-          "score": 4.01,
+          "score": 3.58,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 0.71,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/general-news/chronovisor-vod-streaming-release-date-1235238763/",
-              "title": "‘Chronovisor’ Comes Home for Christmas: One of the Year’s Best Movies Is Releasing on VOD for One Week Only"
-            }
-          ]
-        },
-        {
-          "title": "‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet",
-          "link": "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/",
-          "summary": "Armed with her first Emmy (for smash hit \"Widow's Bay\"), a sunny attitude, and a heartbreaking role in Mike Leigh's latest, the British breakout years in the making tells IndieWire how her latest film came together and what she's learned from a crazy year.",
-          "published": "2026-12-23T20:30:00.000Z",
-          "section": "culture",
-          "score": 3.84,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.94,
+            "recency": 0.68,
             "promoted": [
               "rome"
             ],
@@ -1554,123 +1404,77 @@
           "sources": [
             {
               "name": "IndieWire",
-              "link": "https://www.indiewire.com/awards/consider-this/tender-loving-care-kate-oflynn-best-year-ever-1235234245/",
-              "title": "‘Tender Loving Care’ Star Kate O’Flynn Is Having the Best Year Ever, but She Hasn’t Kicked Her Imposter Syndrome Just Yet"
+              "link": "https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/",
+              "title": "Robert Eggers on ‘Werwulf,’ ‘Romeo and Juliet,’ and Why Focus Was ‘Very Courageous to Greenlight’ His Brutal New Movie"
             }
           ]
         },
         {
-          "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for",
-          "link": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
-          "summary": "We already have a great coming-of-age magic story at home. No need to line JK Rowlings' pockets.",
-          "published": "2026-12-23T21:30:00.000Z",
+          "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’",
+          "link": "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/",
+          "summary": "“We kept saying the novel is much harder to follow,\" joked filmmakers Arie and Chuko Esiri, who spoke to IndieWire about adapting Virginia Woolf's literary classic through the lens of modern day Lagos.",
+          "published": "2026-12-24T21:30:00.000Z",
           "section": "culture",
-          "score": 3.18,
+          "score": 3.19,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 0.98,
+            "recency": 0.99,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/commentary/percy-jackson-olympians-harry-potter-alternative-1235235655/",
-              "title": "Not Sold on HBO’s ‘Harry Potter’ Reboot? ‘Percy Jackson and the Olympians’ Is the Wizarding Alternative You’re Looking for"
-            }
-          ]
-        },
-        {
-          "title": "The Great Craft of 2026, Part Two",
-          "link": "https://www.rogerebert.com/features/the-great-craft-of-2026-part-two",
-          "summary": "Some of our favorite art of 2026.",
-          "published": "2026-12-23T14:00:00.000Z",
-          "section": "culture",
-          "score": 3.18,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 0.68,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RogerEbert.com",
-              "link": "https://www.rogerebert.com/features/the-great-craft-of-2026-part-two",
-              "title": "The Great Craft of 2026, Part Two"
-            }
-          ]
-        },
-        {
-          "title": "Each Character is a New Universe: Luca Guadagnino and Yura Borisov on “Artificial”",
-          "link": "https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview",
-          "summary": "The \"Artificial\" director and one of its stars talk about AI, death, food, and Pinocchio.",
-          "published": "2026-12-23T14:00:00.000Z",
-          "section": "culture",
-          "score": 3.18,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 0.68,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RogerEbert.com",
-              "link": "https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview",
-              "title": "Each Character is a New Universe: Luca Guadagnino and Yura Borisov on “Artificial”"
-            }
-          ]
-        },
-        {
-          "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
-          "link": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
-          "summary": "The story draws on theater traditions from Greek tragedy to commedia dell'arte and is set in a pressure cooker of a New York estate.",
-          "published": "2026-12-23T20:14:00.000Z",
-          "section": "culture",
-          "score": 3.12,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.92,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
-              "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production"
+              "link": "https://www.indiewire.com/awards/consider-this/clarissa-interview-arie-chuko-esiri-nigeria-mrs-dalloway-1235239402/",
+              "title": "‘Clarissa’ Directors Arie and Chuko Esiri Discuss Marrying Modern Day Nigeria With ‘Mrs. Dalloway’"
             }
           ]
         }
       ],
-      "dropped": 14
+      "dropped": 0
     },
     {
       "id": "longform",
       "name": "The long-form shelf",
-      "total": 52,
+      "total": 38,
       "items": [
+        {
+          "title": "Ross Douthat: Have Yourself a Very Human Christmas",
+          "link": "https://www.thefp.com/p/ross-douthat-have-yourself-a-very",
+          "summary": "In an age of transcendence, writes Ross Douthat, Christmas reminds us that sometimes the divine comes looking for you.",
+          "published": "2026-12-25T10:01:53.000Z",
+          "section": "longform",
+          "score": 4.24,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.84,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "The Free Press",
+              "link": "https://www.thefp.com/p/ross-douthat-have-yourself-a-very",
+              "title": "Ross Douthat: Have Yourself a Very Human Christmas"
+            }
+          ]
+        },
         {
           "title": "I Pray to a God I Do Not Know",
           "link": "https://www.thefp.com/p/i-pray-to-a-god-i-do-not-know-judaism-faith-religion",
           "summary": "Religion is a sense of the strangeness of being. And it is also the inexplicable next step: the insistence that one can have a relationship with the unknowable source of being, writes Haviv Rettig Gur.",
           "published": "2026-12-24T02:21:39.000Z",
           "section": "longform",
-          "score": 5.05,
+          "score": 4.18,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.25,
+            "recency": 0.38,
             "promoted": [
               "urc"
             ],
@@ -1685,55 +1489,30 @@
           ]
         },
         {
-          "title": "I Went to Ireland in Search of My Roots—and Kept Thinking About Home",
-          "link": "https://longreads.com/2026/12/23/ireland-canada-ancestry/",
-          "summary": "\"Why are we so obsessed with our ancestry?\"",
-          "published": "2026-12-23T12:00:00.000Z",
+          "title": "Bad Santa",
+          "link": "https://longreads.com/2026/12/24/santa-claus-stockbroker-kidnapping-pittsburgh/",
+          "summary": "\"In 1983, a stockbroker let Santa Claus drive him home from the company holiday party. Big mistake.\"",
+          "published": "2026-12-24T18:19:36.000Z",
           "section": "longform",
-          "score": 4.51,
+          "score": 3.54,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.3,
-            "recency": 0.61,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Longreads",
-              "link": "https://longreads.com/2026/12/23/ireland-canada-ancestry/",
-              "title": "I Went to Ireland in Search of My Roots—and Kept Thinking About Home"
-            }
-          ]
-        },
-        {
-          "title": "The Most Read ProPublica Stories of 2026",
-          "link": "https://www.propublica.org/article/propublica-most-read-stories-2026",
-          "summary": "The post The Most Read ProPublica Stories of 2026 appeared first on ProPublica .",
-          "published": "2026-12-24T10:00:00.000Z",
-          "section": "longform",
-          "score": 4.43,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.2,
-            "recency": 1.83,
+            "recency": 0.84,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "ProPublica",
-              "link": "https://www.propublica.org/article/propublica-most-read-stories-2026",
-              "title": "The Most Read ProPublica Stories of 2026"
+              "name": "Longreads",
+              "link": "https://longreads.com/2026/12/24/santa-claus-stockbroker-kidnapping-pittsburgh/",
+              "title": "Bad Santa"
             }
           ]
         }
       ],
-      "dropped": 49
+      "dropped": 35
     }
   ]
 }

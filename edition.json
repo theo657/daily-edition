@@ -1,21 +1,26 @@
 {
   "title": "The Daily Edition",
-  "editionDate": "2026-12-28",
-  "builtAt": "2026-12-28T13:35:41.131Z",
+  "editionDate": "2026-12-29",
+  "builtAt": "2026-12-29T12:57:01.902Z",
   "timezone": "Europe/Rome",
   "longformShelfSize": 3,
   "stats": {
     "feedsConfigured": 32,
-    "feedsOk": 28,
-    "itemsFetched": 626,
-    "itemsInWindow": 277,
+    "feedsOk": 27,
+    "itemsFetched": 606,
+    "itemsInWindow": 284,
     "blocked": 0,
-    "clusters": 261,
-    "merged": 8,
-    "sameOutletDuplicates": 8,
-    "shown": 63
+    "clusters": 278,
+    "merged": 5,
+    "sameOutletDuplicates": 1,
+    "shown": 65
   },
   "failures": [
+    {
+      "name": "France 24",
+      "id": "france24",
+      "error": "HTTP 403"
+    },
     {
       "name": "Marginal Carbon",
       "id": "marginal",
@@ -41,775 +46,62 @@
     {
       "id": "world",
       "name": "Wires and world",
-      "total": 45,
+      "total": 29,
       "items": [
         {
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "published": "2026-12-28T13:10:17.000Z",
+          "title": "5 global economic risks in 2027",
+          "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-world-4025-rdf",
+          "summary": "Major cracks in energy, trade, inflation, AI and government debt were exposed in 2026. Will the new year bring the turnaround the world needs, or will something finally give?",
+          "published": "2026-12-29T11:42:00.000Z",
           "section": "world",
           "score": 5.18,
-          "outlets": 2,
+          "outlets": 1,
           "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.96,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-              "title": "Why has the US struck Cuba and what do we know so far?"
-            },
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-              "title": "🔴 Trump announces US military launched 'precision' strike against Cuba"
-            }
-          ]
-        },
-        {
-          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-          "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-          "published": "2026-12-28T10:58:53.000Z",
-          "section": "world",
-          "score": 4.98,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.76,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-              "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
-            },
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-              "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence"
-            }
-          ]
-        },
-        {
-          "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-          "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-          "summary": "Chemistry professor and political newcomer Radomir Saicic declared victory on December 27 in Serbia's presidential election, cementing the student-led movement's historic October triumph over the long-ruling nationalists.",
-          "published": "2026-12-28T09:47:14.000Z",
-          "section": "world",
-          "score": 4.78,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
+            "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.66,
-            "promoted": [],
+            "recency": 1.88,
+            "promoted": [
+              "inflation"
+            ],
             "demoted": []
           },
           "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
-              "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote"
-            },
             {
               "name": "DW",
-              "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
-              "title": "Serbia's student movement declares victory in presidential election"
+              "link": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-world-4025-rdf",
+              "title": "5 global economic risks in 2027"
             }
           ]
         },
         {
-          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-          "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-          "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-          "published": "2026-12-28T12:07:00.000Z",
+          "title": "Hasina's failed return poses a dilemma for India",
+          "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+          "summary": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
+          "published": "2026-12-29T12:24:00.000Z",
           "section": "world",
-          "score": 4.26,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.86,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-              "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions"
-            }
-          ]
-        },
-        {
-          "title": "US strikes on Cuba: The situation on the ground",
-          "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-          "summary": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
-          "published": "2026-12-28T12:05:32.000Z",
-          "section": "world",
-          "score": 4.16,
+          "score": 4.25,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.86,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-              "title": "US strikes on Cuba: The situation on the ground"
-            }
-          ]
-        },
-        {
-          "title": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
-          "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-          "summary": "",
-          "published": "2026-12-28T11:21:20.000Z",
-          "section": "world",
-          "score": 4.09,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.79,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-              "title": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation"
-            }
-          ]
-        },
-        {
-          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-          "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-          "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-          "published": "2026-12-28T09:35:35.000Z",
-          "section": "world",
-          "score": 4.04,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.64,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-              "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'"
-            }
-          ]
-        },
-        {
-          "title": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes",
-          "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-          "summary": "",
-          "published": "2026-12-28T10:35:17.000Z",
-          "section": "world",
-          "score": 4.02,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.72,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-              "title": "🔴 Live: Cuba poses 'no threat' to US, island's foreign ministry says after strikes"
-            }
-          ]
-        },
-        {
-          "title": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-          "link": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-          "summary": "From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.",
-          "published": "2026-12-28T10:17:17.000Z",
-          "section": "world",
-          "score": 4,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.7,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-              "title": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history"
-            }
-          ]
-        },
-        {
-          "title": "Are Kurdish gains unraveling across the Middle East?",
-          "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
-          "summary": "It's been a year of political setbacks for the Kurds in Turkey, Syria and Iraq. Across the region, Kurdish influence and autonomy are facing fresh challenges.",
-          "published": "2026-12-28T10:14:00.000Z",
-          "section": "world",
-          "score": 3.99,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.69,
+            "recency": 1.95,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "DW",
-              "link": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-world-4025-rdf",
-              "title": "Are Kurdish gains unraveling across the Middle East?"
+              "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf",
+              "title": "Hasina's failed return poses a dilemma for India"
             }
           ]
         },
         {
-          "title": "Mada Masr case puts press freedom on trial in Egypt",
-          "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
-          "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
-          "published": "2026-12-28T10:07:00.000Z",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "published": "2026-12-29T11:22:35.000Z",
           "section": "world",
-          "score": 3.98,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.68,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
-              "title": "Mada Masr case puts press freedom on trial in Egypt"
-            }
-          ]
-        },
-        {
-          "title": "Bazar no more: Historic Paris department store BHV shuts for good",
-          "link": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-          "summary": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.",
-          "published": "2026-12-28T09:54:09.000Z",
-          "section": "world",
-          "score": 3.97,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
-              "title": "Bazar no more: Historic Paris department store BHV shuts for good"
-            }
-          ]
-        },
-        {
-          "title": "In 2026, covering the forces driving world news",
-          "link": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss",
-          "summary": "Monitor datelines span the globe, and they have one thing in common: They do more than just cover the news. Our international news editor shares some of her team’s best work of 2026.",
-          "published": "2026-12-28T11:00:10.000Z",
-          "section": "world",
-          "score": 3.96,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.76,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "CS Monitor",
-              "link": "https://www.csmonitor.com/World/2026/1228/international-news-coverage-2026-reporters?icid=rss",
-              "title": "In 2026, covering the forces driving world news"
-            }
-          ]
-        },
-        {
-          "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
-          "link": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
-          "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border crossing by Bangladeshi authorities.",
-          "published": "2026-12-28T09:49:20.000Z",
-          "section": "world",
-          "score": 3.96,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.66,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
-              "title": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?"
-            }
-          ]
-        },
-        {
-          "title": "US strikes on Cuba: Will Havana respond militarily?",
-          "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
-          "summary": "President Donald Trump said on December 28 that the US had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, after long threatening its communist leadership. We discuss this with our guest, Alexandre Vautravers, editor-in-chief of Revue militaire suisse (RMS).",
-          "published": "2026-12-28T09:44:02.000Z",
-          "section": "world",
-          "score": 3.95,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.65,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
-              "title": "US strikes on Cuba: Will Havana respond militarily?"
-            }
-          ]
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "published": "2026-12-28T08:29:23.000Z",
-          "section": "world",
-          "score": 3.95,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.55,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-              "title": "Trump says he will not sign bill that puts tight limits on AI chip exports"
-            }
-          ]
-        }
-      ],
-      "dropped": 29
-    },
-    {
-      "id": "ireland",
-      "name": "Ireland",
-      "total": 88,
-      "items": [
-        {
-          "title": "Exploring for Irish oil and gold: Why the '99 club' sounds more fun than it is",
-          "link": "https://www.thejournal.ie/irish-oil-gold-mining-exploration-companies-7267531-Dec2026/",
-          "summary": "Dozens of firms once hunted for resources here. Now, the Irish stock market hosts just one or two focused on Ireland.",
-          "published": "2026-12-28T08:00:23.000Z",
-          "section": "ireland",
-          "score": 6.22,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.7,
-            "recency": 1.52,
-            "promoted": [
-              "ireland",
-              "urc"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/irish-oil-gold-mining-exploration-companies-7267531-Dec2026/",
-              "title": "Exploring for Irish oil and gold: Why the '99 club' sounds more fun than it is"
-            }
-          ]
-        },
-        {
-          "title": "Re-emergence of Colombia Three 'very unhelpful'",
-          "link": "https://www.rte.ie/news/2026/1228/1603394-state-papers-colombia-three/",
-          "summary": "The re-emergence of the so-called Colombia Three in Ireland in 2005 caused the Irish government huge concern over the potential damage their return could cause to the Northern Ireland peace process.",
-          "published": "2026-12-28T00:01:00.000Z",
-          "section": "ireland",
-          "score": 6.22,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.02,
-            "promoted": [
-              "ireland",
-              "colombia"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1228/1603394-state-papers-colombia-three/",
-              "title": "Re-emergence of Colombia Three 'very unhelpful'"
-            }
-          ]
-        },
-        {
-          "title": "Man dies following Antrim house fire on Christmas Eve",
-          "link": "https://www.irishtimes.com/ireland/2026/12/27/man-dies-following-antrim-house-fire-on-christmas-eve/",
-          "summary": "Nobody else was present in the home at the time of the fire",
-          "published": "2026-12-27T13:18:15.000Z",
-          "section": "ireland",
-          "score": 5.7,
-          "outlets": 3,
-          "reasons": {
-            "corroboration": 2.8,
-            "source": 1.1,
-            "recency": 0.6,
-            "promoted": [
-              "belfast"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/27/man-dies-following-antrim-house-fire-on-christmas-eve/",
-              "title": "Man dies following Antrim house fire on Christmas Eve"
-            },
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/house-fire-kills-man-30-dunmurry-7269636-Dec2026/",
-              "title": "Man (30s) dies in house fire on outskirts of Belfast"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ulster/2026/1227/1604113-house-fire-belfast/",
-              "title": "Man injured in NI house fire dies in hospital"
-            }
-          ]
-        },
-        {
-          "title": "John Bruton feared BSE crisis would permanently put consumers off beef",
-          "link": "https://www.irishtimes.com/ireland/2026/12/28/john-bruton-feared-bse-crisis-would-permanently-put-consumers-off-beef/",
-          "summary": "The meat is ‘10 times more important to us’ than other EU states, taoiseach said",
-          "published": "2026-12-28T12:00:00.000Z",
-          "section": "ireland",
-          "score": 5.55,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.85,
-            "promoted": [
-              "taoiseach"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/28/john-bruton-feared-bse-crisis-would-permanently-put-consumers-off-beef/",
-              "title": "John Bruton feared BSE crisis would permanently put consumers off beef"
-            }
-          ]
-        },
-        {
-          "title": "LIVE: Ulster v Connacht, URC",
-          "link": "https://www.the42.ie/ulster-connacht-urc-liveblog-7269621-Dec2026/",
-          "summary": "All eyes on Belfast for the first of Sunday’s interpro derbies.",
-          "published": "2026-12-27T16:45:19.000Z",
-          "section": "ireland",
-          "score": 5.41,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.7,
-            "recency": 0.71,
-            "promoted": [
-              "belfast",
-              "connacht"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.the42.ie/ulster-connacht-urc-liveblog-7269621-Dec2026/",
-              "title": "LIVE: Ulster v Connacht, URC"
-            }
-          ]
-        },
-        {
-          "title": "Man charged with murder of his stepson on Christmas Day during family gathering",
-          "link": "https://www.irishtimes.com/crime-law/courts/2026/12/28/man-charged-with-murder-of-his-stepson-on-christmas-day-in-athy-co-kildare-during-family-gathering/",
-          "summary": "Paul Byrne (53) allegedly shot and killed Michael Murphy following a family row in Athy, Co Kildare",
-          "published": "2026-12-28T12:36:05.000Z",
-          "section": "ireland",
-          "score": 5.22,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1.1,
-            "recency": 1.9,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/crime-law/courts/2026/12/28/man-charged-with-murder-of-his-stepson-on-christmas-day-in-athy-co-kildare-during-family-gathering/",
-              "title": "Man charged with murder of his stepson on Christmas Day during family gathering"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2026/1227/1604141-athy-shooting/",
-              "title": "Man, 50s, charged following fatal shooting in Athy"
-            }
-          ]
-        },
-        {
-          "title": "TG4 to invest €6.5m in new Irish-language content",
-          "link": "https://www.rte.ie/entertainment/2026/1228/1604158-tg4-to-invest-6-5m-in-new-irish-language-content/",
-          "summary": "TG4 has announced a €6.5m investment in new Irish-language content for 2027, with a particular focus on supporting independent producers and strengthening the creative sector in Gaeltacht communities.",
-          "published": "2026-12-28T09:21:21.000Z",
-          "section": "ireland",
-          "score": 5.22,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.62,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/entertainment/2026/1228/1604158-tg4-to-invest-6-5m-in-new-irish-language-content/",
-              "title": "TG4 to invest €6.5m in new Irish-language content"
-            }
-          ]
-        },
-        {
-          "title": "Convicted Russian spy who studied in Trinity College Dublin freed in prisoner swap",
-          "link": "https://www.thejournal.ie/russian-spy-trinity-college-freed-sergey-cherkasov-viktor-muller-ferreira-7270180-Dec2026/",
-          "summary": "Sergey Vladimirovich Cherkasov, who was using the alias Viktor Muller Ferreira, spent four years in Trinity College.",
-          "published": "2026-12-28T12:37:17.000Z",
-          "section": "ireland",
-          "score": 5.21,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.7,
-            "recency": 1.91,
-            "promoted": [
-              "dublin"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/russian-spy-trinity-college-freed-sergey-cherkasov-viktor-muller-ferreira-7270180-Dec2026/",
-              "title": "Convicted Russian spy who studied in Trinity College Dublin freed in prisoner swap"
-            }
-          ]
-        },
-        {
-          "title": "Dublin council to offer derelict houses in Ranelagh and Chapelizod to private buyers",
-          "link": "https://www.irishtimes.com/ireland/2026/12/28/derelict-dublin-city-council-houses-to-be-sold-to-private-buyers/",
-          "summary": "Dublin properties not viable for social housing due to extreme dilapidation – with dozens more being assessed",
-          "published": "2026-12-28T06:00:01.000Z",
-          "section": "ireland",
-          "score": 5.07,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.37,
-            "promoted": [
-              "dublin"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/28/derelict-dublin-city-council-houses-to-be-sold-to-private-buyers/",
-              "title": "Dublin council to offer derelict houses in Ranelagh and Chapelizod to private buyers"
-            }
-          ]
-        },
-        {
-          "title": "Department of Defence objected to Israeli embassy in 1993 over attacks on Irish soldiers",
-          "link": "https://www.irishtimes.com/ireland/2026/12/28/department-of-defence-objected-to-israeli-embassy-in-1993-over-attacks-on-irish-soldiers/",
-          "summary": "Irish troops and their positions came under fire on 179 occasions in 1992, official said",
-          "published": "2026-12-28T06:00:00.000Z",
-          "section": "ireland",
-          "score": 5.07,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.37,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/28/department-of-defence-objected-to-israeli-embassy-in-1993-over-attacks-on-irish-soldiers/",
-              "title": "Department of Defence objected to Israeli embassy in 1993 over attacks on Irish soldiers"
-            }
-          ]
-        }
-      ],
-      "dropped": 78
-    },
-    {
-      "id": "uk",
-      "name": "United Kingdom",
-      "total": 21,
-      "items": [
-        {
-          "title": "Man in court over murder of woman on Christmas Day",
-          "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss",
-          "summary": "Philip Quinn appears in court charged with the murder of a 41-year-old woman in Hartlepool.",
-          "published": "2026-12-28T13:25:44.000Z",
-          "section": "uk",
-          "score": 4.38,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.98,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss",
-              "title": "Man in court over murder of woman on Christmas Day"
-            }
-          ]
-        },
-        {
-          "title": "UK 'concerned' after US military strike on Cuba",
-          "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-          "summary": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
-          "published": "2026-12-28T13:24:35.000Z",
-          "section": "uk",
-          "score": 4.38,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.98,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-              "title": "UK 'concerned' after US military strike on Cuba"
-            }
-          ]
-        },
-        {
-          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-          "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-          "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
-          "published": "2026-12-27T18:22:24.000Z",
-          "section": "uk",
-          "score": 4.37,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.77,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
-              "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues"
-            }
-          ]
-        },
-        {
-          "title": "Man arrested in Christmas Day murder investigation",
-          "link": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss",
-          "summary": "Police are investigating after a man in his 40s was found dead in Newton Aycliffe on Friday.",
-          "published": "2026-12-27T17:57:39.000Z",
-          "section": "uk",
-          "score": 4.26,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.76,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss",
-              "title": "Man arrested in Christmas Day murder investigation"
-            }
-          ]
-        },
-        {
-          "title": "Man accused of teen's murder appears in court",
-          "link": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
-          "summary": "Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.",
-          "published": "2026-12-28T12:02:11.000Z",
-          "section": "uk",
           "score": 4.25,
           "outlets": 1,
           "reasons": {
@@ -821,75 +113,41 @@
           },
           "sources": [
             {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
-              "title": "Man accused of teen's murder appears in court"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+              "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
             }
           ]
         },
         {
-          "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
-          "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
-          "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
-          "published": "2026-12-28T10:02:37.000Z",
-          "section": "uk",
-          "score": 4.08,
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+          "published": "2026-12-29T11:19:52.000Z",
+          "section": "world",
+          "score": 4.25,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.68,
+            "recency": 1.85,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
-              "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year"
-            }
-          ]
-        }
-      ],
-      "dropped": 15
-    },
-    {
-      "id": "us",
-      "name": "United States",
-      "total": 21,
-      "items": [
-        {
-          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-          "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
-          "published": "2026-12-28T06:31:56.000Z",
-          "section": "us",
-          "score": 6.21,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.41,
-            "promoted": [
-              "urc",
-              "fraud"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-              "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+              "title": "Pope welcomes Chow Chow puppy Max to Vatican"
             }
           ]
         },
         {
-          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-          "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-          "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-          "published": "2026-12-28T12:24:34.000Z",
-          "section": "us",
+          "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+          "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+          "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+          "published": "2026-12-29T11:51:00.000Z",
+          "section": "world",
           "score": 4.19,
           "outlets": 1,
           "reasons": {
@@ -901,124 +159,883 @@
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-              "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers"
+              "name": "DW",
+              "link": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+              "title": "Fact check: Old videos falsely linked to US attack on Cuba"
             }
           ]
         },
         {
-          "title": "Remembering the actors, writers and artists we lost in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-          "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
-          "published": "2026-12-28T11:00:00.000Z",
-          "section": "us",
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+          "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+          "published": "2026-12-29T09:13:04.000Z",
+          "section": "world",
           "score": 4.06,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.76,
+            "source": 1,
+            "recency": 1.66,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-              "title": "Remembering the actors, writers and artists we lost in 2026"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+              "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport"
             }
           ]
         },
         {
-          "title": "How botched executions and a firing squad defined the death penalty in 2026",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-          "summary": "Botched lethal injections and the military's first firing squad execution in more than half a century made headlines in 2026, as public support for the death penalty sunk to new lows.",
-          "published": "2026-12-28T10:00:00.000Z",
-          "section": "us",
-          "score": 3.97,
+          "title": "The US saw bonds of community tested – and strengthened – in 2026",
+          "link": "https://www.csmonitor.com/USA/Society/2026/1229/2026-news-community-progress?icid=rss",
+          "summary": "As Americans were navigating political and technological frictions, our news pages also highlighted friendship, shared values, and collective solutions. Our national news editor takes a look back.",
+          "published": "2026-12-29T10:00:10.000Z",
+          "section": "world",
+          "score": 3.93,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
+            "source": 0.8,
+            "recency": 1.73,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
-              "title": "How botched executions and a firing squad defined the death penalty in 2026"
+              "name": "CS Monitor",
+              "link": "https://www.csmonitor.com/USA/Society/2026/1229/2026-news-community-progress?icid=rss",
+              "title": "The US saw bonds of community tested – and strengthened – in 2026"
             }
           ]
         },
         {
-          "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-          "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-          "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-          "published": "2026-12-28T10:00:00.000Z",
-          "section": "us",
-          "score": 3.97,
+          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+          "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+          "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+          "published": "2026-12-28T19:00:14.000Z",
+          "section": "world",
+          "score": 3.92,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
-            "promoted": [],
+            "source": 1,
+            "recency": 0.82,
+            "promoted": [
+              "italian"
+            ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-              "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+              "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly"
             }
           ]
         },
         {
-          "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-          "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-          "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
-          "published": "2026-12-28T10:00:00.000Z",
-          "section": "us",
-          "score": 3.97,
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "published": "2026-12-29T05:18:53.000Z",
+          "section": "world",
+          "score": 3.77,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
+            "source": 1,
+            "recency": 1.37,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-              "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+              "title": "Why has the US struck Cuba and what do we know so far?"
+            }
+          ]
+        },
+        {
+          "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+          "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+          "published": "2026-12-29T02:49:28.000Z",
+          "section": "world",
+          "score": 3.61,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.21,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+              "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?"
+            }
+          ]
+        },
+        {
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "published": "2026-12-29T01:41:10.000Z",
+          "section": "world",
+          "score": 3.55,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.15,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+              "title": "Democrats push war powers measure after Trump's strikes on Cuba"
+            }
+          ]
+        },
+        {
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+          "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+          "published": "2026-12-29T01:01:47.000Z",
+          "section": "world",
+          "score": 3.51,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.11,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+              "title": "Bombs and severed ties: What's next after US strikes on Cuba?"
+            }
+          ]
+        },
+        {
+          "title": "How Canada is turning its cultural hits into a soft power play",
+          "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+          "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+          "published": "2026-12-29T00:08:40.000Z",
+          "section": "world",
+          "score": 3.46,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.06,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+              "title": "How Canada is turning its cultural hits into a soft power play"
+            }
+          ]
+        },
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "published": "2026-12-29T00:02:30.000Z",
+          "section": "world",
+          "score": 3.46,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.06,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+              "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
+            }
+          ]
+        },
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+          "published": "2026-12-28T20:03:17.000Z",
+          "section": "world",
+          "score": 3.27,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.87,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+              "title": "Putin admits Russian cruise missile entered Finnish airspace"
+            }
+          ]
+        },
+        {
+          "title": "Why South Korea's students have lost faith in another leader",
+          "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+          "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+          "published": "2026-12-28T17:38:00.000Z",
+          "section": "world",
+          "score": 3.07,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.77,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "DW",
+              "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+              "title": "Why South Korea's students have lost faith in another leader"
             }
           ]
         }
       ],
-      "dropped": 15
+      "dropped": 13
+    },
+    {
+      "id": "ireland",
+      "name": "Ireland",
+      "total": 97,
+      "items": [
+        {
+          "title": "Ex-Ireland star James McClean announces retirement",
+          "link": "https://www.thejournal.ie/ex-ireland-star-james-mcclean-announces-retirement-2-7270825-Dec2026/",
+          "summary": "The 37-year-old won 103 international caps.",
+          "published": "2026-12-29T10:24:09.000Z",
+          "section": "ireland",
+          "score": 6.18,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1,
+            "recency": 1.76,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/ex-ireland-star-james-mcclean-announces-retirement-2-7270825-Dec2026/",
+              "title": "Ex-Ireland star James McClean announces retirement"
+            },
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/sport/soccer/2026/1229/1604199-mcclean-announces-his-retirement-from-soccer/",
+              "title": "'Dream lived' - McClean announces his retirement"
+            }
+          ]
+        },
+        {
+          "title": "Chinese organised crime groups trading in Irish property, says money laundering report",
+          "link": "https://www.irishtimes.com/ireland/2026/12/29/chinese-organised-crime-groups-trading-in-irish-property-says-money-laundering-report/",
+          "summary": "Criminals use underground banking systems to move cash across borders and recruit ‘money mules’ to transfer funds",
+          "published": "2026-12-29T12:28:19.000Z",
+          "section": "ireland",
+          "score": 5.65,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.95,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/29/chinese-organised-crime-groups-trading-in-irish-property-says-money-laundering-report/",
+              "title": "Chinese organised crime groups trading in Irish property, says money laundering report"
+            }
+          ]
+        },
+        {
+          "title": "64% of Irish people want to scrap 1 and 2 cent coins",
+          "link": "https://www.rte.ie/news/business/2026/1229/1604245-64-of-irish-people-want-to-scrap-1-and-2-cent-coins/",
+          "summary": "Almost two-thirds of Irish people are in favour of scrapping one and two cent euro coins, according to a new report by the European Commission.",
+          "published": "2026-12-29T12:53:06.000Z",
+          "section": "ireland",
+          "score": 5.59,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.99,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/business/2026/1229/1604245-64-of-irish-people-want-to-scrap-1-and-2-cent-coins/",
+              "title": "64% of Irish people want to scrap 1 and 2 cent coins"
+            }
+          ]
+        },
+        {
+          "title": "Watch: Designer's dolls bring Irish mythology to life",
+          "link": "https://www.rte.ie/news/2026/1229/1604232-irish-mythology-dolls/",
+          "summary": "A Dublin-based designer is hoping to bring Irish mythology with a new range of hand-made dolls.",
+          "published": "2026-12-29T12:37:53.000Z",
+          "section": "ireland",
+          "score": 5.57,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.97,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1229/1604232-irish-mythology-dolls/",
+              "title": "Watch: Designer's dolls bring Irish mythology to life"
+            }
+          ]
+        },
+        {
+          "title": "Haughey furious 5 journalists hitched lift on Govt jet",
+          "link": "https://www.rte.ie/news/2026/1229/1603661-state-papers-haughey-jet/",
+          "summary": "Five Irish journalists were at the centre of an angry Charlie Haughey clampdown after they hitched a lift on the Government jet as it returned from a foreign press trip in Milan, with the then taoiseach warning colleagues only he should decide who was on board.",
+          "published": "2026-12-29T00:01:02.000Z",
+          "section": "ireland",
+          "score": 5.35,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.05,
+            "promoted": [
+              "irish",
+              "milan"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026/1229/1603661-state-papers-haughey-jet/",
+              "title": "Haughey furious 5 journalists hitched lift on Govt jet"
+            }
+          ]
+        },
+        {
+          "title": "Iran told Irish officials to ban Salman Rushdie book in return for release of hostage",
+          "link": "https://www.thejournal.ie/brian-keenan-iran-hostage-deal-7270881-Dec2026/",
+          "summary": "The release of this year’s state papers sent to the National Archives of Ireland shows how officials for Iran’s president made the suggestion of the unofficial trade-off.",
+          "published": "2026-12-29T12:07:21.000Z",
+          "section": "ireland",
+          "score": 5.22,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.7,
+            "recency": 1.92,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/brian-keenan-iran-hostage-deal-7270881-Dec2026/",
+              "title": "Iran told Irish officials to ban Salman Rushdie book in return for release of hostage"
+            }
+          ]
+        },
+        {
+          "title": "Former Fianna Fáil TD Martin Brady dies aged 79",
+          "link": "https://www.rte.ie/news/politics/2026/1229/1604200-martin-brady/",
+          "summary": "Former Fianna Fáil TD Martin Brady has died aged 79. Originally from Virginia in Co Cavan, Mr Brady was also a long-serving councillor on Dublin City Council representing Donaghmede between 1991 and 2004.",
+          "published": "2026-12-29T08:32:45.000Z",
+          "section": "ireland",
+          "score": 5.21,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.61,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/politics/2026/1229/1604200-martin-brady/",
+              "title": "Former Fianna Fáil TD Martin Brady dies aged 79"
+            }
+          ]
+        },
+        {
+          "title": "Emergency services continue search of Mayo river for missing woman",
+          "link": "https://www.thejournal.ie/missing-woman-newport-river-mayo-7270797-Dec2026/",
+          "summary": "It is believed the woman, who is in her late teens, went into the Newport River in Drumlong, Newport Co Mayo in the early hours of Sunday, 27 December.",
+          "published": "2026-12-29T11:35:00.000Z",
+          "section": "ireland",
+          "score": 5.19,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.87,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/missing-woman-newport-river-mayo-7270797-Dec2026/",
+              "title": "Emergency services continue search of Mayo river for missing woman"
+            },
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/28/large-search-operation-resumes-after-woman-enters-newport-river-in-mayo/",
+              "title": "Large search operation resumes after woman accidentally enters river in Mayo"
+            }
+          ]
+        },
+        {
+          "title": "Mayo search operation resumes for third day after woman falls into river",
+          "link": "https://www.irishtimes.com/ireland/2026/12/29/mayo-search-operation-resumes-for-third-day-after-woman-falls-into-river/",
+          "summary": "The woman, aged in her late teens, entered the water accidentally",
+          "published": "2026-12-29T10:11:58.000Z",
+          "section": "ireland",
+          "score": 5.06,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 1.1,
+            "recency": 1.75,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2026/12/29/mayo-search-operation-resumes-for-third-day-after-woman-falls-into-river/",
+              "title": "Mayo search operation resumes for third day after woman falls into river"
+            },
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/ireland/2026/1229/1604193-mayo-search/",
+              "title": "Search for young woman in Co Mayo enters third day"
+            }
+          ]
+        },
+        {
+          "title": "Gardaí outline new and emerging threats facing Ireland",
+          "link": "https://www.rte.ie/news/2026-in-review/2026/1229/1604178-reynolds-crime-2026/",
+          "summary": "",
+          "published": "2026-12-29T06:00:00.000Z",
+          "section": "ireland",
+          "score": 5.02,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.42,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/2026-in-review/2026/1229/1604178-reynolds-crime-2026/",
+              "title": "Gardaí outline new and emerging threats facing Ireland"
+            }
+          ]
+        }
+      ],
+      "dropped": 87
+    },
+    {
+      "id": "uk",
+      "name": "United Kingdom",
+      "total": 24,
+      "items": [
+        {
+          "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+          "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+          "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+          "published": "2026-12-29T11:00:35.000Z",
+          "section": "uk",
+          "score": 5.32,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.82,
+            "promoted": [
+              "investigation"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+              "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards"
+            }
+          ]
+        },
+        {
+          "title": "Former fetish club site could reopen as church",
+          "link": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Dare To closed down in January 2026 after safety concerns were aired to Bristol City Council.",
+          "published": "2026-12-28T19:53:59.000Z",
+          "section": "uk",
+          "score": 4.66,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.86,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss",
+              "title": "Former fetish club site could reopen as church"
+            }
+          ]
+        },
+        {
+          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+          "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+          "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+          "published": "2026-12-29T12:51:37.000Z",
+          "section": "uk",
+          "score": 4.39,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.99,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+              "title": "UK 'can't support' US strikes on Cuba, says Burnham"
+            }
+          ]
+        },
+        {
+          "title": "Discounter retailer Poundstretcher on brink of administration",
+          "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+          "published": "2026-12-29T11:59:19.000Z",
+          "section": "uk",
+          "score": 4.31,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.91,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+              "title": "Discounter retailer Poundstretcher on brink of administration"
+            }
+          ]
+        },
+        {
+          "title": "Man in court charged with Christmas Day murder",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro?at_medium=RSS&at_campaign=rss",
+          "summary": "Police are investigating after a man in his 40s died in Newton Aycliffe on Friday.",
+          "published": "2026-12-29T11:53:09.000Z",
+          "section": "uk",
+          "score": 4.3,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.9,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cmzxxkwnzdxro?at_medium=RSS&at_campaign=rss",
+              "title": "Man in court charged with Christmas Day murder"
+            }
+          ]
+        },
+        {
+          "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+          "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+          "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+          "published": "2026-12-29T11:27:13.000Z",
+          "section": "uk",
+          "score": 4.26,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.86,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+              "title": "Harry Potter series reaches 46.8m global viewers, Skydance says"
+            }
+          ]
+        }
+      ],
+      "dropped": 18
+    },
+    {
+      "id": "us",
+      "name": "United States",
+      "total": 29,
+      "items": [
+        {
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+          "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+          "published": "2026-12-29T06:57:28.000Z",
+          "section": "us",
+          "score": 4.61,
+          "outlets": 2,
+          "reasons": {
+            "corroboration": 2.22,
+            "source": 0.9,
+            "recency": 1.49,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+              "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000"
+            },
+            {
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+              "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says"
+            }
+          ]
+        },
+        {
+          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+          "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+          "published": "2026-12-29T12:28:58.000Z",
+          "section": "us",
+          "score": 4.25,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.95,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+              "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down"
+            }
+          ]
+        },
+        {
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+          "published": "2026-12-29T11:20:54.000Z",
+          "section": "us",
+          "score": 4.15,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.85,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+              "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack"
+            }
+          ]
+        },
+        {
+          "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+          "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+          "published": "2026-12-29T10:00:00.000Z",
+          "section": "us",
+          "score": 4.03,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.73,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+              "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations"
+            }
+          ]
+        },
+        {
+          "title": "In Memoriam 2026: The Musicians We Lost",
+          "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+          "summary": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+          "published": "2026-12-29T10:00:00.000Z",
+          "section": "us",
+          "score": 4.03,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.73,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+              "title": "In Memoriam 2026: The Musicians We Lost"
+            }
+          ]
+        },
+        {
+          "title": "What the first Muslim U.S. senator will mean to these American Muslims",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+          "summary": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
+          "published": "2026-12-29T10:00:00.000Z",
+          "section": "us",
+          "score": 4.03,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.73,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+              "title": "What the first Muslim U.S. senator will mean to these American Muslims"
+            }
+          ]
+        }
+      ],
+      "dropped": 23
     },
     {
       "id": "carbon",
       "name": "Climate and carbon",
-      "total": 9,
+      "total": 12,
       "items": [
+        {
+          "title": "China Taps Banking Giant To Accelerate Carbon Market Growth",
+          "link": "https://carbonherald.com/china-taps-banking-giant-to-accelerate-carbon-market-growth/?utm_source=rss&utm_medium=rss&utm_campaign=china-taps-banking-giant-to-accelerate-carbon-market-growth",
+          "summary": "China’s Ministry of Ecology and Environment (MEE) and Bank of China have agreed to deepen cooperation on climate… The post China Taps Banking Giant To Accelerate Carbon Market Growth appeared first on Carbon Herald .",
+          "published": "2026-12-29T10:17:54.000Z",
+          "section": "carbon",
+          "score": 6.05,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.75,
+            "promoted": [
+              "carbon market"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/china-taps-banking-giant-to-accelerate-carbon-market-growth/?utm_source=rss&utm_medium=rss&utm_campaign=china-taps-banking-giant-to-accelerate-carbon-market-growth",
+              "title": "China Taps Banking Giant To Accelerate Carbon Market Growth"
+            }
+          ]
+        },
         {
           "title": "Netherlands Could Remove 17 Million Tonnes Of CO2 A Year By 2040 – Report",
           "link": "https://carbonherald.com/netherlands-could-remove-17-million-tonnes-of-co2-a-year-by-2040-report/?utm_source=rss&utm_medium=rss&utm_campaign=netherlands-could-remove-17-million-tonnes-of-co2-a-year-by-2040-report",
           "summary": "The Netherlands could develop significant carbon removal capacity by 2040, with annual volumes potentially reaching 17 million tonnes… The post Netherlands Could Remove 17 Million Tonnes Of CO2 A Year By 2040 – Report appeared first on Carbon Herald .",
           "published": "2026-12-28T10:21:31.000Z",
           "section": "carbon",
-          "score": 6,
+          "score": 4.84,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.7,
+            "recency": 0.54,
             "promoted": [
               "carbon removal"
             ],
@@ -1033,17 +1050,40 @@
           ]
         },
         {
+          "title": "Carbix.Bio Raises $500K To Scale AI Protein-Design Carbon Storage",
+          "link": "https://carbonherald.com/carbix-bio-raises-500k-to-scale-ai-protein-design-carbon-storage/?utm_source=rss&utm_medium=rss&utm_campaign=carbix-bio-raises-500k-to-scale-ai-protein-design-carbon-storage",
+          "summary": "Climate biotechnology startup Carbix.Bio Inc has announced a $500,000 seed investment from 645 Ventures to advance crops engineered… The post Carbix.Bio Raises $500K To Scale AI Protein-Design Carbon Storage appeared first on Carbon Herald .",
+          "published": "2026-12-29T11:15:38.000Z",
+          "section": "carbon",
+          "score": 4.14,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.84,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/carbix-bio-raises-500k-to-scale-ai-protein-design-carbon-storage/?utm_source=rss&utm_medium=rss&utm_campaign=carbix-bio-raises-500k-to-scale-ai-protein-design-carbon-storage",
+              "title": "Carbix.Bio Raises $500K To Scale AI Protein-Design Carbon Storage"
+            }
+          ]
+        },
+        {
           "title": "U.S. Water Bill Could Open More Sites For CO2 Storage",
           "link": "https://carbonherald.com/u-s-water-bill-could-open-more-sites-for-co2-storage/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-water-bill-could-open-more-sites-for-co2-storage",
           "summary": "The U.S. Congress has passed the Water Resources Development Act of 2026, which includes a provision requiring the… The post U.S. Water Bill Could Open More Sites For CO2 Storage appeared first on Carbon Herald .",
           "published": "2026-12-28T06:00:00.000Z",
           "section": "carbon",
-          "score": 5.07,
+          "score": 4.13,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.37,
+            "recency": 0.43,
             "promoted": [
               "urc"
             ],
@@ -1058,25 +1098,71 @@
           ]
         },
         {
-          "title": "Life Near America’s Deadliest Coal Plant",
-          "link": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-          "summary": "Unprotected: Ninth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. ST. LOUIS—When 8-year-old Ava Cole woke up the morning of Oct. 28, it felt like a monster was gripping her chest. She struggled to breathe, couldn’t stop coughing and barely managed to get up. Her little sister, […]",
-          "published": "2026-12-28T12:40:00.000Z",
+          "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway",
+          "link": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
+          "summary": "Captive: Thirteenth in a series about the wildlife trade. IMBOTERO, Guyana—Rebecca Cliffe panned her spotlight through the dark, illuminating a few feet of vegetation in a forest that stretched hundreds of miles. The small wooden boat she sat in drifted down Line Creek, a narrow waterway on the border with Venezuela. Giant palm fronds brushed […]",
+          "published": "2026-12-29T10:00:00.000Z",
           "section": "carbon",
-          "score": 4.11,
+          "score": 3.93,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 1.91,
+            "recency": 1.73,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-              "title": "Life Near America’s Deadliest Coal Plant"
+              "link": "https://insideclimatenews.org/news/29122026/wild-sloth-populations-collapse-unknown/",
+              "title": "How Many Sloths Are Left in the Wild? No One Knows—But Countries Export Them Anyway"
+            }
+          ]
+        },
+        {
+          "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water",
+          "link": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/",
+          "summary": "Much of New York City’s drinking water is unfiltered, thanks to a system that relies on protecting the lakes, reservoirs and watersheds where it originates. That responsibility falls in part to the New York City Department of Environmental Protection Police, the agency tasked with safeguarding the city’s water supply. But vacancies in the force have […]",
+          "published": "2026-12-29T09:55:00.000Z",
+          "section": "carbon",
+          "score": 3.92,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 1.72,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Inside Climate",
+              "link": "https://insideclimatenews.org/news/29122026/new-york-city-environmental-protection-police-understaffed/",
+              "title": "Vacancies Mount in Police Force Charged With Protecting New York City’s Drinking Water"
+            }
+          ]
+        },
+        {
+          "title": "Recoal Launches Carbon Storage Pilot In Swiss Mountain Tunnel",
+          "link": "https://carbonherald.com/recoal-launches-carbon-storage-pilot-in-swiss-mountain-tunnel/?utm_source=rss&utm_medium=rss&utm_campaign=recoal-launches-carbon-storage-pilot-in-swiss-mountain-tunnel",
+          "summary": "Zurich-based climate start-up Recoal has initiated underground emplacement of carbon-rich hydrochar inside the Hagerbach test tunnel near Flums… The post Recoal Launches Carbon Storage Pilot In Swiss Mountain Tunnel appeared first on Carbon Herald .",
+          "published": "2026-12-29T05:58:07.000Z",
+          "section": "carbon",
+          "score": 3.72,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.42,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Carbon Herald",
+              "link": "https://carbonherald.com/recoal-launches-carbon-storage-pilot-in-swiss-mountain-tunnel/?utm_source=rss&utm_medium=rss&utm_campaign=recoal-launches-carbon-storage-pilot-in-swiss-mountain-tunnel",
+              "title": "Recoal Launches Carbon Storage Pilot In Swiss Mountain Tunnel"
             }
           ]
         },
@@ -1086,12 +1172,12 @@
           "summary": "Iceland is moving to clarify the rules governing CO2 storage exploration as Carbfix and its industrial partners investigate… The post Iceland Proposes New Rules For CO2 Storage Exploration appeared first on Carbon Herald .",
           "published": "2026-12-28T09:33:46.000Z",
           "section": "carbon",
-          "score": 3.94,
+          "score": 2.82,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.64,
+            "recency": 0.52,
             "promoted": [],
             "demoted": []
           },
@@ -1102,280 +1188,173 @@
               "title": "Iceland Proposes New Rules For CO2 Storage Exploration"
             }
           ]
-        },
-        {
-          "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
-          "link": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
-          "summary": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million from the proceeds of her landmark settlement with a giant petrochemical plant that had polluted Lavaca Bay. It hasn’t been easy. PORT LAVACA, Texas—Frustrated and weary, a gray-haired oysterman pointed to his […]",
-          "published": "2026-12-28T10:15:00.000Z",
-          "section": "carbon",
-          "score": 3.89,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.69,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
-              "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery"
-            }
-          ]
-        },
-        {
-          "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
-          "link": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/",
-          "summary": "When Miami-Dade County launched its effort to replace septic systems with sewer connections in January 2022, the average cost to residents was about $7,500. Nearly five years later, county officials estimate that connecting a home to a centralized sewer system now costs between $15,000 and $25,000. “How are you going to pay $15,000?” said Camilo […]",
-          "published": "2026-12-28T09:55:00.000Z",
-          "section": "carbon",
-          "score": 3.87,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 1.67,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/",
-              "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul"
-            }
-          ]
-        },
-        {
-          "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
-          "link": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
-          "summary": "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th century, settlers discovered gold in northwestern Montana, deposited in the remains of the prehistoric Lake Missoula by the massive receding glaciers at the end of the last ice age. Miners […]",
-          "published": "2026-12-27T10:00:00.000Z",
-          "section": "carbon",
-          "score": 2.71,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.51,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
-              "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek"
-            }
-          ]
-        },
-        {
-          "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
-          "link": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
-          "summary": "Read this article in Chinese 阅读本文中文版. Near the banks of the Yellow River in China’s Inner Mongolia, a chemical plant recently began operations that could alter Earth’s atmospheric chemistry for the next 1,000 years. Located in an industrial park on the outskirts of Hohhot, the plant started producing sulfur hexafluoride—known as SF6—in September. The synthetic gas […]",
-          "published": "2026-12-27T09:55:00.000Z",
-          "section": "carbon",
-          "score": 2.71,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.51,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
-              "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas"
-            }
-          ]
         }
       ],
-      "dropped": 1
+      "dropped": 4
     },
     {
       "id": "rugby",
       "name": "Rugby",
-      "total": 21,
+      "total": 9,
       "items": [
         {
-          "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
-          "summary": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
-          "published": "2026-12-27T10:42:51.000Z",
+          "title": "Scotland's Brown and McBeth to exit Glasgow in summer",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
+          "summary": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
+          "published": "2026-12-29T10:34:42.000Z",
           "section": "rugby",
-          "score": 5.53,
+          "score": 4.18,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 0.53,
-            "promoted": [
-              "ireland",
-              "six nations"
-            ],
+            "recency": 1.78,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
-              "title": "Will 2027 finally see Ireland end hoodoo on biggest stage?"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
+              "title": "Scotland's Brown and McBeth to exit Glasgow in summer"
             }
           ]
         },
         {
-          "title": "Munster defeat Leinster in gruelling affair",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
-          "summary": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
-          "published": "2026-12-27T21:45:36.000Z",
+          "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+          "summary": "A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.",
+          "published": "2026-12-29T10:34:07.000Z",
           "section": "rugby",
-          "score": 4.71,
+          "score": 4.18,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 0.91,
-            "promoted": [
-              "leinster"
-            ],
+            "recency": 1.78,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
-              "title": "Munster defeat Leinster in gruelling affair"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+              "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points"
             }
           ]
         },
         {
-          "title": "Munster all but shutout Leinster in Thomand Park derby rout",
-          "link": "https://www.rugbypass.com/news/urc-munster-all-but-shutout-leinster-in-thomand-park-derby-rout/",
-          "summary": "Munster powered past Leinster with a 24-7 win in a stormy encounter at a sold-out Thomond Park.",
-          "published": "2026-12-27T22:54:48.000Z",
+          "title": "The thing that 'goes under the radar' about Henry Pollock",
+          "link": "https://www.rugbypass.com/news/northampton-boss-phil-dowson-praises-archie-mcparland-after-hat-trick-heroics/",
+          "summary": "Archie McParland kept up the pressure on England scrum-half rival Jack van Poortvliet with a man-of-the-match display against Harlequins that delighted Northampton boss Phil Dowson.",
+          "published": "2026-12-29T09:48:20.000Z",
           "section": "rugby",
-          "score": 4.67,
+          "score": 4.01,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 0.97,
-            "promoted": [
-              "leinster"
-            ],
+            "recency": 1.71,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/urc-munster-all-but-shutout-leinster-in-thomand-park-derby-rout/",
-              "title": "Munster all but shutout Leinster in Thomand Park derby rout"
+              "link": "https://www.rugbypass.com/news/northampton-boss-phil-dowson-praises-archie-mcparland-after-hat-trick-heroics/",
+              "title": "The thing that 'goes under the radar' about Henry Pollock"
             }
           ]
         },
         {
-          "title": "Ulster beat Connacht in festive derby to extend run",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
-          "summary": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
-          "published": "2026-12-27T19:35:56.000Z",
+          "title": "Former All Blacks flyer almost doubles next-best in key League One stat",
+          "link": "https://www.rugbypass.com/news/former-all-blacks-flyer-almost-doubles-next-best-in-key-league-one-stat/",
+          "summary": "Former All Blacks winger Mark Tele’a has almost doubled the next-best Division One player in a key Japan Rugby League One statistic.",
+          "published": "2026-12-28T22:10:27.000Z",
           "section": "rugby",
-          "score": 4.62,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.82,
-            "promoted": [
-              "connacht"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
-              "title": "Ulster beat Connacht in festive derby to extend run"
-            }
-          ]
-        },
-        {
-          "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
-          "summary": "Glasgow Warriors edge out Edinburgh by a single late score at Murrayfield as they leapfrogged their Scottish rivals in the United Rugby Championship.",
-          "published": "2026-12-27T17:16:53.000Z",
-          "section": "rugby",
-          "score": 4.53,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.73,
-            "promoted": [
-              "urc"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss",
-              "title": "Glasgow edge tight 1872 Cup tussle to go top of URC"
-            }
-          ]
-        },
-        {
-          "title": "Dragons end hoodoo and Davies under pressure",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
-          "summary": "The talking points as Dragons and Ospreys enjoy wins against Cardiff and Scarlets in the first of the festive URC Welsh derbies.",
-          "published": "2026-12-27T12:08:05.000Z",
-          "section": "rugby",
-          "score": 4.37,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.57,
-            "promoted": [
-              "urc"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr44rv05yv1o?at_medium=RSS&at_campaign=rss",
-              "title": "Dragons end hoodoo and Davies under pressure"
-            }
-          ]
-        },
-        {
-          "title": "Tom Pearson ready for England Six Nations audition against Harlequins",
-          "link": "https://www.rugbypass.com/news/tom-pearson-ready-for-england-six-nations-audition-against-harlequins/",
-          "summary": "Northampton Saints flanker Tom Pearson faces a Six Nations audition at Twickenham tomorrow when he returns to the scene of June Gallagher PREM Final win to face Harlequins.",
-          "published": "2026-12-27T09:46:56.000Z",
-          "section": "rugby",
-          "score": 4.2,
+          "score": 3.26,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 0.5,
-            "promoted": [
-              "six nations"
-            ],
+            "recency": 0.96,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/tom-pearson-ready-for-england-six-nations-audition-against-harlequins/",
-              "title": "Tom Pearson ready for England Six Nations audition against Harlequins"
+              "link": "https://www.rugbypass.com/news/former-all-blacks-flyer-almost-doubles-next-best-in-key-league-one-stat/",
+              "title": "Former All Blacks flyer almost doubles next-best in key League One stat"
+            }
+          ]
+        },
+        {
+          "title": "McParland hat-trick helps Northampton past Harlequins",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+          "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+          "published": "2026-12-28T19:47:10.000Z",
+          "section": "rugby",
+          "score": 3.25,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.85,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+              "title": "McParland hat-trick helps Northampton past Harlequins"
+            }
+          ]
+        },
+        {
+          "title": "Archie McParland hat-trick inspires Northampton to victory over Harlequins",
+          "link": "https://www.rugbypass.com/news/archie-mcparland-hat-trick-inspires-northampton-to-victory-over-harlequins/",
+          "summary": "Archie McParland starred on his first visit to Allianz Stadium with Northampton since sustaining a gruesome leg wound in last season’s Gallagher Prem final by plundering a hat-trick of tries in a 40-35 victory over Harlequins.",
+          "published": "2026-12-28T20:42:15.000Z",
+          "section": "rugby",
+          "score": 3.19,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.89,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/archie-mcparland-hat-trick-inspires-northampton-to-victory-over-harlequins/",
+              "title": "Archie McParland hat-trick inspires Northampton to victory over Harlequins"
+            }
+          ]
+        },
+        {
+          "title": "Slade impresses on Exeter landmark with winning kick",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv62278wkxl4o?at_medium=RSS&at_campaign=rss",
+          "summary": "Exeter boss Rob Baxter hails Henry Slade's bravery after his match-winning penalty against Saracens.",
+          "published": "2026-12-28T08:08:02.000Z",
+          "section": "rugby",
+          "score": 2.88,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.48,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv62278wkxl4o?at_medium=RSS&at_campaign=rss",
+              "title": "Slade impresses on Exeter landmark with winning kick"
             }
           ]
         },
@@ -1385,12 +1364,12 @@
           "summary": "While the Springboks experienced a fall from grace in the World Rugby Men's Rankings under Rassie Erasmus, another South African coach masterminded the biggest year-on-year rise in 2026.",
           "published": "2026-12-28T10:00:55.000Z",
           "section": "rugby",
-          "score": 3.98,
+          "score": 2.83,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.68,
+            "recency": 0.53,
             "promoted": [],
             "demoted": []
           },
@@ -1403,12 +1382,12 @@
           ]
         }
       ],
-      "dropped": 13
+      "dropped": 1
     },
     {
       "id": "sport",
       "name": "Other sport",
-      "total": 33,
+      "total": 30,
       "items": [
         {
           "title": "Munster’s magic night against Leinster and Ulster’s stirring win over Connacht",
@@ -1416,12 +1395,12 @@
           "summary": "Gav, Ciarán and Murray review the inter-pro derbies in Limerick and Belfast.",
           "published": "2026-12-28T13:08:29.000Z",
           "section": "sport",
-          "score": 7.36,
+          "score": 6.02,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.96,
+            "recency": 0.62,
             "promoted": [
               "belfast",
               "leinster"
@@ -1437,69 +1416,67 @@
           ]
         },
         {
-          "title": "Coffee Club, Werewolf, Christmas and Pitbull: Inside Ireland's World Cup qualification",
-          "link": "https://www.the42.ie/ireland-wnt-behind-the-scenes-7259023-Dec2026/",
-          "summary": "How Carla Ward’s team reached back-to-back World Cup finals.",
-          "published": "2026-12-28T08:00:09.000Z",
+          "title": "Ex-Ireland star James McClean announces retirement",
+          "link": "https://www.the42.ie/ex-ireland-star-james-mcclean-announces-retirement-7270796-Dec2026/",
+          "summary": "Elsewhere, Louis Dignam has joined Shamrock Rovers from UCD.",
+          "published": "2026-12-29T10:16:08.000Z",
           "section": "sport",
-          "score": 6.42,
+          "score": 5.75,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.52,
+            "recency": 1.75,
             "promoted": [
-              "ireland",
-              "coffee"
+              "ireland"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/ireland-wnt-behind-the-scenes-7259023-Dec2026/",
-              "title": "Coffee Club, Werewolf, Christmas and Pitbull: Inside Ireland's World Cup qualification"
+              "link": "https://www.the42.ie/ex-ireland-star-james-mcclean-announces-retirement-7270796-Dec2026/",
+              "title": "Ex-Ireland star James McClean announces retirement"
             }
           ]
         },
         {
-          "title": "As it happened: Ulster v Connacht, URC",
-          "link": "https://www.the42.ie/ulster-connacht-urc-liveblog-7269621-Dec2026/",
-          "summary": "Bonus-point win for hosts in Belfast in the first of Sunday’s interpro derbies.",
-          "published": "2026-12-27T16:45:19.000Z",
+          "title": "'He's getting more confident in his craft' - O'Connor impresses for Munster",
+          "link": "https://www.the42.ie/ben-oconnor-munster-7270341-Dec2026/",
+          "summary": "Shay McCarthy also impressed off the bench for Munster.",
+          "published": "2026-12-29T07:00:16.000Z",
           "section": "sport",
-          "score": 6.11,
+          "score": 5.69,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 0.71,
+            "recency": 1.49,
             "promoted": [
-              "belfast",
-              "connacht"
+              "munster"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/ulster-connacht-urc-liveblog-7269621-Dec2026/",
-              "title": "As it happened: Ulster v Connacht, URC"
+              "link": "https://www.the42.ie/ben-oconnor-munster-7270341-Dec2026/",
+              "title": "'He's getting more confident in his craft' - O'Connor impresses for Munster"
             }
           ]
         },
         {
-          "title": "Scottish 10 Thompson steps up for Munster with positive debut",
-          "link": "https://www.the42.ie/ross-thompson-munster-7270212-Dec2026/",
-          "summary": "The 27-year-old Scotland international replaced JJ Hanrahan against Leinster.",
-          "published": "2026-12-28T11:11:29.000Z",
+          "title": "Leinster must inject momentum back into campaign after bruising fortnight",
+          "link": "https://www.the42.ie/leinster-momentum-cullen-7270323-Dec2026/",
+          "summary": "Leo Cullen’s side were outmuscled by Sale and Munster in recent weeks.",
+          "published": "2026-12-29T06:45:32.000Z",
           "section": "sport",
-          "score": 5.98,
+          "score": 5.67,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.78,
+            "recency": 1.47,
             "promoted": [
               "leinster"
             ],
@@ -1508,62 +1485,110 @@
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/ross-thompson-munster-7270212-Dec2026/",
-              "title": "Scottish 10 Thompson steps up for Munster with positive debut"
+              "link": "https://www.the42.ie/leinster-momentum-cullen-7270323-Dec2026/",
+              "title": "Leinster must inject momentum back into campaign after bruising fortnight"
             }
           ]
         }
       ],
-      "dropped": 29
+      "dropped": 26
     },
     {
       "id": "culture",
       "name": "Film and books",
-      "total": 2,
+      "total": 4,
       "items": [
         {
-          "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release",
-          "link": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
-          "summary": "Luca Guadagnino’s acclaimed look at the origins of OpenAI impressed across five screens in New York and Los Angeles. But how much interest in AI is there from audiences living in the rest of the country?",
-          "published": "2026-12-27T18:09:12.000Z",
+          "title": "Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development",
+          "link": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/",
+          "summary": "Exclusive: The veteran executive had been at the company for nearly 10 years, starting as a founding member of its team.",
+          "published": "2026-12-28T22:15:00.000Z",
           "section": "culture",
-          "score": 2.96,
+          "score": 3.97,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 0.76,
-            "promoted": [],
+            "recency": 0.97,
+            "promoted": [
+              "acquisition"
+            ],
             "demoted": []
           },
           "sources": [
             {
               "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/",
-              "title": "Box Office: ‘Artificial’ Generates the Third-Highest Per-Screen Average of 2026 in Limited Release"
+              "link": "https://www.indiewire.com/news/breaking-news/neon-jeff-deutchman-departing-president-acquisition-production-1235239067/",
+              "title": "Neon’s Jeff Deutchman Stepping Down as President of Acquisition, Production, and Development"
             }
           ]
         },
         {
-          "title": "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming",
-          "link": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
-          "summary": "Focus Features opted to distribute the hard-R horror film over the holidays — the same strategy it used for 2024's \"Nosferatu.\"",
-          "published": "2026-12-27T17:44:13.000Z",
+          "title": "AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim",
+          "link": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
+          "summary": "Sony Music Entertainment Japan took down the fan-made film, which covered manga chapters set to be explored in upcoming theatrical films.",
+          "published": "2026-12-28T21:00:00.000Z",
           "section": "culture",
-          "score": 2.95,
+          "score": 3.11,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 0.75,
+            "recency": 0.91,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/",
-              "title": "Box Office: ‘Werwulf’ Earns Impressive $20 Million Opening, Solidifying Robert Eggers as King of Christmas Counter-Programming"
+              "link": "https://www.indiewire.com/news/general-news/ai-demon-slayer-fan-film-taken-down-sony-1235239726/",
+              "title": "AI-Generated ‘Demon Slayer’ Fan Film Pulled from X in Copyright Claim"
+            }
+          ]
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026",
+          "link": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
+          "summary": "The Marvel mash-up needed just 10 days to pass up Christopher Nolan's epic in North America.",
+          "published": "2026-12-28T20:29:11.000Z",
+          "section": "culture",
+          "score": 3.09,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 0.89,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "IndieWire",
+              "link": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
+              "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026"
+            }
+          ]
+        },
+        {
+          "title": "‘Artificial’ and ‘The Debut’ Highlight a Different Way Box Office Success Impacts the Awards Race",
+          "link": "https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/",
+          "summary": "For awards contenders, a high per-screen average at the box office can translate into an over-performance on Oscar nominations morning.",
+          "published": "2026-12-28T19:06:09.000Z",
+          "section": "culture",
+          "score": 3.03,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 0.83,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "IndieWire",
+              "link": "https://www.indiewire.com/awards/industry/artificial-the-debut-box-office-success-impacts-oscar-race-1235239633/",
+              "title": "‘Artificial’ and ‘The Debut’ Highlight a Different Way Box Office Success Impacts the Awards Race"
             }
           ]
         }
@@ -1573,81 +1598,79 @@
     {
       "id": "longform",
       "name": "The long-form shelf",
-      "total": 21,
+      "total": 44,
       "items": [
         {
-          "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-          "link": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
-          "summary": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .",
-          "published": "2026-12-28T10:00:00.000Z",
+          "title": "The Artisan Cheese Movement Was Born in California. Will It Die Here?",
+          "link": "https://longreads.com/2026/12/29/artisan-cheesemakers-california/",
+          "summary": "\"But in the last decade, everything has changed. All of the artisan cheese movement’s trailblazers are owned by international corporations.\"",
+          "published": "2026-12-29T12:00:00.000Z",
           "section": "longform",
-          "score": 5.37,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.2,
-            "recency": 1.67,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "ProPublica",
-              "link": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
-              "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise."
-            }
-          ]
-        },
-        {
-          "title": "How the Food of the Philippines Helped Me Write My Novel",
-          "link": "https://longreads.com/2026/12/28/manila-philippines-food-writing/",
-          "summary": "\"Kimberly Garza on grief, family and taking inspiration from her mother's country.\"",
-          "published": "2026-12-28T12:00:00.000Z",
-          "section": "longform",
-          "score": 4.55,
+          "score": 4.61,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.3,
-            "recency": 1.85,
+            "recency": 1.91,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "Longreads",
-              "link": "https://longreads.com/2026/12/28/manila-philippines-food-writing/",
-              "title": "How the Food of the Philippines Helped Me Write My Novel"
+              "link": "https://longreads.com/2026/12/29/artisan-cheesemakers-california/",
+              "title": "The Artisan Cheese Movement Was Born in California. Will It Die Here?"
             }
           ]
         },
         {
-          "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
-          "link": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
-          "summary": "The post David Ortiz Claims He Was a Victim in Partnership That Made Him Millions appeared first on ProPublica .",
-          "published": "2026-12-28T11:00:00.000Z",
+          "title": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free.",
+          "link": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez",
+          "summary": "The post Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free. appeared first on ProPublica .",
+          "published": "2026-12-29T11:00:00.000Z",
           "section": "longform",
-          "score": 4.36,
+          "score": 4.42,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.2,
-            "recency": 1.76,
+            "recency": 1.82,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "ProPublica",
-              "link": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
-              "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions"
+              "link": "https://www.propublica.org/article/life-after-dilley-ariana-velasquez",
+              "title": "Life After Dilley: A Mom and Her Daughter Spent 50 Days in Detention. Once Home, They Still Didn’t Feel Free."
+            }
+          ]
+        },
+        {
+          "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them.",
+          "link": "https://www.propublica.org/article/vitamin-k-drops-testing",
+          "summary": "The post Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them. appeared first on ProPublica .",
+          "published": "2026-12-29T10:30:00.000Z",
+          "section": "longform",
+          "score": 4.37,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.2,
+            "recency": 1.77,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "ProPublica",
+              "link": "https://www.propublica.org/article/vitamin-k-drops-testing",
+              "title": "Some Parents Are Rejecting the Vitamin K Shot and Choosing Unapproved Drops. We Tested Them."
             }
           ]
         }
       ],
-      "dropped": 18
+      "dropped": 41
     }
   ]
 }

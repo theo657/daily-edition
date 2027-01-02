@@ -1,21 +1,26 @@
 {
   "title": "The Daily Edition",
-  "editionDate": "2027-01-01",
-  "builtAt": "2027-01-01T13:05:11.721Z",
+  "editionDate": "2027-01-02",
+  "builtAt": "2027-01-02T11:41:38.217Z",
   "timezone": "Europe/Rome",
   "longformShelfSize": 3,
   "stats": {
     "feedsConfigured": 32,
-    "feedsOk": 28,
-    "itemsFetched": 637,
-    "itemsInWindow": 274,
+    "feedsOk": 27,
+    "itemsFetched": 615,
+    "itemsInWindow": 236,
     "blocked": 0,
-    "clusters": 264,
-    "merged": 8,
-    "sameOutletDuplicates": 2,
-    "shown": 62
+    "clusters": 228,
+    "merged": 5,
+    "sameOutletDuplicates": 3,
+    "shown": 61
   },
   "failures": [
+    {
+      "name": "France 24",
+      "id": "france24",
+      "error": "HTTP 403"
+    },
     {
       "name": "Marginal Carbon",
       "id": "marginal",
@@ -41,175 +46,300 @@
     {
       "id": "world",
       "name": "Wires and world",
-      "total": 53,
+      "total": 27,
       "items": [
         {
-          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-          "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-          "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
-          "published": "2027-01-01T12:16:53.000Z",
+          "title": "Why have the US and Israel launched fresh strikes on Iran?",
+          "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+          "published": "2027-01-02T11:15:04.000Z",
           "section": "world",
-          "score": 6.24,
-          "outlets": 2,
+          "score": 4.36,
+          "outlets": 1,
           "reasons": {
-            "corroboration": 2.22,
+            "corroboration": 1.4,
             "source": 1,
-            "recency": 1.92,
+            "recency": 1.96,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+              "title": "Why have the US and Israel launched fresh strikes on Iran?"
+            }
+          ]
+        },
+        {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+          "published": "2027-01-02T11:13:58.000Z",
+          "section": "world",
+          "score": 4.35,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.95,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+              "title": "What we know about US and Israel's latest strikes on Iran"
+            }
+          ]
+        },
+        {
+          "title": "Smokejumping and other unusual career paths to new US Congress",
+          "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+          "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+          "published": "2027-01-02T08:45:58.000Z",
+          "section": "world",
+          "score": 4.13,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.73,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+              "title": "Smokejumping and other unusual career paths to new US Congress"
+            }
+          ]
+        },
+        {
+          "title": "Our favorite photos of 2026: A year of distinctive Monitor work",
+          "link": "https://www.csmonitor.com/World/2027/0102/favorite-photos-2026?icid=rss",
+          "summary": "From scenes of everyday life to portraits and landscapes, Monitor photographers produced standout images in 2026.",
+          "published": "2027-01-02T10:00:11.000Z",
+          "section": "world",
+          "score": 4.04,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 1.84,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "CS Monitor",
+              "link": "https://www.csmonitor.com/World/2027/0102/favorite-photos-2026?icid=rss",
+              "title": "Our favorite photos of 2026: A year of distinctive Monitor work"
+            }
+          ]
+        },
+        {
+          "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+          "link": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+          "summary": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms.",
+          "published": "2027-01-02T08:52:00.000Z",
+          "section": "world",
+          "score": 4.04,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.74,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "DW",
+              "link": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+              "title": "From asylum rules to citizenship: How Europe has changed for migrants"
+            }
+          ]
+        },
+        {
+          "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+          "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+          "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+          "published": "2027-01-02T06:53:12.000Z",
+          "section": "world",
+          "score": 3.98,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.58,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+              "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+            }
+          ]
+        },
+        {
+          "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+          "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+          "published": "2027-01-02T06:01:22.000Z",
+          "section": "world",
+          "score": 3.91,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.51,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+              "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
+            }
+          ]
+        },
+        {
+          "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+          "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+          "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+          "published": "2027-01-02T02:33:52.000Z",
+          "section": "world",
+          "score": 3.67,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.27,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+              "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup"
+            }
+          ]
+        },
+        {
+          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "published": "2027-01-02T03:28:53.000Z",
+          "section": "world",
+          "score": 3.63,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.33,
             "promoted": [
-              "investigation"
+              "urc"
             ],
-            "demoted": []
+            "demoted": [
+              "analysis:"
+            ]
           },
           "sources": [
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-              "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire"
-            },
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-              "title": "Crans Montana: Swiss bar fire remembered one year on"
+              "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+              "title": "Analysis: Trump reignites Iran war and readies for fight with Congress"
             }
           ]
         },
         {
-          "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-          "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-          "published": "2027-01-01T11:53:42.000Z",
+          "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+          "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+          "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+          "published": "2027-01-02T01:47:25.000Z",
           "section": "world",
-          "score": 5.1,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.89,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-              "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
-            },
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-              "title": "Avalache in Indian Kashmir buries Himalaya village"
-            }
-          ]
-        },
-        {
-          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-          "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-          "published": "2027-01-01T10:41:37.000Z",
-          "section": "world",
-          "score": 5,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1,
-            "recency": 1.78,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-              "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
-            },
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
-              "title": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave"
-            }
-          ]
-        },
-        {
-          "title": "Trump raises Castro family on Cuba",
-          "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-          "summary": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Ca",
-          "published": "2027-01-01T13:03:19.000Z",
-          "section": "world",
-          "score": 4.3,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 2,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-              "title": "Trump raises Castro family on Cuba"
-            }
-          ]
-        },
-        {
-          "title": "In pictures: World rings in new year with spectacular celebrations",
-          "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-          "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-          "published": "2027-01-01T11:47:07.000Z",
-          "section": "world",
-          "score": 4.28,
+          "score": 3.62,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.88,
+            "recency": 1.22,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-              "title": "In pictures: World rings in new year with spectacular celebrations"
+              "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+              "title": "'Elbows up': How Carney's Canada is pushing back against Trump"
             }
           ]
         },
         {
-          "title": "2026 in Review: The year's best sports moments",
-          "link": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
-          "summary": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026",
-          "published": "2027-01-01T12:46:27.000Z",
+          "title": "How Pepsi lost its fizz in the soda wars",
+          "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+          "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+          "published": "2027-01-02T01:07:52.000Z",
           "section": "world",
-          "score": 4.27,
+          "score": 3.59,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.97,
+            "source": 1,
+            "recency": 1.19,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
-              "title": "2026 in Review: The year's best sports moments"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+              "title": "How Pepsi lost its fizz in the soda wars"
             }
           ]
         },
         {
-          "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+          "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+          "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+          "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+          "published": "2027-01-01T22:23:24.000Z",
+          "section": "world",
+          "score": 3.44,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.04,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+              "title": "Kashmir's locals become lifeline for tourists stranded in snowfall"
+            }
+          ]
+        },
+        {
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
           "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
           "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-          "published": "2027-01-01T11:03:29.000Z",
+          "published": "2027-01-01T22:20:53.000Z",
           "section": "world",
-          "score": 4.21,
+          "score": 3.43,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.81,
+            "recency": 1.03,
             "promoted": [],
             "demoted": []
           },
@@ -217,320 +347,162 @@
             {
               "name": "BBC World",
               "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-              "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
+              "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
             }
           ]
         },
         {
-          "title": "Can Japan break China's grip on rare earths?",
-          "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
-          "summary": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry.",
-          "published": "2027-01-01T12:00:00.000Z",
+          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+          "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+          "published": "2027-01-01T21:48:47.000Z",
           "section": "world",
-          "score": 4.2,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.9,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "DW",
-              "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
-              "title": "Can Japan break China's grip on rare earths?"
-            }
-          ]
-        },
-        {
-          "title": "Six civilians killed in Ukraine truce",
-          "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-          "summary": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more lasting de-escalation. Shirli Sitbon reports.",
-          "published": "2027-01-01T11:44:04.000Z",
-          "section": "world",
-          "score": 4.17,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.87,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-              "title": "Six civilians killed in Ukraine truce"
-            }
-          ]
-        },
-        {
-          "title": "14 killed in Israeli strikes on Gaza",
-          "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-          "summary": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister three weeks ago. More than 75,000 Palestinians have been kil",
-          "published": "2027-01-01T11:43:12.000Z",
-          "section": "world",
-          "score": 4.17,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.87,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-              "title": "14 killed in Israeli strikes on Gaza"
-            }
-          ]
-        },
-        {
-          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-          "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-          "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-          "published": "2026-12-31T10:11:44.000Z",
-          "section": "world",
-          "score": 4.03,
+          "score": 3.41,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 0.53,
-            "promoted": [
-              "investigation"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-              "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
-            }
-          ]
-        },
-        {
-          "title": "A geopolitical outlook for 2027",
-          "link": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-          "summary": "To look ahead at what 2027 might bring for Cuba and some of the world's other major conflicts, we're joined by our international affairs commentator Douglas Herbert. From escalating tensions between Washington and Havana, to the prospect of renewed strikes against Iran and the search for a lasting peace in Ukraine, we'll take stock of the key geopolitical flashpoints and what to expect in the year",
-          "published": "2027-01-01T09:29:27.000Z",
-          "section": "world",
-          "score": 3.97,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-              "title": "A geopolitical outlook for 2027"
-            }
-          ]
-        },
-        {
-          "title": "Unifil begins final year in Lebanon",
-          "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-          "summary": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation",
-          "published": "2027-01-01T09:28:48.000Z",
-          "section": "world",
-          "score": 3.97,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-              "title": "Unifil begins final year in Lebanon"
-            }
-          ]
-        },
-        {
-          "title": "The world ushers in 2027 with fireworks and festivities",
-          "link": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
-          "summary": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027.",
-          "published": "2027-01-01T09:27:09.000Z",
-          "section": "world",
-          "score": 3.97,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.67,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
-              "title": "The world ushers in 2027 with fireworks and festivities"
-            }
-          ]
-        },
-        {
-          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-          "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-          "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-          "published": "2027-01-01T06:13:43.000Z",
-          "section": "world",
-          "score": 3.82,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.42,
+            "recency": 1.01,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC World",
-              "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-              "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
+              "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+              "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
             }
           ]
         },
         {
-          "title": "France’s 2027 presidential election has the country and Europe on edge",
-          "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-          "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be decisive well beyond the country’s borders as France's place in Europe and its role on the international stage will be at stake.",
-          "published": "2027-01-01T06:29:22.000Z",
+          "title": "Truck explosion in New York City injures eight people",
+          "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+          "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+          "published": "2027-01-01T20:38:39.000Z",
           "section": "world",
-          "score": 3.74,
+          "score": 3.35,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.44,
+            "source": 1,
+            "recency": 0.95,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "France 24",
-              "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-              "title": "France’s 2027 presidential election has the country and Europe on edge"
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+              "title": "Truck explosion in New York City injures eight people"
+            }
+          ]
+        },
+        {
+          "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+          "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+          "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+          "published": "2027-01-01T19:52:32.000Z",
+          "section": "world",
+          "score": 3.31,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 0.91,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC World",
+              "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+              "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt"
             }
           ]
         }
       ],
-      "dropped": 37
+      "dropped": 11
     },
     {
       "id": "ireland",
       "name": "Ireland",
-      "total": 92,
+      "total": 88,
       "items": [
         {
-          "title": "New Year's Day snow and ice warning issued for parts of Munster",
-          "link": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
-          "summary": "The warning has been issued for Limerick, Tipperary and northern parts of Cork and Waterford.",
-          "published": "2026-12-31T11:35:37.000Z",
+          "title": "Woman critically injured in Co Monaghan road crash",
+          "link": "https://www.irishtimes.com/ireland/2027/01/02/woman-critically-injured-in-co-monaghan-road-crash/",
+          "summary": "Two others, a man and a teenager, taken to hospital following collision on R180 near Carrickmacross on Friday evening",
+          "published": "2027-01-02T10:29:58.000Z",
           "section": "ireland",
-          "score": 6.49,
+          "score": 5.79,
+          "outlets": 3,
+          "reasons": {
+            "corroboration": 2.8,
+            "source": 1.1,
+            "recency": 1.89,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2027/01/02/woman-critically-injured-in-co-monaghan-road-crash/",
+              "title": "Woman critically injured in Co Monaghan road crash"
+            },
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/ulster/2027/0102/1604493-appeal-for-witnesses-after-monaghan-crash/",
+              "title": "Woman in critical condition after Co Monaghan crash"
+            },
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/woman-40s-critical-condition-road-collision-r180-monaghan-7272617-Jan2027/",
+              "title": "Woman (40s) in critical condition after two-car collision in Co Monaghan"
+            }
+          ]
+        },
+        {
+          "title": "Cork County Council bought a house in Limerick, despite knowing it was in the wrong county",
+          "link": "https://www.thejournal.ie/cork-county-council-hpouse-limerick-foi-7272397-Jan2027/",
+          "summary": "Documents released under FOI show that Limerick’s council had expressed no interest in the property.",
+          "published": "2027-01-01T14:23:08.000Z",
+          "section": "ireland",
+          "score": 5.22,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
             "source": 1.1,
-            "recency": 0.57,
+            "recency": 0.7,
             "promoted": [
-              "cork",
-              "munster"
+              "cork"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/met-eireann-snow-warning-7271956-Dec2026/",
-              "title": "New Year's Day snow and ice warning issued for parts of Munster"
+              "link": "https://www.thejournal.ie/cork-county-council-hpouse-limerick-foi-7272397-Jan2027/",
+              "title": "Cork County Council bought a house in Limerick, despite knowing it was in the wrong county"
             },
             {
               "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2026/12/31/snow-and-ice-warning-issued-by-met-eireann-for-four-counties-on-new-years-day/",
-              "title": "Snow and ice warning issued by Met Éireann for four counties on New Year’s Day"
+              "link": "https://www.irishtimes.com/ireland/2027/01/01/cork-county-council-bought-house-in-limerick-despite-knowing-it-was-in-wrong-county/",
+              "title": "Cork County Council bought house in Limerick despite knowing it was in wrong county"
             }
           ]
         },
         {
-          "title": "First babies born in 2027 in Ireland arrive just seconds after midnight",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2027/01/01/first-babies-born-in-2027-in-ireland-arrive-just-seconds-after-midnight/",
-          "summary": "A baby girl was delivered eight seconds after midnight on New Year’s Day at National Maternity Hospital",
-          "published": "2027-01-01T12:42:26.000Z",
+          "title": "Patrick Collison and Stripe deploy financial muscle on US midterms and European think tanks",
+          "link": "https://www.irishtimes.com/ireland/2027/01/02/patrick-collison-and-stripe-deploy-financial-muscle-on-us-midterms-and-european-think-tanks/",
+          "summary": "Irish billionaire donated to cryptocurrency advocate in congressional race",
+          "published": "2027-01-02T06:00:01.000Z",
           "section": "ireland",
-          "score": 5.66,
+          "score": 5.21,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.1,
-            "recency": 1.96,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/social-affairs/2027/01/01/first-babies-born-in-2027-in-ireland-arrive-just-seconds-after-midnight/",
-              "title": "First babies born in 2027 in Ireland arrive just seconds after midnight"
-            }
-          ]
-        },
-        {
-          "title": "Funeral to be held for Amber O’Donoghue following Mayo drowning",
-          "link": "https://www.irishtimes.com/ireland/2027/01/01/funeral-to-be-held-for-amber-odonoghue-following-mayo-drowning/",
-          "summary": "Funeral for student (18) will take place at St Patrick’s Church, Aughagower, at noon",
-          "published": "2027-01-01T10:13:19.000Z",
-          "section": "ireland",
-          "score": 5.64,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.74,
-            "promoted": [
-              "urc"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2027/01/01/funeral-to-be-held-for-amber-odonoghue-following-mayo-drowning/",
-              "title": "Funeral to be held for Amber O’Donoghue following Mayo drowning"
-            }
-          ]
-        },
-        {
-          "title": "Passport applications expected to rise in 2027 after almost 950,000 issued in 2026",
-          "link": "https://www.irishtimes.com/ireland/2027/01/01/passport-applications-rise-expected-in-2027-after-almost-950000-passports-issued-in-2026/",
-          "summary": "Projected 25% increase in applications could see 2027 overtake previous record of 1.1m passports being issued",
-          "published": "2027-01-01T00:01:00.000Z",
-          "section": "ireland",
-          "score": 5.57,
-          "outlets": 2,
-          "reasons": {
-            "corroboration": 2.22,
-            "source": 1.1,
-            "recency": 1.05,
+            "recency": 1.51,
             "promoted": [
               "irish"
             ],
@@ -539,53 +511,23 @@
           "sources": [
             {
               "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/2027/01/01/passport-applications-rise-expected-in-2027-after-almost-950000-passports-issued-in-2026/",
-              "title": "Passport applications expected to rise in 2027 after almost 950,000 issued in 2026"
-            },
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2027/0101/1604438-one-million-passports-issued-ireland/",
-              "title": "Almost 1 million Irish passports issued in 2026"
+              "link": "https://www.irishtimes.com/ireland/2027/01/02/patrick-collison-and-stripe-deploy-financial-muscle-on-us-midterms-and-european-think-tanks/",
+              "title": "Patrick Collison and Stripe deploy financial muscle on US midterms and European think tanks"
             }
           ]
         },
         {
-          "title": "'Sad year' - 175 deaths recorded from collisions in 2026",
-          "link": "https://www.rte.ie/news/ireland/2027/0101/1604461-road-deaths/",
-          "summary": "There were 10 fewer deaths on Irish roads in 2026 than in the previous year, but the number of young people involved in fatal collisions is \"particularly devastating\", according to the RSA.",
-          "published": "2027-01-01T12:32:50.000Z",
+          "title": "‘People are afraid’: Does one of Ireland’s poorest areas need a 50-year rescue plan?",
+          "link": "https://www.irishtimes.com/ireland/social-affairs/2027/01/02/people-are-afraid-does-one-of-irelands-poorest-areas-need-a-50-year-plan/",
+          "summary": "A retired senior garda believes Darndale in north Dublin – plagued by poverty and antisocial behaviour – requires a multigenerational plan",
+          "published": "2027-01-02T06:00:00.000Z",
           "section": "ireland",
-          "score": 5.55,
+          "score": 5.21,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.95,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/ireland/2027/0101/1604461-road-deaths/",
-              "title": "'Sad year' - 175 deaths recorded from collisions in 2026"
-            }
-          ]
-        },
-        {
-          "title": "UK law creating 'smoke-free generation' comes into force",
-          "link": "https://www.rte.ie/news/2027/0101/1604460-smoking-law-uk/",
-          "summary": "A new law enters into force across the UK, including Northern Ireland, aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes.",
-          "published": "2027-01-01T12:21:25.000Z",
-          "section": "ireland",
-          "score": 5.53,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.93,
+            "source": 1.1,
+            "recency": 1.51,
             "promoted": [
               "ireland"
             ],
@@ -593,24 +535,49 @@
           },
           "sources": [
             {
-              "name": "RTÉ",
-              "link": "https://www.rte.ie/news/2027/0101/1604460-smoking-law-uk/",
-              "title": "UK law creating 'smoke-free generation' comes into force"
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/social-affairs/2027/01/02/people-are-afraid-does-one-of-irelands-poorest-areas-need-a-50-year-plan/",
+              "title": "‘People are afraid’: Does one of Ireland’s poorest areas need a 50-year rescue plan?"
             }
           ]
         },
         {
-          "title": "‘Better than staying in the local pub’: Thousands ring in 2027 at Dublin Castle gig",
-          "link": "https://www.irishtimes.com/ireland/dublin/2027/01/01/better-than-staying-in-the-local-pub-thousands-ring-in-2027-at-dublin-castle-gig/",
-          "summary": "Concertgoers from home and abroad descend on the capital to ring in the new year",
-          "published": "2027-01-01T08:47:08.000Z",
+          "title": "The return of the Drumcree impasse – ‘it is seared on the soul of both communities’",
+          "link": "https://www.irishtimes.com/ireland/2027/01/02/the-return-of-the-drumcree-impasse-it-is-seared-on-the-soul-of-both-communities/",
+          "summary": "Sinn Féin’s involvement in summer standoff shows unionists ‘they would not be respected, there would be no equality’ in a united Ireland, says MP Carla Lockhart",
+          "published": "2027-01-02T06:00:00.000Z",
           "section": "ireland",
-          "score": 5.32,
+          "score": 5.21,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.1,
-            "recency": 1.62,
+            "recency": 1.51,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Irish Times",
+              "link": "https://www.irishtimes.com/ireland/2027/01/02/the-return-of-the-drumcree-impasse-it-is-seared-on-the-soul-of-both-communities/",
+              "title": "The return of the Drumcree impasse – ‘it is seared on the soul of both communities’"
+            }
+          ]
+        },
+        {
+          "title": "Pregnant women being transferred from Dublin to Cork because of bed shortage for newborns",
+          "link": "https://www.irishtimes.com/ireland/2027/01/02/pregnant-women-being-transferred-from-dublin-to-cork-because-of-bed-shortage-for-newborns/",
+          "summary": "Rotunda Hospital short of staff, with birth rate continuing to escalate, says master",
+          "published": "2027-01-02T06:00:00.000Z",
+          "section": "ireland",
+          "score": 5.21,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 1.51,
             "promoted": [
               "dublin"
             ],
@@ -619,23 +586,73 @@
           "sources": [
             {
               "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/dublin/2027/01/01/better-than-staying-in-the-local-pub-thousands-ring-in-2027-at-dublin-castle-gig/",
-              "title": "‘Better than staying in the local pub’: Thousands ring in 2027 at Dublin Castle gig"
+              "link": "https://www.irishtimes.com/ireland/2027/01/02/pregnant-women-being-transferred-from-dublin-to-cork-because-of-bed-shortage-for-newborns/",
+              "title": "Pregnant women being transferred from Dublin to Cork because of bed shortage for newborns"
             }
           ]
         },
         {
-          "title": "172 people killed on Irish roads last year, with cyclist deaths at highest level since 2007",
-          "link": "https://www.thejournal.ie/road-deaths-cyclists-2026-7272341-Jan2027/",
-          "summary": "Almost one in four people who lost their lives on Irish roads in 2026 were aged between 16 and 25.",
-          "published": "2027-01-01T12:02:51.000Z",
+          "title": "4 big issues facing Irish agriculture in 2027",
+          "link": "https://www.rte.ie/news/business/2027/0102/1604433-4-big-issues-facing-irish-agriculture-in-2027/",
+          "summary": "Aengus Cox examines the four big issues facing Irish agriculture in 2027.",
+          "published": "2027-01-02T07:00:05.000Z",
           "section": "ireland",
-          "score": 5.2,
+          "score": 5.19,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.59,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RTÉ",
+              "link": "https://www.rte.ie/news/business/2027/0102/1604433-4-big-issues-facing-irish-agriculture-in-2027/",
+              "title": "4 big issues facing Irish agriculture in 2027"
+            }
+          ]
+        },
+        {
+          "title": "The 9 at 9: Saturday",
+          "link": "https://www.thejournal.ie/9-at-9-saturday-232-7272624-Jan2027/",
+          "summary": "US and Israel launch new strikes on Iran, TU Dublin startup goes bust and New Year truce between Ukraine and Russia ends.",
+          "published": "2027-01-02T09:01:50.000Z",
+          "section": "ireland",
+          "score": 5.05,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.7,
-            "recency": 1.9,
+            "recency": 1.75,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/9-at-9-saturday-232-7272624-Jan2027/",
+              "title": "The 9 at 9: Saturday"
+            }
+          ]
+        },
+        {
+          "title": "The activist using guerrilla tactics to get strangers to speak as Gaeilge",
+          "link": "https://www.thejournal.ie/aine-gallagher-irish-language-7259720-Jan2027/",
+          "summary": "Armed with an espresso cup filled with Irish words, Áine Gallagher is on a mission to get people to use the Irish language.",
+          "published": "2027-01-02T08:00:38.000Z",
+          "section": "ireland",
+          "score": 4.97,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.7,
+            "recency": 1.67,
             "promoted": [
               "irish"
             ],
@@ -644,99 +661,49 @@
           "sources": [
             {
               "name": "TheJournal.ie",
-              "link": "https://www.thejournal.ie/road-deaths-cyclists-2026-7272341-Jan2027/",
-              "title": "172 people killed on Irish roads last year, with cyclist deaths at highest level since 2007"
+              "link": "https://www.thejournal.ie/aine-gallagher-irish-language-7259720-Jan2027/",
+              "title": "The activist using guerrilla tactics to get strangers to speak as Gaeilge"
             }
           ]
         },
         {
-          "title": "Ryanair plans 10 new routes from Republic as regulator cuts charges",
-          "link": "https://www.irishtimes.com/transport/2027/01/01/ryanair-plans-10-new-routes-from-republic-as-regulator-cuts-charges/",
-          "summary": "Passengers face higher fares as oil prices and EU carbon taxes add to costs, Michael O’Leary warns",
-          "published": "2027-01-01T06:00:01.000Z",
+          "title": "€1.3m Enterprise Ireland funding wiped out as TU Dublin startup goes bust",
+          "link": "https://www.thejournal.ie/tu-dublin-startup-taxpayer-loss-linc-collaboratory-7239879-Jan2027/",
+          "summary": "LINC Collaboratory focused on cybersecurity and AI, but went out of business ‘due to market changes’.",
+          "published": "2027-01-02T00:05:56.000Z",
           "section": "ireland",
-          "score": 5.11,
+          "score": 4.43,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.41,
+            "source": 0.7,
+            "recency": 1.13,
             "promoted": [
-              "carbon tax"
+              "ireland"
             ],
             "demoted": []
           },
           "sources": [
             {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/transport/2027/01/01/ryanair-plans-10-new-routes-from-republic-as-regulator-cuts-charges/",
-              "title": "Ryanair plans 10 new routes from Republic as regulator cuts charges"
-            }
-          ]
-        },
-        {
-          "title": "Apprenticeship scheme is changing minds and ensuring more opportunities for Travellers",
-          "link": "https://www.irishtimes.com/ireland/social-affairs/2027/01/01/apprenticeship-scheme-is-changing-minds-and-ensuring-more-opportunities-for-travellers/",
-          "summary": "Irish Traveller Movement says shift in employer attitudes remains slow but grants provided by programme making a real difference",
-          "published": "2027-01-01T06:00:00.000Z",
-          "section": "ireland",
-          "score": 5.11,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 1.41,
-            "promoted": [
-              "irish"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Irish Times",
-              "link": "https://www.irishtimes.com/ireland/social-affairs/2027/01/01/apprenticeship-scheme-is-changing-minds-and-ensuring-more-opportunities-for-travellers/",
-              "title": "Apprenticeship scheme is changing minds and ensuring more opportunities for Travellers"
+              "name": "TheJournal.ie",
+              "link": "https://www.thejournal.ie/tu-dublin-startup-taxpayer-loss-linc-collaboratory-7239879-Jan2027/",
+              "title": "€1.3m Enterprise Ireland funding wiped out as TU Dublin startup goes bust"
             }
           ]
         }
       ],
-      "dropped": 82
+      "dropped": 78
     },
     {
       "id": "uk",
       "name": "United Kingdom",
-      "total": 18,
+      "total": 17,
       "items": [
         {
-          "title": "A lost industry and passion knitted together on an island",
-          "link": "https://www.bbc.co.uk/news/articles/cw7vv5q3qg9lo?at_medium=RSS&at_campaign=rss",
-          "summary": "Ulster University students are helping to showcase Rathlin wool as \"agricultural waste\" from the island is used in their work.",
-          "published": "2027-01-01T06:08:51.000Z",
-          "section": "uk",
-          "score": 5.22,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.42,
-            "promoted": [
-              "ulster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cw7vv5q3qg9lo?at_medium=RSS&at_campaign=rss",
-              "title": "A lost industry and passion knitted together on an island"
-            }
-          ]
-        },
-        {
-          "title": "Storm Eric brings snow and ice warnings for parts of UK",
+          "title": "Storm Eric brings snow and ice for parts of the UK",
           "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-          "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-          "published": "2027-01-01T12:47:33.000Z",
+          "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+          "published": "2027-01-02T11:21:44.000Z",
           "section": "uk",
           "score": 4.37,
           "outlets": 1,
@@ -751,38 +718,61 @@
             {
               "name": "BBC UK",
               "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-              "title": "Storm Eric brings snow and ice warnings for parts of UK"
+              "title": "Storm Eric brings snow and ice for parts of the UK"
             }
           ]
         },
         {
-          "title": "Stop young people being 'left behind', archbishop says in new year speech",
-          "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-          "summary": "Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment.",
-          "published": "2027-01-01T12:40:49.000Z",
+          "title": "Middle East conflict could tip world closer to recession, economist warns",
+          "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+          "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+          "published": "2027-01-02T10:51:56.000Z",
           "section": "uk",
-          "score": 4.36,
+          "score": 4.32,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.96,
+            "recency": 1.92,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-              "title": "Stop young people being 'left behind', archbishop says in new year speech"
+              "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+              "title": "Middle East conflict could tip world closer to recession, economist warns"
             }
           ]
         },
         {
-          "title": "Second teen charged with 17-year-old's murder",
-          "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
-          "summary": "Archie Cruxton was found with stab wounds following a single-car crash in south-east London.",
-          "published": "2027-01-01T11:16:08.000Z",
+          "title": "Arrests after 52 dogs stolen from research site",
+          "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+          "summary": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+          "published": "2027-01-02T10:39:16.000Z",
+          "section": "uk",
+          "score": 4.3,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.9,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC UK",
+              "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+              "title": "Arrests after 52 dogs stolen from research site"
+            }
+          ]
+        },
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "published": "2027-01-02T09:57:02.000Z",
           "section": "uk",
           "score": 4.23,
           "outlets": 1,
@@ -796,207 +786,205 @@
           "sources": [
             {
               "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cqwyyn9dxj82o?at_medium=RSS&at_campaign=rss",
-              "title": "Second teen charged with 17-year-old's murder"
+              "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+              "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
             }
           ]
         },
         {
-          "title": "Energy bills rise for millions as price cap jumps by 26%",
-          "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-          "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-          "published": "2027-01-01T10:43:50.000Z",
+          "title": "Man, 79, stabbed to death in Brixton",
+          "link": "https://www.bbc.co.uk/news/articles/cmn99jqdp9y0o?at_medium=RSS&at_campaign=rss",
+          "summary": "A 58-year-old man believed to be known to the victim was arrested on suspicion of murder.",
+          "published": "2027-01-02T09:34:45.000Z",
           "section": "uk",
-          "score": 4.18,
+          "score": 4.2,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.78,
+            "recency": 1.8,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-              "title": "Energy bills rise for millions as price cap jumps by 26%"
+              "link": "https://www.bbc.co.uk/news/articles/cmn99jqdp9y0o?at_medium=RSS&at_campaign=rss",
+              "title": "Man, 79, stabbed to death in Brixton"
             }
           ]
         },
         {
-          "title": "Lee Rigby killer accused of prison officer attack",
-          "link": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo?at_medium=RSS&at_campaign=rss",
-          "summary": "Michael Adebolajo appears in court charged with attacking an officer at HMP Full Sutton, near York.",
-          "published": "2027-01-01T09:57:34.000Z",
+          "title": "Zircon: The spy satellite story that brought police to BBC Scotland",
+          "link": "https://www.bbc.co.uk/news/articles/c60732v8z0jmo?at_medium=RSS&at_campaign=rss",
+          "summary": "Forty years on, journalist Duncan Campbell remembers the reaction when he revealed the existence of a secret spy satellite.",
+          "published": "2027-01-02T09:28:57.000Z",
           "section": "uk",
-          "score": 4.11,
+          "score": 4.19,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.71,
+            "recency": 1.79,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "BBC UK",
-              "link": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo?at_medium=RSS&at_campaign=rss",
-              "title": "Lee Rigby killer accused of prison officer attack"
+              "link": "https://www.bbc.co.uk/news/articles/c60732v8z0jmo?at_medium=RSS&at_campaign=rss",
+              "title": "Zircon: The spy satellite story that brought police to BBC Scotland"
             }
           ]
         }
       ],
-      "dropped": 12
+      "dropped": 11
     },
     {
       "id": "us",
       "name": "United States",
-      "total": 30,
+      "total": 28,
       "items": [
         {
-          "title": "The growing problem of fabricated scientific research",
-          "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
-          "summary": "In 2026, thousands of scientific papers were pulled after investigations found fabricated data. A report from the National Academies of Sciences noted that, according to one analysis, approximately 6% of publications are likely fake, and 15% have \"suspicious origins.\" William Brangham spoke with Brian Nosek, a University of Virginia professor and executive director of the Center for Open Science.",
-          "published": "2026-12-31T23:40:11.000Z",
+          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+          "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+          "summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+          "published": "2027-01-02T10:00:00.000Z",
           "section": "us",
-          "score": 4.43,
+          "score": 4.14,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.03,
-            "promoted": [
-              "investigation"
-            ],
+            "recency": 1.84,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+              "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ"
+            }
+          ]
+        },
+        {
+          "title": "What to do if you're having trouble getting your estrogen patch",
+          "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+          "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.<strong> </strong>",
+          "published": "2027-01-02T10:00:00.000Z",
+          "section": "us",
+          "score": 4.14,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.84,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+              "title": "What to do if you're having trouble getting your estrogen patch"
+            }
+          ]
+        },
+        {
+          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+          "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+          "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+          "published": "2027-01-02T03:38:24.000Z",
+          "section": "us",
+          "score": 3.64,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.34,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "NPR",
+              "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+              "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment"
+            }
+          ]
+        },
+        {
+          "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+          "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+          "summary": "The strikes marked a return to major operations after a months-long lull in the 10-month-old conflict.",
+          "published": "2027-01-02T02:25:34.000Z",
+          "section": "us",
+          "score": 3.56,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 1.26,
+            "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "PBS NewsHour",
-              "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
-              "title": "The growing problem of fabricated scientific research"
+              "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+              "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran"
             }
           ]
         },
         {
-          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-          "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-          "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-          "published": "2027-01-01T12:23:19.000Z",
+          "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+          "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+          "published": "2027-01-02T01:13:46.000Z",
           "section": "us",
-          "score": 4.23,
+          "score": 3.49,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.93,
+            "recency": 1.19,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "NPR",
-              "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-              "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead"
+              "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+              "title": "Rose Bowl Game postponed as severe weather pummels Southern California"
             }
           ]
         },
         {
-          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-          "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-          "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
-          "published": "2027-01-01T11:50:49.000Z",
+          "title": "New U.S. and Israeli strikes on Iran put regional allies on edge",
+          "link": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+          "summary": "President Trump said the U.S. launched a new \"missile, aerial and drone attack\" in Iran on Friday. An Iranian news agency reports there were three explosions heard in Mashhad, Iran. Other reports indicated there were several explosions heard in central Tehran. William Brangham discussed the latest with former State Department official Alan Eyre, who focused on Iran.",
+          "published": "2027-01-01T23:56:36.000Z",
           "section": "us",
-          "score": 4.18,
+          "score": 3.42,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.88,
+            "recency": 1.12,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "NPR",
-              "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-              "title": "Pope urges peace and salvation for world dominated by 'worship of power'"
-            }
-          ]
-        },
-        {
-          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-          "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
-          "published": "2027-01-01T09:17:40.000Z",
-          "section": "us",
-          "score": 3.96,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.66,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-              "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting"
-            }
-          ]
-        },
-        {
-          "title": "New year, new chapter",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-          "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-          "published": "2027-01-01T09:17:05.000Z",
-          "section": "us",
-          "score": 3.96,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.66,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-              "title": "New year, new chapter"
-            }
-          ]
-        },
-        {
-          "title": "Morning news brief",
-          "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-          "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
-          "published": "2027-01-01T09:03:42.000Z",
-          "section": "us",
-          "score": 3.94,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.9,
-            "recency": 1.64,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "NPR",
-              "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-              "title": "Morning news brief"
+              "name": "PBS NewsHour",
+              "link": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
+              "title": "New U.S. and Israeli strikes on Iran put regional allies on edge"
             }
           ]
         }
       ],
-      "dropped": 24
+      "dropped": 22
     },
     {
       "id": "carbon",
@@ -1004,17 +992,40 @@
       "total": 3,
       "items": [
         {
+          "title": "Can Plant-Based Meat Make a Comeback?",
+          "link": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/",
+          "summary": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring. But within a few years, it all toppled, in part because of high costs and slumping consumer demand. The stock crashed. The company restructured this year, dropping “meat” from its name. The company’s fortunes […]",
+          "published": "2027-01-02T10:00:00.000Z",
+          "section": "carbon",
+          "score": 4.04,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 1.84,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "Inside Climate",
+              "link": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/",
+              "title": "Can Plant-Based Meat Make a Comeback?"
+            }
+          ]
+        },
+        {
           "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
           "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
           "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 appeared first on Carbon Brief .",
           "published": "2027-01-01T06:00:00.000Z",
           "section": "carbon",
-          "score": 4.11,
+          "score": 3.16,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.3,
-            "recency": 1.41,
+            "recency": 0.46,
             "promoted": [],
             "demoted": []
           },
@@ -1032,12 +1043,12 @@
           "summary": "Although Democrats will take control of Congress in January with commanding majorities—in the House, their largest in 30 years—climate action leaders in the Capitol are largely setting their sights on environmental legislation that can gain Republican support. The reason is partly pragmatic: President Donald Trump will maintain veto power, and Democrats won’t have the two-third […]",
           "published": "2027-01-01T10:00:00.000Z",
           "section": "carbon",
-          "score": 3.92,
+          "score": 2.76,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 1.72,
+            "recency": 0.56,
             "promoted": [],
             "demoted": []
           },
@@ -1046,29 +1057,6 @@
               "name": "Inside Climate",
               "link": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/",
               "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027"
-            }
-          ]
-        },
-        {
-          "title": "The Caviar Industry’s Criminal Underbelly",
-          "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
-          "summary": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. But the permits weren’t about pursuing scientific research at all. They were cover for a poaching ring hunting the world’s most exclusive delicacy: wild caviar. In May […]",
-          "published": "2026-12-31T10:00:00.000Z",
-          "section": "carbon",
-          "score": 2.72,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.52,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "Inside Climate",
-              "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
-              "title": "The Caviar Industry’s Criminal Underbelly"
             }
           ]
         }
@@ -1086,12 +1074,12 @@
           "summary": "Six Nations rivals Ireland, France and Italy will provide England with their pre-Rugby World Cup 2027 opposition, with all three matches being played at Allianz Stadium in London.",
           "published": "2027-01-01T10:23:31.000Z",
           "section": "rugby",
-          "score": 8.27,
+          "score": 7.09,
           "outlets": 2,
           "reasons": {
             "corroboration": 2.22,
             "source": 1,
-            "recency": 1.75,
+            "recency": 0.57,
             "promoted": [
               "ireland",
               "italy",
@@ -1113,27 +1101,28 @@
           ]
         },
         {
-          "title": "Sell-out crowd to watch Cheslin Kolbe's long-awaited return for the Stormers",
-          "link": "https://www.rugbypass.com/news/sell-out-crowd-to-watch-cheslin-kolbes-long-awaited-return-for-the-stormers/",
-          "summary": "This weekend will see the biggest attendance of the season in the URC as the South African sides return to action.",
-          "published": "2027-01-01T10:01:23.000Z",
+          "title": "Gregor Brown agrees to summer move to Edinburgh from Glasgow",
+          "link": "https://www.rugbypass.com/news/gregor-brown-agrees-to-summer-move-to-edinburgh-from-glasgow/",
+          "summary": "Edinburgh have lined up the signing of versatile British and Irish Lions forward Gregor Brown on a two-year deal.",
+          "published": "2027-01-01T22:23:00.000Z",
           "section": "rugby",
-          "score": 5.42,
+          "score": 5.93,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.72,
+            "recency": 1.03,
             "promoted": [
-              "urc"
+              "irish",
+              "british and irish lions"
             ],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/sell-out-crowd-to-watch-cheslin-kolbes-long-awaited-return-for-the-stormers/",
-              "title": "Sell-out crowd to watch Cheslin Kolbe's long-awaited return for the Stormers"
+              "link": "https://www.rugbypass.com/news/gregor-brown-agrees-to-summer-move-to-edinburgh-from-glasgow/",
+              "title": "Gregor Brown agrees to summer move to Edinburgh from Glasgow"
             }
           ]
         },
@@ -1143,12 +1132,12 @@
           "summary": "Dragons aim to keep hitting milestones in their progress under Filo Tiatia in the United Rugby Championship (URC).",
           "published": "2027-01-01T08:28:48.000Z",
           "section": "rugby",
-          "score": 5.39,
+          "score": 4.32,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1,
-            "recency": 1.59,
+            "recency": 0.52,
             "promoted": [
               "urc"
             ],
@@ -1163,81 +1152,58 @@
           ]
         },
         {
-          "title": "Augustus returns to face Leinster - URC team news",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss",
-          "summary": "Ulster back row Juarno Augustus will make his first appearance since October after being named to start against Leinster in the URC on Saturday.",
-          "published": "2026-12-31T14:29:36.000Z",
+          "title": "'He’s Gloucester born and bred and the City loves home-bred players'",
+          "link": "https://www.rugbypass.com/news/george-skivington-plays-down-gloucesters-win-and-will-knights-four-try-haul/",
+          "summary": "Gloucester head coach George Skivington refused to get carried away with either his side’s performance or their four-try hero Will Knight as they dismantled Bristol 34-5.",
+          "published": "2027-01-02T11:26:04.000Z",
           "section": "rugby",
-          "score": 4.45,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 0.65,
-            "promoted": [
-              "leinster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss",
-              "title": "Augustus returns to face Leinster - URC team news"
-            }
-          ]
-        },
-        {
-          "title": "Glasgow's Brown agrees shock Edinburgh move",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no?at_medium=RSS&at_campaign=rss",
-          "summary": "Gregor Brown looked to be heading to France, but the Glasgow Warriors forward has instead agreed to join Scottish rivals Edinburgh.",
-          "published": "2027-01-01T12:17:38.000Z",
-          "section": "rugby",
-          "score": 4.32,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1,
-            "recency": 1.92,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm5yygedxn7no?at_medium=RSS&at_campaign=rss",
-              "title": "Glasgow's Brown agrees shock Edinburgh move"
-            }
-          ]
-        },
-        {
-          "title": "George McGuigan to make milestone appearance as Newcastle host Harlequins",
-          "link": "https://www.rugbypass.com/news/george-mcguigan-to-make-milestone-appearance-as-newcastle-host-harlequins/",
-          "summary": "The hooker has crossed for 57 tries during his three spells with the PREM's bottom-of-the-table club, and forms part of a team showing three changes from the one which faced Bristol Bears on Boxing Day.",
-          "published": "2027-01-01T12:08:32.000Z",
-          "section": "rugby",
-          "score": 4.21,
+          "score": 4.27,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.91,
+            "recency": 1.97,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/george-mcguigan-to-make-milestone-appearance-as-newcastle-host-harlequins/",
-              "title": "George McGuigan to make milestone appearance as Newcastle host Harlequins"
+              "link": "https://www.rugbypass.com/news/george-skivington-plays-down-gloucesters-win-and-will-knights-four-try-haul/",
+              "title": "'He’s Gloucester born and bred and the City loves home-bred players'"
             }
           ]
         },
         {
-          "title": "Will 2027 finally see a new name on the Rugby World Cup?",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-          "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
-          "published": "2027-01-01T08:54:41.000Z",
+          "title": "Sell-out crowd to watch Cheslin Kolbe's long-awaited return for the Stormers",
+          "link": "https://www.rugbypass.com/news/sell-out-crowd-to-watch-cheslin-kolbes-long-awaited-return-for-the-stormers/",
+          "summary": "This weekend will see the biggest attendance of the season in the URC as the South African sides return to action.",
+          "published": "2027-01-01T10:01:23.000Z",
+          "section": "rugby",
+          "score": 4.26,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.9,
+            "recency": 0.56,
+            "promoted": [
+              "urc"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RugbyPass",
+              "link": "https://www.rugbypass.com/news/sell-out-crowd-to-watch-cheslin-kolbes-long-awaited-return-for-the-stormers/",
+              "title": "Sell-out crowd to watch Cheslin Kolbe's long-awaited return for the Stormers"
+            }
+          ]
+        },
+        {
+          "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+          "summary": "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process.",
+          "published": "2027-01-02T07:31:00.000Z",
           "section": "rugby",
           "score": 4.03,
           "outlets": 1,
@@ -1251,31 +1217,54 @@
           "sources": [
             {
               "name": "BBC Rugby Union",
-              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
-              "title": "Will 2027 finally see a new name on the Rugby World Cup?"
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+              "title": "Babysitters & nappy-changing owner - England captain's rugby return"
             }
           ]
         },
         {
-          "title": "Dylan Richardson and D’arcy Rae start as Edinburgh bid to end losing run",
-          "link": "https://www.rugbypass.com/news/dylan-richardson-and-darcy-rae-start-as-edinburgh-bid-to-end-losing-run/",
-          "summary": "Dylan Richardson and D’arcy Rae have been added to Edinburgh’s front row as they bid to end a three-game losing streak at home to Benetton on Saturday.",
-          "published": "2026-12-31T21:37:44.000Z",
+          "title": "Four-try Knight shines as Gloucester beat Bristol in snow",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+          "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+          "published": "2027-01-01T23:06:34.000Z",
           "section": "rugby",
-          "score": 3.23,
+          "score": 3.47,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.07,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "BBC Rugby Union",
+              "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
+              "title": "Four-try Knight shines as Gloucester beat Bristol in snow"
+            }
+          ]
+        },
+        {
+          "title": "Shining Knight caps brilliant start to 2027 for Gloucester",
+          "link": "https://www.rugbypass.com/news/a-knight-to-remember-as-gloucester-wing-will-leads-rout-of-bristol/",
+          "summary": "Gloucester wing Will Knight had a night to remember with four tries as his side convincingly won a West Country derby before a sold-out crowd at Kingsholm.",
+          "published": "2027-01-01T22:35:30.000Z",
+          "section": "rugby",
+          "score": 3.35,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 0.93,
+            "recency": 1.05,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "RugbyPass",
-              "link": "https://www.rugbypass.com/news/dylan-richardson-and-darcy-rae-start-as-edinburgh-bid-to-end-losing-run/",
-              "title": "Dylan Richardson and D’arcy Rae start as Edinburgh bid to end losing run"
+              "link": "https://www.rugbypass.com/news/a-knight-to-remember-as-gloucester-wing-will-leads-rout-of-bristol/",
+              "title": "Shining Knight caps brilliant start to 2027 for Gloucester"
             }
           ]
         }
@@ -1285,20 +1274,45 @@
     {
       "id": "sport",
       "name": "Other sport",
-      "total": 17,
+      "total": 18,
       "items": [
         {
-          "title": "The GAA fixture and TV-streaming details for the opening 2027 weekend",
-          "link": "https://www.the42.ie/gaa-fixtures-this-weekend-7269233-Jan2027/",
-          "summary": "All-Ireland club semi-finals and pre-season league games down for decision.",
-          "published": "2027-01-01T06:45:23.000Z",
+          "title": "'And that’s why we will always be successful' - The start of the modern age of Cross",
+          "link": "https://www.the42.ie/cuala-crossmaglen-all-ireland-semi-final-7272459-Jan2027/",
+          "summary": "Crossmaglen is a relatively large club in Armagh but are dwarfed by the size of Dublin opponents. It’s a story that will always fascinate.",
+          "published": "2027-01-02T07:30:29.000Z",
           "section": "sport",
-          "score": 5.46,
+          "score": 5.63,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.46,
+            "recency": 1.63,
+            "promoted": [
+              "dublin"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "The 42",
+              "link": "https://www.the42.ie/cuala-crossmaglen-all-ireland-semi-final-7272459-Jan2027/",
+              "title": "'And that’s why we will always be successful' - The start of the modern age of Cross"
+            }
+          ]
+        },
+        {
+          "title": "Book club, having the chats and a cultural reset - what the Mayo sports psych did",
+          "link": "https://www.the42.ie/dr-rachel-sheehan-mayo-sports-psychologist-7272123-Jan2027/",
+          "summary": "Curses and cures never featured as Mayo pulled together to band as one and win their first All-Ireland in 75 years.",
+          "published": "2027-01-02T07:00:27.000Z",
+          "section": "sport",
+          "score": 5.59,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.4,
+            "recency": 1.59,
             "promoted": [
               "ireland"
             ],
@@ -1307,23 +1321,48 @@
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/gaa-fixtures-this-weekend-7269233-Jan2027/",
-              "title": "The GAA fixture and TV-streaming details for the opening 2027 weekend"
+              "link": "https://www.the42.ie/dr-rachel-sheehan-mayo-sports-psychologist-7272123-Jan2027/",
+              "title": "Book club, having the chats and a cultural reset - what the Mayo sports psych did"
             }
           ]
         },
         {
-          "title": "'The manner we lost, it is heartbreaking' - Clare seek to move on from 2026 exit",
-          "link": "https://www.the42.ie/diarmuid-ryan-7272133-Jan2027/",
-          "summary": "Diarmuid Ryan says Banner want to build on All-Ireland semi-final defeat to Limerick, starting this weekend in Tulla.",
-          "published": "2027-01-01T06:20:35.000Z",
+          "title": "14 Irish internationals who could be on the move this January",
+          "link": "https://www.the42.ie/14-irish-internationals-who-could-be-on-the-move-this-january-7272420-Jan2027/",
+          "summary": "Jack Moylan and others who may be set for pastures new.",
+          "published": "2027-01-01T20:08:33.000Z",
           "section": "sport",
-          "score": 5.43,
+          "score": 4.93,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.4,
-            "recency": 1.43,
+            "recency": 0.93,
+            "promoted": [
+              "irish"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "The 42",
+              "link": "https://www.the42.ie/14-irish-internationals-who-could-be-on-the-move-this-january-7272420-Jan2027/",
+              "title": "14 Irish internationals who could be on the move this January"
+            }
+          ]
+        },
+        {
+          "title": "Ireland's Manning hits brilliant double as Southampton boost promotion hopes",
+          "link": "https://www.the42.ie/irelands-manning-hits-brilliant-double-as-southampton-boost-championship-promotion-hopes-7272477-Jan2027/",
+          "summary": "Eiran Cashin was also among the Irish scorers across the water today.",
+          "published": "2027-01-01T17:43:01.000Z",
+          "section": "sport",
+          "score": 4.82,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.4,
+            "recency": 0.82,
             "promoted": [
               "ireland"
             ],
@@ -1332,204 +1371,131 @@
           "sources": [
             {
               "name": "The 42",
-              "link": "https://www.the42.ie/diarmuid-ryan-7272133-Jan2027/",
-              "title": "'The manner we lost, it is heartbreaking' - Clare seek to move on from 2026 exit"
-            }
-          ]
-        },
-        {
-          "title": "Our 27 (completely serious) predictions for the 2027 League of Ireland season",
-          "link": "https://www.the42.ie/2027-league-of-ireland-predictions-7269291-Jan2027/",
-          "summary": "From the not-quite-sublime to the completely surreal, The Beat casts an eye on the year to come.",
-          "published": "2027-01-01T06:00:25.000Z",
-          "section": "sport",
-          "score": 5.41,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.4,
-            "recency": 1.41,
-            "promoted": [
-              "ireland"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "The 42",
-              "link": "https://www.the42.ie/2027-league-of-ireland-predictions-7269291-Jan2027/",
-              "title": "Our 27 (completely serious) predictions for the 2027 League of Ireland season"
-            }
-          ]
-        },
-        {
-          "title": "Bundee Aki back on the starting grid for Munster's visit to Connacht",
-          "link": "https://www.the42.ie/munster-connacht-team-news-interpros-7272059-Dec2026/",
-          "summary": "Ross Thompson to make his first start for Munster.",
-          "published": "2026-12-31T14:44:33.000Z",
-          "section": "sport",
-          "score": 4.86,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.4,
-            "recency": 0.66,
-            "promoted": [
-              "munster"
-            ],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "The 42",
-              "link": "https://www.the42.ie/munster-connacht-team-news-interpros-7272059-Dec2026/",
-              "title": "Bundee Aki back on the starting grid for Munster's visit to Connacht"
+              "link": "https://www.the42.ie/irelands-manning-hits-brilliant-double-as-southampton-boost-championship-promotion-hopes-7272477-Jan2027/",
+              "title": "Ireland's Manning hits brilliant double as Southampton boost promotion hopes"
             }
           ]
         }
       ],
-      "dropped": 13
+      "dropped": 14
     },
     {
       "id": "culture",
       "name": "Film and books",
-      "total": 6,
+      "total": 5,
       "items": [
         {
-          "title": "Ring in the New Year with The Power of Forgiveness",
-          "link": "https://www.rogerebert.com/chazs-blog/ring-in-the-new-year-with-the-power-of-forgiveness",
-          "summary": "Chaz rings in the new year with her podcast appearance about the power of forgiveness and compassion.",
-          "published": "2026-12-31T15:37:26.000Z",
+          "title": "Happy New Year from Chaz Ebert and Everyone at RogerEbert.com: A Recap of 2026",
+          "link": "https://www.rogerebert.com/features/happy-new-year-from-chaz-ebert-and-everyone-at-rogerebert-com-a-recap-of-2026",
+          "summary": "A look back at all the wonderful work our writers and editors did in 2026.",
+          "published": "2027-01-01T16:26:44.000Z",
           "section": "culture",
-          "score": 3.19,
+          "score": 3.27,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 1.1,
-            "recency": 0.69,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RogerEbert.com",
-              "link": "https://www.rogerebert.com/chazs-blog/ring-in-the-new-year-with-the-power-of-forgiveness",
-              "title": "Ring in the New Year with The Power of Forgiveness"
-            }
-          ]
-        },
-        {
-          "title": "40 Shows We Can’t Wait to See in 2027",
-          "link": "https://www.rogerebert.com/streaming/40-shows-we-cant-wait-to-see-in-2027",
-          "summary": "So much great TV is coming in 2027.",
-          "published": "2026-12-31T14:00:00.000Z",
-          "section": "culture",
-          "score": 3.14,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.1,
-            "recency": 0.64,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "RogerEbert.com",
-              "link": "https://www.rogerebert.com/streaming/40-shows-we-cant-wait-to-see-in-2027",
-              "title": "40 Shows We Can’t Wait to See in 2027"
-            }
-          ]
-        },
-        {
-          "title": "Filmmaker Mark Heyman Knows Plenty About Cults — That’s Why His Directorial Debut Is About One",
-          "link": "https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/",
-          "summary": "The \"Black Swan\" and \"Skeleton Twins\" screenwriter tells IndieWire about how his own childhood in \"cult-ish\" circumstances inspired \"Pendulum,\" and offers his own perspective on Hollywood's (and his longtime partner Darren Aronofsky's) push into AI.",
-          "published": "2026-12-31T20:00:00.000Z",
-          "section": "culture",
-          "score": 3.06,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.86,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/",
-              "title": "Filmmaker Mark Heyman Knows Plenty About Cults — That’s Why His Directorial Debut Is About One"
-            }
-          ]
-        },
-        {
-          "title": "Caroline Thompson, Who Wrote ‘Edward Scissorhands,’ ‘The Addams Family,’ and ‘Nightmare Before Christmas,’ Dead at 70",
-          "link": "https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/",
-          "summary": "The long-time Tim Burton collaborator, who also wrote \"The Secret Garden\" and directed \"Black Beauty,\" had publicly shared her ALS diagnosis in July 2026.",
-          "published": "2026-12-31T18:40:21.000Z",
-          "section": "culture",
-          "score": 3,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
-            "recency": 0.8,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/obituary/caroline-thompson-dead-tim-burton-screenwriter-1235240309/",
-              "title": "Caroline Thompson, Who Wrote ‘Edward Scissorhands,’ ‘The Addams Family,’ and ‘Nightmare Before Christmas,’ Dead at 70"
-            }
-          ]
-        },
-        {
-          "title": "A24 Buys Los Feliz 3 Theatre in Los Angeles",
-          "link": "https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/",
-          "summary": "The theater has previously played home to American Cinematheque's programming and will remain open through fall 2027.",
-          "published": "2026-12-31T17:47:07.000Z",
-          "section": "culture",
-          "score": 2.97,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 0.8,
             "recency": 0.77,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/breaking-news/a24-buys-los-feliz-3-theatre-east-los-angeles-1235240289/",
-              "title": "A24 Buys Los Feliz 3 Theatre in Los Angeles"
+              "name": "RogerEbert.com",
+              "link": "https://www.rogerebert.com/features/happy-new-year-from-chaz-ebert-and-everyone-at-rogerebert-com-a-recap-of-2026",
+              "title": "Happy New Year from Chaz Ebert and Everyone at RogerEbert.com: A Recap of 2026"
             }
           ]
         },
         {
-          "title": "Only One Woman of Color Directed Three of the Top 100 Movies Each Year in the Last Two Decades: Nia DaCosta",
-          "link": "https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/",
-          "summary": "USC Annenberg Inclusion Initiative's annual year-end study shows DaCosta joining a group that includes Greta Gerwig, Emerald Fennell, and Olivia Wilde.",
-          "published": "2026-12-31T15:00:00.000Z",
+          "title": "The Unloved, Part 157: Sheep in the Box",
+          "link": "https://www.rogerebert.com/the-unloved/the-unloved-part-157-sheep-in-the-box",
+          "summary": "Despite critical drubbing, Kore-eda's most recent film might have more to say about our responsibilities around AI than we might feel comfortable admitting.",
+          "published": "2027-01-01T14:00:00.000Z",
           "section": "culture",
-          "score": 2.87,
+          "score": 3.18,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 0.68,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RogerEbert.com",
+              "link": "https://www.rogerebert.com/the-unloved/the-unloved-part-157-sheep-in-the-box",
+              "title": "The Unloved, Part 157: Sheep in the Box"
+            }
+          ]
+        },
+        {
+          "title": "Fox Returns “Baywatch” to Form-Fitting Form in Campy, Skimpy Reboot",
+          "link": "https://www.rogerebert.com/streaming/baywatch-reboot-fox-hulu-tv-review-2027",
+          "summary": "Less grit than sand in your swimsuit.",
+          "published": "2027-01-01T14:00:00.000Z",
+          "section": "culture",
+          "score": 3.18,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1.1,
+            "recency": 0.68,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "RogerEbert.com",
+              "link": "https://www.rogerebert.com/streaming/baywatch-reboot-fox-hulu-tv-review-2027",
+              "title": "Fox Returns “Baywatch” to Form-Fitting Form in Campy, Skimpy Reboot"
+            }
+          ]
+        },
+        {
+          "title": "Gen-Z Audiences, Laser-Targeted Marketing, and ‘Obsession’-Sized Breakouts: How 2026 Showed the Way Forward for a Film Industry in Turmoil",
+          "link": "https://www.indiewire.com/news/analysis/2026-showed-forward-consolidating-film-industry-obsession-1235238537/",
+          "summary": "Industry leaders behind \"Hunger Games,\" \"Coyote vs. Acme,\" \"Scary Movie,\" and \"Hadestown\" tell IndieWire why this year wasn't an \"aberration.\"",
+          "published": "2027-01-01T15:00:00.000Z",
+          "section": "culture",
+          "score": 2.92,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.8,
-            "recency": 0.67,
+            "recency": 0.72,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "IndieWire",
-              "link": "https://www.indiewire.com/news/general-news/nia-da-costa-only-woman-color-three-top-movies-1235240087/",
-              "title": "Only One Woman of Color Directed Three of the Top 100 Movies Each Year in the Last Two Decades: Nia DaCosta"
+              "link": "https://www.indiewire.com/news/analysis/2026-showed-forward-consolidating-film-industry-obsession-1235238537/",
+              "title": "Gen-Z Audiences, Laser-Targeted Marketing, and ‘Obsession’-Sized Breakouts: How 2026 Showed the Way Forward for a Film Industry in Turmoil"
+            }
+          ]
+        },
+        {
+          "title": "Hollywood Is Changing, IndieWire Is Evolving with It",
+          "link": "https://www.indiewire.com/news/general-news/hollywood-changing-indiewire-evolving-with-it-1235239901/",
+          "summary": "Why IndieWire is introducing digital covers and new series on AI, while doubling down on investigative reporting and analysis.",
+          "published": "2027-01-01T14:15:00.000Z",
+          "section": "culture",
+          "score": 2.89,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 0.8,
+            "recency": 0.69,
+            "promoted": [],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "IndieWire",
+              "link": "https://www.indiewire.com/news/general-news/hollywood-changing-indiewire-evolving-with-it-1235239901/",
+              "title": "Hollywood Is Changing, IndieWire Is Evolving with It"
             }
           ]
         }
@@ -1539,79 +1505,81 @@
     {
       "id": "longform",
       "name": "The long-form shelf",
-      "total": 31,
+      "total": 28,
       "items": [
         {
-          "title": "The New Autodidacts",
-          "link": "https://longreads.com/2027/01/01/autodidacts-yale-review/",
-          "summary": "\"Lifelong learning in the age of MasterClass.\"",
-          "published": "2027-01-01T10:00:00.000Z",
+          "title": "A modest proposal for a united Ireland",
+          "link": "https://unherd.com/2027/01/a-modest-proposal-for-a-united-ireland/?edition=us",
+          "summary": "The IRA archive holds the key",
+          "published": "2027-01-02T00:03:55.000Z",
           "section": "longform",
-          "score": 4.42,
+          "score": 4.72,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
-            "source": 1.3,
-            "recency": 1.72,
+            "source": 1,
+            "recency": 1.12,
+            "promoted": [
+              "ireland"
+            ],
+            "demoted": []
+          },
+          "sources": [
+            {
+              "name": "UnHerd",
+              "link": "https://unherd.com/2027/01/a-modest-proposal-for-a-united-ireland/?edition=us",
+              "title": "A modest proposal for a united Ireland"
+            }
+          ]
+        },
+        {
+          "title": "Nobody Said Motherhood Is Easy. Plus. . .",
+          "link": "https://www.thefp.com/p/nobody-said-motherhood-is-easy-plus",
+          "summary": "In today’s Weekend Press: Larissa Phillips on becoming a mother before she could afford it. Caitlin Flanagan on the fall of American Girl. A rabbi’s advice on making your resolutions stick. How Free Press writers get it done. And more!",
+          "published": "2027-01-02T11:01:46.000Z",
+          "section": "longform",
+          "score": 4.34,
+          "outlets": 1,
+          "reasons": {
+            "corroboration": 1.4,
+            "source": 1,
+            "recency": 1.94,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
-              "name": "Longreads",
-              "link": "https://longreads.com/2027/01/01/autodidacts-yale-review/",
-              "title": "The New Autodidacts"
+              "name": "The Free Press",
+              "link": "https://www.thefp.com/p/nobody-said-motherhood-is-easy-plus",
+              "title": "Nobody Said Motherhood Is Easy. Plus. . ."
             }
           ]
         },
         {
-          "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
-          "link": "https://www.propublica.org/article/death-penalty-future-florida-california",
-          "summary": "The post Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row? appeared first on ProPublica .",
-          "published": "2027-01-01T10:00:00.000Z",
+          "title": "The Search for Four Republican Votes",
+          "link": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
+          "summary": "Senate Democrats need the support of four Republicans to pass most legislation.",
+          "published": "2027-01-02T11:00:00.000Z",
           "section": "longform",
-          "score": 4.32,
-          "outlets": 1,
-          "reasons": {
-            "corroboration": 1.4,
-            "source": 1.2,
-            "recency": 1.72,
-            "promoted": [],
-            "demoted": []
-          },
-          "sources": [
-            {
-              "name": "ProPublica",
-              "link": "https://www.propublica.org/article/death-penalty-future-florida-california",
-              "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?"
-            }
-          ]
-        },
-        {
-          "title": "Eight Big Predictions for Tech in 2027",
-          "link": "https://www.theatlantic.com/podcasts/2027/01/galaxy-brain-eight-big-predictions-tech-2027/689898/?utm_source=feed",
-          "summary": "Can AI overcome its PR crisis?",
-          "published": "2027-01-01T13:00:00.000Z",
-          "section": "longform",
-          "score": 4.29,
+          "score": 4.23,
           "outlets": 1,
           "reasons": {
             "corroboration": 1.4,
             "source": 0.9,
-            "recency": 1.99,
+            "recency": 1.93,
             "promoted": [],
             "demoted": []
           },
           "sources": [
             {
               "name": "The Atlantic",
-              "link": "https://www.theatlantic.com/podcasts/2027/01/galaxy-brain-eight-big-predictions-tech-2027/689898/?utm_source=feed",
-              "title": "Eight Big Predictions for Tech in 2027"
+              "link": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
+              "title": "The Search for Four Republican Votes"
             }
           ]
         }
       ],
-      "dropped": 28
+      "dropped": 25
     }
   ]
 }
